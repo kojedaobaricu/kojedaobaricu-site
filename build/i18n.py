@@ -1,0 +1,344 @@
+# -*- coding: utf-8 -*-
+"""Interface strings and code-list labels, Serbian (Latin) and English."""
+
+LANGS = ("sr", "en")
+
+# Page slugs per language. Serbian lives at the site root, English under /en/.
+PAGES = {
+    "home":         {"sr": "",              "en": "en/"},
+    "records":      {"sr": "zapisi/",       "en": "en/records/"},
+    "record":       {"sr": "zapis/",        "en": "en/record/"},
+    "fundraisers":  {"sr": "prikupljanja/", "en": "en/fundraisers/"},
+    "fundraiser":   {"sr": "prikupljanje/", "en": "en/fundraiser/"},
+    "reports":      {"sr": "izvestaji/",    "en": "en/reports/"},
+    "methodology":  {"sr": "metodologija/", "en": "en/methodology/"},
+    "changes":      {"sr": "promene/",      "en": "en/changes/"},
+    "contact":      {"sr": "kontakt/",      "en": "en/contact/"},
+}
+
+T = {
+    "site_name": {"sr": "Ko je dao Bariču", "en": "Who gave to Barič"},
+    "tagline": {
+        "sr": "Javni pregled donacija i pomoći za Barič posle eksplozija u fabrici Prva iskra, 12. decembra 2026.",
+        "en": "A public record of donations and aid for Barič after the explosions at the Prva Iskra factory on 12 December 2026.",
+    },
+    "nav_home": {"sr": "Ukupno", "en": "Totals"},
+    "nav_records": {"sr": "Donacije", "en": "Gifts"},
+    "nav_fundraisers": {"sr": "Prikupljanja", "en": "Fundraisers"},
+    "nav_reports": {"sr": "Izveštaji", "en": "Reports"},
+    "nav_methodology": {"sr": "Metodologija", "en": "Methodology"},
+    "nav_changes": {"sr": "Promene", "en": "Change log"},
+    "nav_contact": {"sr": "Kontakt", "en": "Contact"},
+    "lang_switch": {"sr": "English", "en": "Srpski"},
+    "currency": {"sr": "Valuta", "en": "Currency"},
+    "updated": {"sr": "Ažurirano", "en": "Updated"},
+    "fx_note": {
+        "sr": "Iznosi preračunati po srednjem kursu Narodne banke Srbije na dan donacije.",
+        "en": "Amounts converted at the National Bank of Serbia middle rate on the date of each gift.",
+    },
+    "fx_approx": {
+        "sr": "Za neke datume kurs NBS još nije preuzet, pa je korišćen približan kurs.",
+        "en": "NBS rates were not yet available for some dates, so an approximate rate was used.",
+    },
+    "minimum_note": {
+        "sr": "Ovo je pouzdani minimum: beležimo samo donacije o kojima postoji javni izvor. Stvarna pomoć je veća.",
+        "en": "This is a reliable minimum: we record only gifts with a public source. Real giving is larger.",
+    },
+    # totals
+    "private": {"sr": "Privatna filantropija", "en": "Private philanthropy"},
+    "government": {"sr": "Pomoć države i vlasti", "en": "Government assistance"},
+    "combined": {"sr": "Ukupno", "en": "Combined"},
+    "given": {"sr": "Dato", "en": "Given"},
+    "pledged": {"sr": "Obećano", "en": "Pledged"},
+    "given_long": {"sr": "Dato (postoji dokaz o uplati ili isporuci)", "en": "Given (evidence of payment or delivery)"},
+    "pledged_long": {"sr": "Obećano (javno najavljeno, još bez dokaza o uplati)", "en": "Pledged (announced, no evidence of payment yet)"},
+    "announced": {"sr": "Ukupno najavljeno", "en": "Total announced"},
+    "n_gifts": {"sr": "zapisa o donacijama", "en": "gift records"},
+    "n_donors": {"sr": "donatora", "en": "donors"},
+    "n_unvalued": {"sr": "donacija bez objavljene vrednosti", "en": "gifts with no published value"},
+    "n_sources": {"sr": "izvora", "en": "sources"},
+    "gifts": {"sr": "Donacije", "en": "Gifts"},
+    "records_count": {"sr": "Broj", "en": "Count"},
+    "value": {"sr": "Vrednost", "en": "Value"},
+    "share_given": {"sr": "Udeo datog", "en": "Share given"},
+    "latest": {"sr": "Najnovije donacije", "en": "Latest gifts"},
+    "all_records": {"sr": "Sve donacije", "en": "All gifts"},
+    "agg_note": {
+        "sr": "Neki zapisi su zbirni iznosi (npr. ukupno prikupljeno na računu Crvenog krsta). Donacije koje su već posebno zabeležene oduzimaju se od zbirnog iznosa, da se ništa ne bi računalo dvaput.",
+        "en": "Some records are running totals (for example everything collected on a Red Cross account). Gifts already recorded on their own are subtracted from those totals, so nothing is counted twice.",
+    },
+    # records
+    "search": {"sr": "Pretraga", "en": "Search"},
+    "search_ph": {"sr": "Donator, primalac, opis…", "en": "Donor, recipient, description…"},
+    "all": {"sr": "Sve", "en": "All"},
+    "record_no": {"sr": "Br.", "en": "No."},
+    "donor": {"sr": "Donator", "en": "Donor"},
+    "donor_type": {"sr": "Vrsta donatora", "en": "Donor type"},
+    "donor_country": {"sr": "Zemlja donatora", "en": "Donor country"},
+    "sector": {"sr": "Sektor", "en": "Sector"},
+    "recipient": {"sr": "Primalac", "en": "Recipient"},
+    "recipient_type": {"sr": "Vrsta primaoca", "en": "Recipient type"},
+    "final_benef": {"sr": "Krajnji korisnici", "en": "Final beneficiaries"},
+    "amount": {"sr": "Iznos", "en": "Amount"},
+    "amount_orig": {"sr": "Iznos u originalnoj valuti", "en": "Amount in original currency"},
+    "status": {"sr": "Status", "en": "Status"},
+    "purpose": {"sr": "Namena", "en": "Purpose"},
+    "support_stage": {"sr": "Faza pomoći", "en": "Support stage"},
+    "donation_type": {"sr": "Vrsta donacije", "en": "Donation type"},
+    "in_kind": {"sr": "Opis donacije u naturi", "en": "In-kind description"},
+    "instance": {"sr": "Vrsta akcije", "en": "Kind of action"},
+    "use": {"sr": "Upotreba", "en": "Use"},
+    "verification": {"sr": "Provera", "en": "Verification"},
+    "confidence": {"sr": "Pouzdanost", "en": "Confidence"},
+    "date": {"sr": "Datum", "en": "Date"},
+    "description": {"sr": "Opis", "en": "Description"},
+    "sources": {"sr": "Izvori", "en": "Sources"},
+    "archive": {"sr": "arhiva", "en": "archive"},
+    "archive_search": {"sr": "potraži u arhivi", "en": "find in archive"},
+    "estimated": {"sr": "procena", "en": "estimate"},
+    "est_long": {"sr": "Vrednost je procena.", "en": "The value is an estimate."},
+    "valuation": {"sr": "Osnov procene", "en": "Basis of the estimate"},
+    "units": {"sr": "Količine", "en": "Quantities"},
+    "related": {"sr": "Povezani zapisi", "en": "Related records"},
+    "no_value": {"sr": "vrednost nije objavljena", "en": "value not published"},
+    "aggregate_badge": {"sr": "zbirni iznos", "en": "running total"},
+    "aggregate_rec": {
+        "sr": "Ovo je zbirni iznos koji je prikupio posrednik. U ukupnim iznosima računa se samo deo koji nije već zabeležen kao posebna donacija:",
+        "en": "This is a running total collected by an intermediary. Totals count only the part not already recorded as separate gifts:",
+    },
+    "counted": {"sr": "Računa se u ukupnom iznosu", "en": "Counted in totals"},
+    "shown": {"sr": "Prikazano", "en": "Showing"},
+    "of": {"sr": "od", "en": "of"},
+    "download": {"sr": "Preuzmi podatke", "en": "Download the data"},
+    "family": {"sr": "Porodica", "en": "Family"},
+    "family_pending": {"sr": "Porodica (kod se dodeljuje)", "en": "Family (code being assigned)"},
+    "family_note": {
+        "sr": "Pojedinačne porodice ne imenujemo. Svaka ima stalni kod, da bi se videlo koliko je pomoći stiglo istoj porodici.",
+        "en": "We do not name individual families. Each has a fixed code, so you can see how much help reached the same family.",
+    },
+    "back_records": {"sr": "Nazad na sve donacije", "en": "Back to all gifts"},
+    "rate_used": {"sr": "Kurs", "en": "Rate"},
+    # fundraisers
+    "fund_intro": {
+        "sr": "Organizacije, platforme i računi preko kojih se prikuplja novac za Barič. Za svako prikupljanje prikazujemo šta je javno obećano i šta je potvrđeno kao dato. Ne objavljujemo brojeve računa privatnih lica.",
+        "en": "Organizations, platforms and accounts collecting money for Barič. For each one we show what has been publicly pledged and what is confirmed as given. We do not publish private individuals' accounts.",
+    },
+    "fund_owner_type": {"sr": "Vrsta organizatora", "en": "Organizer type"},
+    "channel": {"sr": "Način uplate", "en": "Channel"},
+    "country": {"sr": "Zemlja", "en": "Country"},
+    "where_seen": {"sr": "Gde je objavljeno", "en": "Where it was announced"},
+    "no_gifts_yet": {"sr": "Još nema objavljenih zapisa za ovo prikupljanje.", "en": "No published records for this fundraiser yet."},
+    "others_title": {"sr": "Ostala aktivna prikupljanja bez objavljenih zapisa", "en": "Other active fundraisers with no published records yet"},
+    "gifts_through": {"sr": "Zabeležene donacije", "en": "Recorded gifts"},
+    # reports
+    "rep_intro": {
+        "sr": "Izveštaji po uzoru na Giving Balkans: najveći donatori i ukupni iznosi po vrsti donatora, nameni i korisnicima. Izaberite valutu gore desno.",
+        "en": "Reports in the Giving Balkans style: top donors and totals by donor type, purpose and beneficiaries. Choose the currency at the top right.",
+    },
+    "top_amount": {"sr": "Najveći donatori po iznosu", "en": "Top donors by amount"},
+    "top_count": {"sr": "Najveći donatori po broju donacija", "en": "Top donors by number of gifts"},
+    "by_donor_type": {"sr": "Po vrsti donatora", "en": "By donor type"},
+    "by_purpose": {"sr": "Po nameni", "en": "By purpose"},
+    "by_recipient_type": {"sr": "Po vrsti primaoca", "en": "By beneficiary type"},
+    "by_final": {"sr": "Po krajnjim korisnicima", "en": "By final beneficiaries"},
+    "by_donation_type": {"sr": "Po vrsti donacije", "en": "By donation type"},
+    "by_country": {"sr": "Po zemlji donatora", "en": "By donor country"},
+    "by_stage": {"sr": "Po fazi pomoći", "en": "By support stage"},
+    "by_sector": {"sr": "Po sektoru", "en": "By sector"},
+    "rep_scope": {"sr": "Obuhvat", "en": "Scope"},
+    "table_view": {"sr": "Tabela", "en": "Table"},
+    "count_short": {"sr": "br.", "en": "no."},
+    # changes
+    "ch_intro": {
+        "sr": "Svaki dan beležimo šta je dodato ili izmenjeno na sajtu.",
+        "en": "Every day we log what was added or changed on the site.",
+    },
+    "ch_added": {"sr": "Dodato", "en": "Added"},
+    "ch_updated": {"sr": "Izmenjeno", "en": "Updated"},
+    "ch_removed": {"sr": "Uklonjeno", "en": "Removed"},
+    "ch_launch": {"sr": "Pokretanje sajta", "en": "Site launched"},
+    "ch_fields": {"sr": "promenjeno", "en": "changed"},
+    # contact
+    "contact_title": {"sr": "Kontakt", "en": "Contact"},
+    "contact_intro": {
+        "sr": "Ovaj sajt postoji da bi pomoć bila vidljiva, a ne da bi se iko prozivao. Ako primetite grešku, želite da prijavite donaciju ili tražite da se nešto ukloni, pišite nam.",
+        "en": "This site exists to make help visible, not to call anyone out. If you spot a mistake, want to report a gift, or want something removed, write to us.",
+    },
+    "submit_title": {"sr": "Prijavite donaciju", "en": "Report a gift"},
+    "submit_text": {
+        "sr": "Pošaljite link ka javnom izvoru (vest, objava, sajt donatora ili primaoca), ko je dao, kome, koliko i kada. Objavljujemo samo ono što ima javni izvor.",
+        "en": "Send a link to a public source (news story, post, donor or recipient website), who gave, to whom, how much and when. We publish only what has a public source.",
+    },
+    "removal_title": {"sr": "Ispravka ili uklanjanje", "en": "Correction or removal"},
+    "removal_text": {
+        "sr": "Navedite broj zapisa (npr. KDB-0012) i šta treba ispraviti ili ukloniti. Zahteve za uklanjanje ličnih podataka rešavamo u roku od 48 sati.",
+        "en": "Give the record number (for example KDB-0012) and what should be corrected or removed. We handle requests to remove personal data within 48 hours.",
+    },
+    "write_us": {"sr": "Pišite nam", "en": "Write to us"},
+    "subj_submit": {"sr": "Prijava donacije", "en": "Gift report"},
+    "subj_removal": {"sr": "Ispravka ili uklanjanje", "en": "Correction or removal"},
+    "report_this": {"sr": "Prijavite grešku u ovom zapisu", "en": "Report a mistake in this record"},
+    "footer": {
+        "sr": "Nezavisan projekat praćenja davanja. Podaci su slobodni za korišćenje uz navođenje izvora.",
+        "en": "An independent giving tracker. The data is free to use with attribution.",
+    },
+}
+
+# Code-list labels (English codes as stored in the database -> Serbian).
+CODES_SR = {
+    # sector
+    "Private philanthropy": "Privatna filantropija",
+    "Government assistance": "Pomoć države i vlasti",
+    # gift stage
+    "Pledged": "Obećano", "Given": "Dato", "Spent": "Potrošeno", "Delivered": "Isporučeno",
+    # support stage
+    "Immediate": "Neposredna pomoć", "Mid-term": "Srednjoročna pomoć", "Long-term": "Dugoročna pomoć",
+    "Mixed": "Mešovito", "Unknown": "Nepoznato", "Other": "Ostalo",
+    # donor types
+    "Corporate": "Velika kompanija", "SME": "Malo ili srednje preduzeće", "Company": "Kompanija",
+    "Corporate Foundation": "Korporativna fondacija", "Private Foundation": "Privatna fondacija",
+    "Institutional Foundation": "Institucionalna fondacija", "CSO / Association": "Udruženje / OCD",
+    "Foundation or NGO": "Fondacija ili nevladina organizacija",
+    "Individual": "Pojedinac", "Mass Individual": "Građani (masovne donacije)",
+    "Political Party": "Politička stranka", "Religious Entity": "Verska zajednica",
+    "Religious Organization": "Verska organizacija",
+    "Government - Serbia, national": "Država Srbija",
+    "Government - Serbia, provincial or regional": "Pokrajina ili region u Srbiji",
+    "Government - Serbia, city or municipality": "Grad ili opština u Srbiji",
+    "Government - foreign, national": "Strana država",
+    "Government - foreign, regional or municipal": "Strani region, grad ili opština",
+    "Government - Local": "Lokalna vlast",
+    "International organization": "Međunarodna organizacija",
+    # recipient types
+    "Individual or Family": "Pojedinac ili porodica",
+    "Domestic Association / CSO": "Domaće udruženje / OCD", "Foreign Association / CSO": "Strano udruženje / OCD",
+    "Diaspora Association / CSO": "Udruženje dijaspore", "Local / National Government": "Lokalna ili državna vlast",
+    "Government": "Državni organ", "Nonprofit": "Neprofitna organizacija",
+    "Institution - Education": "Obrazovna ustanova", "Institution - Sport": "Sportska ustanova",
+    "Institution - Health": "Zdravstvena ustanova",
+    # final beneficiaries
+    "People - From Specific Geography": "Stanovnici pogođenog područja",
+    "Children/Youth – From Specific Geography": "Deca i mladi sa pogođenog područja",
+    "Children/Youth – Without Parental Care": "Deca bez roditeljskog staranja",
+    "Children and Youth": "Deca i mladi", "Women and Children": "Žene i deca", "Animals": "Životinje",
+    "People - General Population": "Opšta populacija", "People - In Economic Need": "Ljudi u ekonomskoj potrebi",
+    # donation types
+    "Cash": "Novac", "In Kind - Goods or Materials": "U naturi: roba ili materijal",
+    "In Kind - Professional Services": "U naturi: stručne usluge", "In Kind": "U naturi",
+    "Mixed - Cash and In Kind": "Novac i natura", "Volunteer": "Volonterski rad",
+    # instance
+    "Direct donation": "Direktna donacija", "Donation": "Donacija",
+    "Call for donations / fundraising campaign": "Poziv na donacije / akcija prikupljanja",
+    "Event - concert / production": "Događaj: koncert / predstava", "Benefit event": "Humanitarni događaj",
+    # use
+    "Humanitarian Support": "Humanitarna pomoć", "Capital Investments": "Kapitalna ulaganja",
+    "Supplies / Consumables": "Zalihe i potrošni materijal", "Animal Care": "Briga o životinjama",
+    "Services - Social": "Socijalne usluge", "Scholarships": "Stipendije",
+    # verification / confidence
+    "Source Verified": "Potvrđeno kod izvora", "Media Reported": "Prema medijima",
+    "Social Media": "Društvene mreže", "Estimated Values": "Procenjena vrednost",
+    "High": "Visoka", "Medium": "Srednja", "Low": "Niska",
+    # purposes (from the Barič codebook)
+    "Food / Drink": "Hrana / piće", "Clothing": "Odeća", "Bedding": "Posteljina",
+    "Personal Care": "Lična higijena i nega", "Furniture": "Nameštaj", "Household Goods": "Predmeti za domaćinstvo",
+    "Housing": "Stanovanje", "Transport": "Prevoz", "Cleanup": "Čišćenje",
+    "UXO Mitigation": "Uklanjanje neeksplodiranih ubojnih sredstava", "Monitoring": "Praćenje",
+    "Health": "Zdravlje", "Mental Health": "Mentalno zdravlje", "Security": "Bezbednost",
+    "Construction": "Izgradnja", "Landscaping": "Uređenje zelenih površina", "Public Spaces": "Javni prostori",
+    "Economic Livelihoods": "Ekonomska egzistencija", "Education": "Obrazovanje", "Agriculture": "Poljoprivreda",
+    "Culture / Heritage": "Kultura / nasleđe", "Sports": "Sport", "Recognition / Awards": "Priznanja / nagrade",
+    "Unrestricted": "Bez ograničenja namene",
+    # countries
+    "Serbia": "Srbija", "Montenegro": "Crna Gora", "Bosnia and Herzegovina": "Bosna i Hercegovina",
+    "North Macedonia": "Severna Makedonija", "United States": "SAD", "Slovenia": "Slovenija",
+    "Switzerland": "Švajcarska", "Germany": "Nemačka", "Kosovo": "Kosovo", "Sweden": "Švedska",
+    "Croatia": "Hrvatska", "Azerbaijan": "Azerbejdžan", "European Union": "Evropska unija",
+    "Norway": "Norveška", "United Kingdom": "Velika Britanija", "China": "Kina", "Turkey": "Turska",
+    "Austria": "Austrija", "France": "Francuska", "Italy": "Italija", "Hungary": "Mađarska",
+    "Russia": "Rusija", "Japan": "Japan", "Greece": "Grčka", "Romania": "Rumunija", "Bulgaria": "Bugarska",
+    "Canada": "Kanada", "Australia": "Australija", "Netherlands": "Holandija",
+    "Serbia / diaspora": "Srbija / dijaspora", "Serbia / international": "Srbija / međunarodno",
+    "Platform / channel": "Platforma / kanal",
+}
+
+# Variant spellings in the data -> one code.
+NORMALIZE = {
+    "Food/Drink": "Food / Drink",
+    "In-kind": "In Kind",
+    "Mixed": "Mixed",
+}
+
+# Common recipient phrases -> Serbian, used when a record has no recipientNameSr.
+RECIPIENT_SR = {
+    "Barič residents": "Stanovnici Bariča",
+    "People affected in Barič": "Pogođeni stanovnici Bariča",
+    "Families affected in Barič": "Pogođene porodice u Bariču",
+    "Families from Barič": "Porodice iz Bariča",
+    "Red Cross of Serbia": "Crveni krst Srbije",
+    "Victims in Barič": "Postradali u Bariču",
+    "Red Cross of Serbia – Barič account": "Crveni krst Srbije – račun za Barič",
+    "Barič residents (channel not stated)": "Stanovnici Bariča (način uplate nije naveden)",
+    "Families of the victims in Barič": "Porodice postradalih u Bariču",
+    "Children from Barič": "Deca iz Bariča",
+    "Government of Serbia – Barič solidarity account (Treasury)": "Vlada Srbije – račun solidarnosti za Barič (Uprava za trezor)",
+    "Government of Serbia – Barič solidarity account": "Vlada Srbije – račun solidarnosti za Barič",
+    "Barič households": "Domaćinstva u Bariču",
+    "Animals in Barič": "Životinje u Bariču",
+    "30 most vulnerable families in Barič": "30 najugroženijih porodica u Bariču",
+    "Displaced families from Barič": "Raseljene porodice iz Bariča",
+    "Most vulnerable families in Barič": "Najugroženije porodice u Bariču",
+    "Family of a firefighter who died in Barič": "Porodica vatrogasca poginulog u Bariču",
+    "Owners of damaged houses in Barič": "Vlasnici oštećenih kuća u Bariču",
+    "Victims of the Barič explosion": "Žrtve eksplozije u Bariču",
+    "Families left homeless": "Porodice koje su ostale bez doma",
+    "Children in Barič who lost a parent": "Deca iz Bariča koja su izgubila roditelja",
+    "100 households in Barič": "100 domaćinstava u Bariču",
+    "10 families with children from Barič": "10 porodica sa decom iz Bariča",
+    "Children of two fallen first responders": "Deca dvojice poginulih pripadnika hitnih službi",
+    "Barič residents, focus on families with children": "Stanovnici Bariča, posebno porodice sa decom",
+    "Families affected in Barič (direct cash)": "Pogođene porodice u Bariču (novčana pomoć)",
+    "50 children from Barič": "50 dece iz Bariča",
+    "Barič residents and affected families (channel not stated)": "Stanovnici Bariča i pogođene porodice (način uplate nije naveden)",
+    "Barič household (family code to be assigned)": "Domaćinstvo u Bariču",
+    "Households in Barička reka (Barič)": "Domaćinstva u Baričkoj reci (Barič)",
+    "Barič donation account (account not specified)": "Račun za Barič (račun nije naveden)",
+    "Displaced families (via Red Cross, Obrenovac)": "Raseljene porodice (preko Crvenog krsta Obrenovac)",
+    "Barič and nearby places": "Barič i okolna mesta",
+    "Collection point, Obrenovac": "Sabirni punkt, Obrenovac",
+    "Humanitarian shipments for Barič": "Humanitarne pošiljke za Barič",
+    "Barič residents (via the Ministry of Public Investments account)": "Stanovnici Bariča (preko računa Ministarstva za javna ulaganja)",
+}
+
+DONOR_PATTERNS_SR = [
+    ("Municipality of ", "Opština "),
+    ("City of ", "Grad "),
+    ("Government of ", "Vlada: "),
+    ("Embassy of ", "Ambasada: "),
+    ("Donors to the ", "Donatori: "),
+    ("Donors to ", "Donatori: "),
+    ("Donors via ", "Donatori preko: "),
+    ("Citizens of ", "Građani: "),
+    ("Employees of ", "Zaposleni: "),
+    ("Residents of ", "Meštani: "),
+    ("(Montenegro)", "(Crna Gora)"),
+    ("(North Macedonia)", "(Severna Makedonija)"),
+    ("Autonomous Province of Vojvodina", "AP Vojvodina"),
+    ("Red Cross of Serbia", "Crveni krst Srbije"),
+    ("Red Cross of Montenegro", "Crveni krst Crne Gore"),
+    ("European Union", "Evropska unija"),
+    ("Chamber of Commerce of Serbia", "Privredna komora Srbije"),
+    ("Unknown transporter", "Nepoznati prevoznik"),
+]
+
+
+def t(key, lang):
+    return T[key][lang]
+
+
+def code(value, lang):
+    if value is None or value == "":
+        return "" if lang == "en" else ""
+    value = NORMALIZE.get(value, value)
+    if lang == "sr":
+        return CODES_SR.get(value, value)
+    return value
