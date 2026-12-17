@@ -156,7 +156,7 @@ def public_gift(gid, g, fx, warnings):
     rtype = NORMALIZE.get(g.get("recipientType"), g.get("recipientType"))
     rname = g.get("recipientName") or ""
     fam = g.get("familyCode")
-    is_family = bool(fam) or bool(g.get("recipientPrivate")) or "family code" in rname.lower()
+    is_family = bool(fam) or "family code" in rname.lower()
     if fam:
         num = str(fam).split()[-1]
         recipient = {"sr": f"{T['family']['sr']} {num}", "en": f"{T['family']['en']} {num}"}

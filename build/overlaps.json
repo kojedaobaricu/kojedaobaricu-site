@@ -1,4 +1,3 @@
 {
- "_note": "Running totals (records flagged AGGREGATE) mapped to gifts that are recorded separately AND already inside that total. Given components are subtracted from the total so nothing is counted twice. Prefer the gift field partOf once the review desk has it.",
- "KDB-0062": ["KDB-0076", "KDB-0077", "KDB-0098", "KDB-0013"]
+ "_note": "Running totals and the gifts inside them now come from each gift's partOf field (set in the review desk). Add an entry here only to override: {\"KDB-xxxx\": [\"KDB-yyyy\", ...]}."
 }
