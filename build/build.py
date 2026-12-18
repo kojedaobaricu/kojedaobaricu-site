@@ -260,6 +260,14 @@ def apply_overlaps(gifts, overlaps):
         a["counted"] = {k: max(0.0, a["value"][k] - sub[k]) for k in CUR}
 
 
+def banner_conf():
+    p = os.path.join(HERE, "banner.json")
+    conf = load(p) if os.path.exists(p) else {}
+    if os.environ.get("KDB_BANNER") is not None:
+        conf["image"] = os.environ["KDB_BANNER"]
+    return conf
+
+
 def zero():
     return {c: 0.0 for c in CUR}
 
@@ -463,11 +471,21 @@ def page_home(lang, gifts, updated, out):
 <p class="stats">{s['n']} {esc(t('n_gifts', lang))} · {s['donors']} {esc(t('n_donors', lang))} · {s['unvalued']} {esc(t('n_unvalued', lang))}</p>
 </section>""")
     latest = sorted(gifts, key=lambda g: (g["approvedAt"] or "", g["no"]), reverse=True)[:10]
-    body = f"""<section class="hero">
+    bn = banner_conf()
+    if bn.get("image"):
+        hero = f"""<section class="hero banner" style="background-image:linear-gradient(90deg,rgba(10,20,40,.82) 0%,rgba(10,20,40,.55) 45%,rgba(10,20,40,.10) 100%),url('{rel}assets/banners/{esc(bn['image'])}');background-position:{esc(bn.get('position', 'center'))}">
+<div class="inner"><h1>{esc(t('site_name', lang))}</h1>
+<p class="lead">{esc(t('tagline', lang))}</p></div>
+<a class="credit" href="{esc(bn.get('creditUrl', ''))}" rel="noopener" target="_blank">{esc(bn.get('credit', ''))}</a>
+</section>
+<p class="note">{esc(t('minimum_note', lang))}</p>"""
+    else:
+        hero = f"""<section class="hero">
 <h1>{esc(t('site_name', lang))}</h1>
 <p class="lead">{esc(t('tagline', lang))}</p>
 <p class="note">{esc(t('minimum_note', lang))}</p>
-</section>
+</section>"""
+    body = f"""{hero}
 <div class="cards">{''.join(cards)}</div>
 {legend(lang)}
 <p class="muted small">{esc(t('agg_note', lang))}</p>

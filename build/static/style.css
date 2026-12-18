@@ -72,3 +72,10 @@ td.no{white-space:nowrap;font-variant-numeric:tabular-nums}
 @media (max-width:640px){h1{font-size:1.6rem}.big{font-size:1.6rem}.facts{grid-template-columns:1fr}.facts dt{border-bottom:0;padding-bottom:0}
 .gifts th:nth-child(3),.gifts td:nth-child(3),.gifts th:nth-child(6),.gifts td:nth-child(6){display:none}.barcell{display:none}}
 @media print{.top .tools,.nav,.filters,.foot{display:none}}
+.hero.banner{position:relative;border-radius:var(--radius);background-size:cover;min-height:300px;display:flex;align-items:flex-end;padding:28px 28px 40px;margin-bottom:14px;color:#fff;overflow:hidden}
+.hero.banner .inner{max-width:40em}
+.hero.banner h1{color:#fff;font-size:2.4rem;margin:0 0 .25em}
+.hero.banner .lead{color:#eef2f8;margin:0}
+.hero.banner .credit{position:absolute;right:10px;bottom:8px;font-size:.72rem;color:#e6e9ef;text-decoration:none;background:rgba(0,0,0,.35);padding:1px 6px;border-radius:4px}
+.hero.banner .credit:hover{text-decoration:underline}
+@media (max-width:640px){.hero.banner{min-height:240px;padding:18px 16px 34px}.hero.banner h1{font-size:1.8rem}}

@@ -1,0 +1,7 @@
+{
+ "_note": "Home-page banner. image is a file in build/static/banners/. Set image to \"\" to show no banner. All options are World Central Kitchen photos from Barič, 14 Dec 2026, CC BY 4.0 via Wikimedia Commons.",
+ "image": "banner-3.jpg",
+ "position": "center",
+ "credit": "Foto / Photo: World Central Kitchen, CC BY 4.0",
+ "creditUrl": "https://commons.wikimedia.org/wiki/Category:2026_Bari%C4%8D_explosions"
+}
