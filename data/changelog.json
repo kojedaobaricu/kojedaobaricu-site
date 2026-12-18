@@ -173,5 +173,409 @@
    "KDB-0211",
    "KDB-0212"
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "added": [
+   "KDB-0106",
+   "KDB-0107",
+   "KDB-0108",
+   "KDB-0110",
+   "KDB-0111",
+   "KDB-0112",
+   "KDB-0114",
+   "KDB-0115",
+   "KDB-0116",
+   "KDB-0117",
+   "KDB-0118",
+   "KDB-0120",
+   "KDB-0121",
+   "KDB-0122",
+   "KDB-0123",
+   "KDB-0126",
+   "KDB-0128",
+   "KDB-0129",
+   "KDB-0139",
+   "KDB-0140",
+   "KDB-0141",
+   "KDB-0142",
+   "KDB-0143",
+   "KDB-0144",
+   "KDB-0145",
+   "KDB-0147",
+   "KDB-0157",
+   "KDB-0160",
+   "KDB-0161",
+   "KDB-0162",
+   "KDB-0163",
+   "KDB-0164",
+   "KDB-0165",
+   "KDB-0167",
+   "KDB-0168",
+   "KDB-0169",
+   "KDB-0170",
+   "KDB-0183",
+   "KDB-0184",
+   "KDB-0197"
+  ],
+  "updated": [
+   {
+    "no": "KDB-0001",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0002",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0003",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0004",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0005",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0006",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0007",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0008",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0009",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0010",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0011",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0012",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0013",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0014",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0015",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0016",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0017",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0019",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0021",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0022",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0023",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0024",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0026",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0027",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0028",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0031",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0032",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0033",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0035",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0037",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0038",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0040",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0044",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0045",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0049",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0050",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0055",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0060",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0063",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0064",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0065",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0068",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0070",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0071",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0101",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0102",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0135",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0136",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0137",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0152",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0158",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0159",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0174",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0178",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0185",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0186",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0188",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0191",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": [
+   "KDB-0127"
+  ]
  }
 ]
