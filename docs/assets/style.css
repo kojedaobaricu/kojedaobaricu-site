@@ -80,3 +80,4 @@ td.no{white-space:nowrap;font-variant-numeric:tabular-nums}
 .hero.banner .credit{position:absolute;right:10px;bottom:8px;font-size:.72rem;color:#e6e9ef;text-decoration:none;background:rgba(0,0,0,.35);padding:1px 6px;border-radius:4px}
 .hero.banner .credit:hover{text-decoration:underline}
 @media (max-width:640px){.hero.banner{min-height:240px;padding:18px 16px 34px}.hero.banner h1{font-size:1.8rem}}
+.hero h1 .qm{color:#f47230}

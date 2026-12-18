@@ -475,14 +475,14 @@ def page_home(lang, gifts, updated, out):
     bn = banner_conf()
     if bn.get("image"):
         hero = f"""<section class="hero banner" style="background-image:linear-gradient(90deg,rgba(10,20,40,.82) 0%,rgba(10,20,40,.55) 45%,rgba(10,20,40,.10) 100%),url('{rel}assets/banners/{esc(bn['image'])}');background-position:{esc(bn.get('position', 'center'))}">
-<div class="inner"><h1>{esc(t('site_name', lang))}</h1>
+<div class="inner"><h1>{esc(t('site_name', lang))}<span class="qm">?</span></h1>
 <p class="lead">{esc(t('tagline', lang))}</p></div>
 <a class="credit" href="{esc(bn.get('creditUrl', ''))}" rel="noopener" target="_blank">{esc(bn.get('credit', ''))}</a>
 </section>
 <p class="note">{esc(t('minimum_note', lang))}</p>"""
     else:
         hero = f"""<section class="hero">
-<h1>{esc(t('site_name', lang))}</h1>
+<h1>{esc(t('site_name', lang))}<span class="qm">?</span></h1>
 <p class="lead">{esc(t('tagline', lang))}</p>
 <p class="note">{esc(t('minimum_note', lang))}</p>
 </section>"""
