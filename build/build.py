@@ -327,13 +327,14 @@ def shell(lang, path, other_path, title, body, updated, fx_note=True, desc=None)
 <link rel="alternate" hreflang="sr-Latn" href="https://kojedaobaricu.com/{alt_sr}">
 <link rel="alternate" hreflang="en" href="https://kojedaobaricu.com/{alt_en}">
 <link rel="icon" href="{rel}assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{rel}assets/apple-touch-icon.png">
 <link rel="stylesheet" href="{rel}assets/style.css">
 </head>
 <body data-lang="{lang}">
 <a class="skip" href="#main">{'Preskoči na sadržaj' if lang == 'sr' else 'Skip to content'}</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="{href(rel, 'home', lang)}">{esc(site)}</a>
+    <a class="brand" href="{href(rel, 'home', lang)}"><picture><source media="(prefers-color-scheme: dark)" srcset="{rel}assets/logo/logo-{lang}-white.svg"><img src="{rel}assets/logo/logo-{lang}.svg" alt="{esc(site)}" width="{201 if lang == 'sr' else 218}" height="40"></picture></a>
     <div class="tools">
       <label class="cur">{esc(t('currency', lang))} <select id="cur" aria-label="{esc(t('currency', lang))}">{cur_opts}</select></label>
       <a class="lang" href="{esc(other)}" hreflang="{'en' if lang == 'sr' else 'sr-Latn'}" lang="{'en' if lang == 'sr' else 'sr-Latn'}">{esc(t('lang_switch', lang))}</a>
