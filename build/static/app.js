@@ -10,7 +10,8 @@
     var s=num(Math.round(x),0);return lang==='sr'?s+' '+c:c+' '+s}
   function apply(){
     document.querySelectorAll('.m').forEach(function(el){var v=parseFloat(el.getAttribute('data-'+cur.toLowerCase()));
-      if(!isNaN(v))el.textContent=fmt(v,cur,el.classList.contains('c'))});
+      if(!isNaN(v))el.textContent=el.classList.contains('b')?num(Math.round(v),0):fmt(v,cur,el.classList.contains('c'))});
+    document.querySelectorAll('.curlbl').forEach(function(el){el.textContent='('+cur+')'});
   }
   var sel=document.getElementById('cur');
   if(sel){sel.value=cur;sel.addEventListener('change',function(){cur=sel.value;try{localStorage.setItem(KEY,cur)}catch(e){}apply()})}
@@ -65,10 +66,10 @@
     }
     ths.forEach(function(th,i){
       var label=th.textContent.trim();if(!label)return;
-      th.textContent='';th.classList.add('sortable');
+      var kids=[].slice.call(th.childNodes);th.textContent='';th.classList.add('sortable');
       var wrap=document.createElement('span');wrap.className='thw';
       var b=document.createElement('button');b.type='button';b.className='colsort';b.title=L.sort+': '+label;
-      b.innerHTML='<span class="lbl"></span><span class="arr" aria-hidden="true"></span>';b.querySelector('.lbl').textContent=label;
+      b.innerHTML='<span class="lbl"></span><span class="arr" aria-hidden="true"></span>';kids.forEach(function(k){b.querySelector('.lbl').appendChild(k)});
       var fb=document.createElement('button');fb.type='button';fb.className='colfind';fb.title=L.find+': '+label;fb.setAttribute('aria-label',L.find+': '+label);
       fb.innerHTML='<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 10l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
       wrap.appendChild(b);wrap.appendChild(fb);th.appendChild(wrap);

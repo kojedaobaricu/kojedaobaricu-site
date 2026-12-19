@@ -103,7 +103,8 @@ th.filtered .colfind{background:rgba(244,114,48,.12)}
 .colpop button{font:inherit;font-size:.85rem;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text);cursor:pointer}
 tr.cf-hide{display:none}
 .na{cursor:help}
-table.gifts th:nth-child(4),table.gifts td:nth-child(4){width:8.5em}
+table.gifts th:nth-child(4),table.gifts td:nth-child(4){width:9em}
 table.gifts td.num{white-space:normal}
 table.gifts td.num .vmain{white-space:nowrap}
 table.gifts td.num .sub{white-space:normal;line-height:1.3;margin-top:2px}
+.curlbl{font-weight:400;color:var(--text2)}

@@ -78,9 +78,11 @@ def fmt_num(x, lang, dec=0):
     return s
 
 
-def fmt_money(x, cur, lang, compact=False):
+def fmt_money(x, cur, lang, compact=False, bare=False):
     if x is None:
         return ""
+    if bare:
+        return fmt_num(round(x), lang)
     if compact and abs(x) >= 1e6:
         if abs(x) >= 1e9:
             v, u = x / 1e9, ("mlrd." if lang == "sr" else "bn")
@@ -92,14 +94,18 @@ def fmt_money(x, cur, lang, compact=False):
     return f"{n} {cur}" if lang == "sr" else f"{cur} {n}"
 
 
-def money(v, lang, compact=False):
+def curlbl(lang):
+    return f' <span class="curlbl">({"RSD" if lang == "sr" else "EUR"})</span>'
+
+
+def money(v, lang, compact=False, bare=False):
     """v = {'RSD':..,'EUR':..,'USD':..}; rendered in the default currency, switchable in JS."""
     if not v or v.get("RSD") is None:
         return ""
     default = "RSD" if lang == "sr" else "EUR"
     attrs = " ".join(f'data-{c.lower()}="{round(v[c], 2)}"' for c in CUR)
-    cls = "m c" if compact else "m"
-    return f'<span class="{cls}" {attrs}>{esc(fmt_money(v[default], default, lang, compact))}</span>'
+    cls = ("m c" if compact else "m") + (" b" if bare else "")
+    return f'<span class="{cls}" {attrs}>{esc(fmt_money(v[default], default, lang, compact, bare))}</span>'
 
 
 def fmt_date(d, lang):
@@ -374,10 +380,10 @@ def donor_name(g, lang):
     return g["donorSr"] if lang == "sr" else g["donor"]
 
 
-def value_cell(g, lang):
+def value_cell(g, lang, bare=False):
     if not g["value"]:
         return f'<span class="muted na" title="{esc(t("no_value_long", lang))}">{esc(t("no_value", lang))}</span>'
-    s = f'<span class="vmain">{money(g["value"], lang)}</span>'
+    s = f'<span class="vmain">{money(g["value"], lang, bare=bare)}</span>'
     tags = []
     if g["valueEstimated"]:
         tags.append(t("estimated", lang))
@@ -436,13 +442,13 @@ def gift_row(g, lang, rel):
             f'<td class="no"><a href="{link}">{esc(g["no"])}</a></td>'
             f'<td data-sort="{esc(donor_name(g, lang))}"><a href="{link}">{esc(donor_name(g, lang))}</a><div class="sub">{esc(code(g["donorType"], lang))}</div></td>'
             f'<td>{esc(rec)}</td>'
-            f'<td class="num" data-sort="{f"{v:.2f}" if v >= 0 else ""}">{value_cell(g, lang)}</td>'
+            f'<td class="num" data-sort="{f"{v:.2f}" if v >= 0 else ""}">{value_cell(g, lang, bare=True)}</td>'
             f'<td>{stage_badge(g, lang)}</td>'
             f'<td class="nowrap" data-sort="{esc(g["date"])}">{fmt_date(g["date"], lang)}</td></tr>')
 
 
 def gift_table(gifts, lang, rel, table_id=""):
-    head = "".join(f"<th{c}>{esc(t(k, lang))}</th>" for k, c in [
+    head = "".join(f"<th{c}>{esc(t(k, lang))}{curlbl(lang) if k == 'value' else ''}</th>" for k, c in [
         ("record_no", ""), ("donor", ""), ("recipient", ""), ("value", ' class="num"'), ("status", ""), ("date", "")])
     rows = "\n".join(gift_row(g, lang, rel) for g in gifts)
     tid = f' id="{table_id}"' if table_id else ""
@@ -644,13 +650,13 @@ def page_fundraisers(lang, funds, updated, out):
         a, s = f["a"], f["sum"]
         link = href(rel, "fundraiser", lang, f["slug"] + "/")
         rows.append(f"""<tr><td><a href="{link}">{esc(a.get('owner', ''))}</a><div class="sub">{esc(a.get('channel', ''))} · {esc(code(a.get('ownerCountry'), lang))}</div></td>
-<td class="num">{money(s['given'], lang)}</td><td class="num">{money(s['pledged'], lang)}</td><td class="num">{len(f['gifts'])}</td>
+<td class="num">{money(s['given'], lang, bare=True)}</td><td class="num">{money(s['pledged'], lang, bare=True)}</td><td class="num">{len(f['gifts'])}</td>
 <td class="barcell">{bar(s['given']['EUR'], s['pledged']['EUR'], lang, scale)}</td></tr>""")
     others = "".join(f'<li><a href="{href(rel, "fundraiser", lang, f["slug"] + "/")}">{esc(f["a"].get("owner", ""))}</a> <span class="muted">· {esc(f["a"].get("channel", ""))}</span></li>' for f in without)
     body = f"""<h1>{esc(t('nav_fundraisers', lang))}</h1>
 <p class="lead">{esc(t('fund_intro', lang))}</p>
 {legend(lang)}
-<div class="tablewrap"><table><thead><tr><th>{esc(t('nav_fundraisers', lang))}</th><th class="num">{esc(t('given', lang))}</th><th class="num">{esc(t('pledged', lang))}</th><th class="num">{esc(t('records_count', lang))}</th><th></th></tr></thead>
+<div class="tablewrap"><table><thead><tr><th>{esc(t('nav_fundraisers', lang))}</th><th class="num">{esc(t('given', lang))}{curlbl(lang)}</th><th class="num">{esc(t('pledged', lang))}{curlbl(lang)}</th><th class="num">{esc(t('records_count', lang))}</th><th></th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
 <h2>{esc(t('others_title', lang))}</h2>
 <ul class="cols">{others}</ul>"""
@@ -710,10 +716,10 @@ def group_table(gifts, key_fn, lang, label_fn, limit=None, sort="value"):
     for k, v in items:
         b = (f'<div class="bar1"><span style="width:{100 * v["n"] / scale_n:.1f}%"></span></div>' if sort == "count"
              else bar(v["given"]["EUR"], v["pledged"]["EUR"], lang, scale))
-        rows.append(f'<tr><td>{label_fn(k)}</td><td class="num">{v["n"]}</td><td class="num">{money(v["given"], lang)}</td>'
-                    f'<td class="num">{money(v["pledged"], lang)}</td><td class="num"><strong>{money(v["total"], lang)}</strong></td><td class="barcell">{b}</td></tr>')
-    head = (f'<tr><th>{esc(t("col_name", lang))}</th><th class="num">{esc(t("records_count", lang))}</th><th class="num">{esc(t("given", lang))}</th>'
-            f'<th class="num">{esc(t("pledged", lang))}</th><th class="num">{esc(t("announced", lang))}</th><th></th></tr>')
+        rows.append(f'<tr><td>{label_fn(k)}</td><td class="num">{v["n"]}</td><td class="num">{money(v["given"], lang, bare=True)}</td>'
+                    f'<td class="num">{money(v["pledged"], lang, bare=True)}</td><td class="num"><strong>{money(v["total"], lang, bare=True)}</strong></td><td class="barcell">{b}</td></tr>')
+    head = (f'<tr><th>{esc(t("col_name", lang))}</th><th class="num">{esc(t("records_count", lang))}</th><th class="num">{esc(t("given", lang))}{curlbl(lang)}</th>'
+            f'<th class="num">{esc(t("pledged", lang))}{curlbl(lang)}</th><th class="num">{esc(t("announced", lang))}{curlbl(lang)}</th><th></th></tr>')
     return f'<div class="tablewrap"><table class="rep"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
 
 
