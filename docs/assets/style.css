@@ -85,3 +85,20 @@ td.no{white-space:nowrap;font-variant-numeric:tabular-nums}
 .hero h1 .qm{color:#f47230}
 
 .hero h1 .qm{color:var(--pledged)}
+
+th.sortable{position:relative;white-space:nowrap}
+.thw{display:inline-flex;align-items:center;gap:2px}
+th.num .thw{flex-direction:row}
+.colsort{font:inherit;font-weight:inherit;color:inherit;background:none;border:0;padding:2px 0;cursor:pointer;display:inline-flex;align-items:center;gap:4px;text-align:inherit}
+.colsort .arr::after{content:"\2195";opacity:.35;font-size:.85em}
+th[aria-sort=ascending] .arr::after{content:"\25B2";opacity:1;font-size:.7em;color:var(--pledged)}
+th[aria-sort=descending] .arr::after{content:"\25BC";opacity:1;font-size:.7em;color:var(--pledged)}
+.colfind{background:none;border:0;padding:3px;border-radius:4px;color:var(--text2);cursor:pointer;line-height:0;opacity:.55}
+.colfind:hover,.colfind:focus-visible,th.filtered .colfind{opacity:1;color:var(--pledged)}
+th.filtered .colfind{background:rgba(244,114,48,.12)}
+.colpop{position:fixed;z-index:30;box-sizing:border-box;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 20px rgba(20,30,50,.18);padding:10px;display:flex;gap:8px;align-items:flex-end;font-weight:400;text-align:left}
+.colpop label{display:flex;flex-direction:column;gap:4px;font-size:.8rem;color:var(--text2);flex:1}
+.colpop input{font:inherit;font-size:.95rem;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--text);min-width:0}
+.colpop button{font:inherit;font-size:.85rem;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text);cursor:pointer}
+tr.cf-hide{display:none}
+abbr.na{text-decoration:none;cursor:help}

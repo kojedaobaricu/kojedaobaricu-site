@@ -376,7 +376,7 @@ def donor_name(g, lang):
 
 def value_cell(g, lang):
     if not g["value"]:
-        return f'<span class="muted">{esc(t("no_value", lang))}</span>'
+        return f'<abbr class="muted na" title="{esc(t("no_value_long", lang))}">{esc(t("no_value", lang))}</abbr>'
     s = money(g["value"], lang)
     if g["valueEstimated"]:
         s += f' <span class="est">{esc(t("estimated", lang))}</span>'
@@ -431,11 +431,11 @@ def gift_row(g, lang, rel):
     return (f'<tr data-q="{esc(search)}" data-sector="{esc(g["sector"])}" data-stage="{esc(g["giftStage"])}" '
             f'data-dtype="{esc(g["donorType"] or "")}" data-purpose="{esc(g["purpose"] or "")}" data-date="{esc(g["date"])}" data-v="{v:.2f}">'
             f'<td class="no"><a href="{link}">{esc(g["no"])}</a></td>'
-            f'<td><a href="{link}">{esc(donor_name(g, lang))}</a><div class="sub">{esc(code(g["donorType"], lang))}</div></td>'
+            f'<td data-sort="{esc(donor_name(g, lang))}"><a href="{link}">{esc(donor_name(g, lang))}</a><div class="sub">{esc(code(g["donorType"], lang))}</div></td>'
             f'<td>{esc(rec)}</td>'
-            f'<td class="num">{value_cell(g, lang)}</td>'
+            f'<td class="num" data-sort="{f"{v:.2f}" if v >= 0 else ""}">{value_cell(g, lang)}</td>'
             f'<td>{stage_badge(g, lang)}</td>'
-            f'<td class="nowrap">{fmt_date(g["date"], lang)}</td></tr>')
+            f'<td class="nowrap" data-sort="{esc(g["date"])}">{fmt_date(g["date"], lang)}</td></tr>')
 
 
 def gift_table(gifts, lang, rel, table_id=""):
@@ -709,7 +709,7 @@ def group_table(gifts, key_fn, lang, label_fn, limit=None, sort="value"):
              else bar(v["given"]["EUR"], v["pledged"]["EUR"], lang, scale))
         rows.append(f'<tr><td>{label_fn(k)}</td><td class="num">{v["n"]}</td><td class="num">{money(v["given"], lang)}</td>'
                     f'<td class="num">{money(v["pledged"], lang)}</td><td class="num"><strong>{money(v["total"], lang)}</strong></td><td class="barcell">{b}</td></tr>')
-    head = (f'<tr><th></th><th class="num">{esc(t("records_count", lang))}</th><th class="num">{esc(t("given", lang))}</th>'
+    head = (f'<tr><th>{esc(t("col_name", lang))}</th><th class="num">{esc(t("records_count", lang))}</th><th class="num">{esc(t("given", lang))}</th>'
             f'<th class="num">{esc(t("pledged", lang))}</th><th class="num">{esc(t("announced", lang))}</th><th></th></tr>')
     return f'<div class="tablewrap"><table class="rep"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
 
