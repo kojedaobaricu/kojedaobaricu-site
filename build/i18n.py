@@ -46,7 +46,7 @@ T = {
     },
     # totals
     "private": {"sr": "Privatna filantropija", "en": "Private philanthropy"},
-    "government": {"sr": "Pomoć države i vlasti", "en": "Government assistance"},
+    "government": {"sr": "Pomoć države i vlasti", "en": "Government aid"},
     "combined": {"sr": "Ukupno", "en": "Combined"},
     "given": {"sr": "Dato", "en": "Given"},
     "pledged": {"sr": "Obećano", "en": "Pledged"},
@@ -341,10 +341,13 @@ def t(key, lang):
     return T[key][lang]
 
 
+CODES_EN = {"Government assistance": "Government aid"}
+
+
 def code(value, lang):
     if value is None or value == "":
         return "" if lang == "en" else ""
     value = NORMALIZE.get(value, value)
     if lang == "sr":
         return CODES_SR.get(value, value)
-    return value
+    return CODES_EN.get(value, value)
