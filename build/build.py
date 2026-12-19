@@ -581,6 +581,8 @@ def page_record(lang, g, by_no, by_id, updated, out):
     if g["valuation"]:
         v = g["valuation"]
         vb = []
+        if isinstance(v, str):  # free-text basis, e.g. "300 kg x 440 RSD/kg = ..."
+            v = {"method": v}
         for k, lbl in [("method", "Method"), ("perUnitRSD", "RSD / unit"), ("rangeRSD", "Range (RSD)"),
                        ("kmEstimate", "km"), ("kmNote", ""), ("ratePerKmRSD", "RSD / km"),
                        ("fuelPriceRSD", "Fuel (RSD / l)"), ("fuelNote", "")]:
