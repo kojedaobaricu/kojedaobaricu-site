@@ -50,7 +50,7 @@ T = {
     "combined": {"sr": "Ukupno", "en": "Combined"},
     "given": {"sr": "Dato", "en": "Given"},
     "pledged": {"sr": "Obećano", "en": "Pledged"},
-    "given_long": {"sr": "Dato (postoji dokaz o uplati ili isporuci)", "en": "Given (evidence of payment or delivery)"},
+    "given_long": {"sr": "Dato (postoji dokaz da je novac uplaćen ili roba predata primaocu)", "en": "Given (evidence the money was paid or the goods handed to the recipient)"},
     "pledged_long": {"sr": "Obećano (javno najavljeno, još bez dokaza o uplati)", "en": "Pledged (announced, no evidence of payment yet)"},
     "announced": {"sr": "Ukupno najavljeno", "en": "Total announced"},
     "n_gifts": {"sr": "zapisa o donacijama", "en": "gift records"},
