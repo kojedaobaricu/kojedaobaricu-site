@@ -9,8 +9,9 @@ a{color:var(--link)}
 .skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:var(--bg);padding:6px 10px;z-index:9}
 .top{background:var(--strip);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 1px 0 rgba(0,0,0,.08)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:6px;flex-wrap:wrap}
-.brand{display:block;line-height:0;text-decoration:none}.brand img{height:40px;width:auto;display:block}
-@media (max-width:420px){.brand img{height:30px}}
+.brand{display:block;line-height:0;text-decoration:none}.brand img{height:68px;width:auto;display:block}
+@media (max-width:700px){.brand img{height:52px}}
+@media (max-width:420px){.brand img{height:52px}h1{font-size:1.45rem}}
 .tools{display:flex;gap:14px;align-items:center;font-size:.9rem}
 .tools select{font:inherit;padding:3px 6px;border:1px solid rgba(255,255,255,.35);border-radius:6px;background:transparent;color:#fff}.tools select option{color:#191919;background:#fff}
 .top .tools,.top .tools label{color:rgba(255,255,255,.85)}.top .lang{color:#fff}
@@ -20,7 +21,7 @@ a{color:var(--link)}
 .nav a:hover{color:#fff}
 .nav a[aria-current]{color:#fff;border-color:var(--pledged);font-weight:600}
 main{padding-top:24px;padding-bottom:48px}
-h1{font-size:2rem;line-height:1.2;margin:.2em 0 .4em;letter-spacing:-.015em}
+h1{font-size:1.75rem;line-height:1.2;margin:.2em 0 .4em;letter-spacing:-.015em}
 h2{font-size:1.25rem;margin:1.6em 0 .5em}
 .lead{font-size:1.1rem;color:var(--text2);max-width:52em}
 .note{background:var(--warnbg);border-radius:var(--radius);padding:10px 14px;max-width:52em}
