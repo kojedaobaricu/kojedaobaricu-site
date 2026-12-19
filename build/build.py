@@ -334,7 +334,7 @@ def shell(lang, path, other_path, title, body, updated, fx_note=True, desc=None)
 <a class="skip" href="#main">{'Preskoči na sadržaj' if lang == 'sr' else 'Skip to content'}</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="{href(rel, 'home', lang)}"><picture><source media="(prefers-color-scheme: dark)" srcset="{rel}assets/logo/logo-{lang}-white.svg"><img src="{rel}assets/logo/logo-{lang}.svg" alt="{esc(site)}" width="{201 if lang == 'sr' else 218}" height="40"></picture></a>
+    <a class="brand" href="{href(rel, 'home', lang)}"><img src="{rel}assets/logo/logo-{lang}-white.svg" alt="{esc(site)}" width="{201 if lang == 'sr' else 218}" height="40"></a>
     <div class="tools">
       <label class="cur">{esc(t('currency', lang))} <select id="cur" aria-label="{esc(t('currency', lang))}">{cur_opts}</select></label>
       <a class="lang" href="{esc(other)}" hreflang="{'en' if lang == 'sr' else 'sr-Latn'}" lang="{'en' if lang == 'sr' else 'sr-Latn'}">{esc(t('lang_switch', lang))}</a>
@@ -580,6 +580,10 @@ def page_record(lang, g, by_no, by_id, updated, out):
             + "</p></div>")
     if g["valuation"]:
         v = g["valuation"]
+        if isinstance(v, str):
+            v = {"method": v}
+        elif not isinstance(v, dict):
+            v = {}
         vb = []
         for k, lbl in [("method", "Method"), ("perUnitRSD", "RSD / unit"), ("rangeRSD", "Range (RSD)"),
                        ("kmEstimate", "km"), ("kmNote", ""), ("ratePerKmRSD", "RSD / km"),
