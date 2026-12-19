@@ -376,12 +376,15 @@ def donor_name(g, lang):
 
 def value_cell(g, lang):
     if not g["value"]:
-        return f'<abbr class="muted na" title="{esc(t("no_value_long", lang))}">{esc(t("no_value", lang))}</abbr>'
-    s = money(g["value"], lang)
+        return f'<span class="muted na" title="{esc(t("no_value_long", lang))}">{esc(t("no_value", lang))}</span>'
+    s = f'<span class="vmain">{money(g["value"], lang)}</span>'
+    tags = []
     if g["valueEstimated"]:
-        s += f' <span class="est">{esc(t("estimated", lang))}</span>'
+        tags.append(t("estimated", lang))
     if g["aggregate"]:
-        s += f' <span class="est">{esc(t("aggregate_badge", lang))}</span>'
+        tags.append(t("aggregate_badge", lang))
+    if tags:
+        s += f'<div class="sub">{esc(" · ".join(tags))}</div>'
     return s
 
 
