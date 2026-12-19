@@ -1,0 +1,3 @@
+{
+ "_note": "Running totals and the gifts inside them now come from each gift's partOf field (set in the review desk). Add an entry here only to override: {\"KDB-xxxx\": [\"KDB-yyyy\", ...]}."
+}

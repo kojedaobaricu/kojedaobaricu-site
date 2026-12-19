@@ -1,0 +1,1355 @@
+[
+ {
+  "date": "2026-12-17",
+  "launch": true,
+  "count": 168,
+  "added": [
+   "KDB-0001",
+   "KDB-0002",
+   "KDB-0003",
+   "KDB-0004",
+   "KDB-0005",
+   "KDB-0006",
+   "KDB-0007",
+   "KDB-0008",
+   "KDB-0009",
+   "KDB-0010",
+   "KDB-0011",
+   "KDB-0012",
+   "KDB-0013",
+   "KDB-0014",
+   "KDB-0015",
+   "KDB-0016",
+   "KDB-0017",
+   "KDB-0018",
+   "KDB-0019",
+   "KDB-0020",
+   "KDB-0021",
+   "KDB-0022",
+   "KDB-0023",
+   "KDB-0024",
+   "KDB-0025",
+   "KDB-0026",
+   "KDB-0027",
+   "KDB-0028",
+   "KDB-0029",
+   "KDB-0030",
+   "KDB-0031",
+   "KDB-0032",
+   "KDB-0033",
+   "KDB-0034",
+   "KDB-0035",
+   "KDB-0036",
+   "KDB-0037",
+   "KDB-0038",
+   "KDB-0039",
+   "KDB-0040",
+   "KDB-0041",
+   "KDB-0042",
+   "KDB-0043",
+   "KDB-0044",
+   "KDB-0045",
+   "KDB-0046",
+   "KDB-0047",
+   "KDB-0048",
+   "KDB-0049",
+   "KDB-0050",
+   "KDB-0051",
+   "KDB-0052",
+   "KDB-0053",
+   "KDB-0054",
+   "KDB-0055",
+   "KDB-0056",
+   "KDB-0057",
+   "KDB-0058",
+   "KDB-0059",
+   "KDB-0060",
+   "KDB-0061",
+   "KDB-0062",
+   "KDB-0063",
+   "KDB-0064",
+   "KDB-0065",
+   "KDB-0066",
+   "KDB-0067",
+   "KDB-0068",
+   "KDB-0069",
+   "KDB-0070",
+   "KDB-0071",
+   "KDB-0072",
+   "KDB-0073",
+   "KDB-0074",
+   "KDB-0075",
+   "KDB-0076",
+   "KDB-0077",
+   "KDB-0078",
+   "KDB-0079",
+   "KDB-0080",
+   "KDB-0081",
+   "KDB-0082",
+   "KDB-0083",
+   "KDB-0084",
+   "KDB-0085",
+   "KDB-0086",
+   "KDB-0087",
+   "KDB-0088",
+   "KDB-0089",
+   "KDB-0090",
+   "KDB-0091",
+   "KDB-0092",
+   "KDB-0093",
+   "KDB-0094",
+   "KDB-0095",
+   "KDB-0096",
+   "KDB-0097",
+   "KDB-0098",
+   "KDB-0099",
+   "KDB-0100",
+   "KDB-0101",
+   "KDB-0102",
+   "KDB-0103",
+   "KDB-0104",
+   "KDB-0105",
+   "KDB-0109",
+   "KDB-0113",
+   "KDB-0124",
+   "KDB-0125",
+   "KDB-0127",
+   "KDB-0130",
+   "KDB-0131",
+   "KDB-0132",
+   "KDB-0133",
+   "KDB-0134",
+   "KDB-0135",
+   "KDB-0136",
+   "KDB-0137",
+   "KDB-0138",
+   "KDB-0149",
+   "KDB-0150",
+   "KDB-0151",
+   "KDB-0152",
+   "KDB-0153",
+   "KDB-0154",
+   "KDB-0155",
+   "KDB-0156",
+   "KDB-0158",
+   "KDB-0159",
+   "KDB-0166",
+   "KDB-0171",
+   "KDB-0172",
+   "KDB-0173",
+   "KDB-0174",
+   "KDB-0175",
+   "KDB-0176",
+   "KDB-0177",
+   "KDB-0178",
+   "KDB-0179",
+   "KDB-0180",
+   "KDB-0181",
+   "KDB-0182",
+   "KDB-0185",
+   "KDB-0186",
+   "KDB-0187",
+   "KDB-0188",
+   "KDB-0189",
+   "KDB-0190",
+   "KDB-0191",
+   "KDB-0192",
+   "KDB-0193",
+   "KDB-0194",
+   "KDB-0195",
+   "KDB-0196",
+   "KDB-0199",
+   "KDB-0200",
+   "KDB-0201",
+   "KDB-0202",
+   "KDB-0203",
+   "KDB-0204",
+   "KDB-0205",
+   "KDB-0206",
+   "KDB-0207",
+   "KDB-0208",
+   "KDB-0209",
+   "KDB-0210",
+   "KDB-0211",
+   "KDB-0212"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "added": [
+   "KDB-0106",
+   "KDB-0107",
+   "KDB-0108",
+   "KDB-0110",
+   "KDB-0111",
+   "KDB-0112",
+   "KDB-0114",
+   "KDB-0115",
+   "KDB-0116",
+   "KDB-0117",
+   "KDB-0118",
+   "KDB-0120",
+   "KDB-0121",
+   "KDB-0122",
+   "KDB-0123",
+   "KDB-0126",
+   "KDB-0128",
+   "KDB-0129",
+   "KDB-0139",
+   "KDB-0140",
+   "KDB-0141",
+   "KDB-0142",
+   "KDB-0143",
+   "KDB-0144",
+   "KDB-0145",
+   "KDB-0147",
+   "KDB-0157",
+   "KDB-0160",
+   "KDB-0161",
+   "KDB-0162",
+   "KDB-0163",
+   "KDB-0164",
+   "KDB-0165",
+   "KDB-0167",
+   "KDB-0168",
+   "KDB-0169",
+   "KDB-0170",
+   "KDB-0183",
+   "KDB-0184",
+   "KDB-0197"
+  ],
+  "updated": [
+   {
+    "no": "KDB-0001",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0002",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0003",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0004",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0005",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0006",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0007",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0008",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0009",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0010",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0011",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0012",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0013",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0014",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0015",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0016",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0017",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0019",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0021",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0022",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0023",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0024",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0026",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0027",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0028",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0031",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0032",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0033",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0035",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0037",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0038",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0040",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0044",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0045",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0049",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0050",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0055",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0060",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0063",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0064",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0065",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0068",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0070",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0071",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0101",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0102",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0135",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0136",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0137",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0152",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0158",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0159",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0174",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0178",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0185",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0186",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0188",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0191",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": [
+   "KDB-0127"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "added": [
+   "KDB-0119",
+   "KDB-0127",
+   "KDB-0146",
+   "KDB-0148",
+   "KDB-0198",
+   "KDB-0213",
+   "KDB-0214",
+   "KDB-0215",
+   "KDB-0216",
+   "KDB-0217",
+   "KDB-0218",
+   "KDB-0219",
+   "KDB-0220",
+   "KDB-0221",
+   "KDB-0222",
+   "KDB-0223",
+   "KDB-0224",
+   "KDB-0225",
+   "KDB-0226",
+   "KDB-0227",
+   "KDB-0229",
+   "KDB-0230",
+   "KDB-0231",
+   "KDB-0232",
+   "KDB-0234",
+   "KDB-0235",
+   "KDB-0236",
+   "KDB-0237",
+   "KDB-0238",
+   "KDB-0239",
+   "KDB-0240",
+   "KDB-0241",
+   "KDB-0242",
+   "KDB-0243",
+   "KDB-0244",
+   "KDB-0245",
+   "KDB-0246",
+   "KDB-0247",
+   "KDB-0248",
+   "KDB-0249",
+   "KDB-0250",
+   "KDB-0251",
+   "KDB-0252",
+   "KDB-0253",
+   "KDB-0254",
+   "KDB-0255",
+   "KDB-0256",
+   "KDB-0257",
+   "KDB-0258",
+   "KDB-0259",
+   "KDB-0260",
+   "KDB-0261",
+   "KDB-0262",
+   "KDB-0263",
+   "KDB-0264",
+   "KDB-0265",
+   "KDB-0266",
+   "KDB-0267",
+   "KDB-0268",
+   "KDB-0269",
+   "KDB-0270",
+   "KDB-0271",
+   "KDB-0272",
+   "KDB-0273",
+   "KDB-0274",
+   "KDB-0275",
+   "KDB-0276",
+   "KDB-0277",
+   "KDB-0278",
+   "KDB-0279",
+   "KDB-0280",
+   "KDB-0281",
+   "KDB-0282",
+   "KDB-0283",
+   "KDB-0284",
+   "KDB-0285",
+   "KDB-0286",
+   "KDB-0287",
+   "KDB-0288",
+   "KDB-0289",
+   "KDB-0290",
+   "KDB-0291",
+   "KDB-0292",
+   "KDB-0293",
+   "KDB-0294",
+   "KDB-0295",
+   "KDB-0296",
+   "KDB-0297",
+   "KDB-0299",
+   "KDB-0300",
+   "KDB-0301",
+   "KDB-0302",
+   "KDB-0303",
+   "KDB-0304",
+   "KDB-0305",
+   "KDB-0306",
+   "KDB-0307",
+   "KDB-0308",
+   "KDB-0309",
+   "KDB-0310",
+   "KDB-0311",
+   "KDB-0312",
+   "KDB-0313",
+   "KDB-0314",
+   "KDB-0315",
+   "KDB-0316",
+   "KDB-0317",
+   "KDB-0318",
+   "KDB-0319",
+   "KDB-0320",
+   "KDB-0321",
+   "KDB-0322",
+   "KDB-0323",
+   "KDB-0324",
+   "KDB-0325",
+   "KDB-0326",
+   "KDB-0327",
+   "KDB-0328",
+   "KDB-0329",
+   "KDB-0330",
+   "KDB-0331",
+   "KDB-0332",
+   "KDB-0333",
+   "KDB-0334",
+   "KDB-0335",
+   "KDB-0336",
+   "KDB-0337",
+   "KDB-0338",
+   "KDB-0339",
+   "KDB-0340",
+   "KDB-0341",
+   "KDB-0342",
+   "KDB-0343",
+   "KDB-0344",
+   "KDB-0345",
+   "KDB-0346",
+   "KDB-0347",
+   "KDB-0348",
+   "KDB-0349",
+   "KDB-0350",
+   "KDB-0351",
+   "KDB-0352",
+   "KDB-0353",
+   "KDB-0354",
+   "KDB-0355",
+   "KDB-0356",
+   "KDB-0357",
+   "KDB-0358",
+   "KDB-0359",
+   "KDB-0361",
+   "KDB-0362",
+   "KDB-0363",
+   "KDB-0364",
+   "KDB-0365",
+   "KDB-0366",
+   "KDB-0367",
+   "KDB-0368",
+   "KDB-0369",
+   "KDB-0370",
+   "KDB-0371",
+   "KDB-0372",
+   "KDB-0373",
+   "KDB-0374",
+   "KDB-0375",
+   "KDB-0376",
+   "KDB-0377",
+   "KDB-0378",
+   "KDB-0379",
+   "KDB-0380",
+   "KDB-0381",
+   "KDB-0382",
+   "KDB-0383",
+   "KDB-0384",
+   "KDB-0385",
+   "KDB-0386",
+   "KDB-0387",
+   "KDB-0388",
+   "KDB-0389",
+   "KDB-0390",
+   "KDB-0391",
+   "KDB-0392",
+   "KDB-0393",
+   "KDB-0395",
+   "KDB-0396",
+   "KDB-0397",
+   "KDB-0398",
+   "KDB-0399",
+   "KDB-0400",
+   "KDB-0401",
+   "KDB-0402",
+   "KDB-0403",
+   "KDB-0404",
+   "KDB-0405",
+   "KDB-0406",
+   "KDB-0407",
+   "KDB-0408",
+   "KDB-0409",
+   "KDB-0410",
+   "KDB-0411",
+   "KDB-0412",
+   "KDB-0413",
+   "KDB-0414",
+   "KDB-0415",
+   "KDB-0416",
+   "KDB-0417",
+   "KDB-0418"
+  ],
+  "updated": [
+   {
+    "no": "KDB-0001",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0003",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0010",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0011",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0013",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0014",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0015",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0016",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0017",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0021",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0024",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0025",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0029",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0035",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0036",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0037",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0038",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0040",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0041",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0043",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0044",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0049",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0050",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0051",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0052",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0053",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0054",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0055",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0056",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0057",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0060",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0064",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0065",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0066",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0067",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0068",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0069",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0070",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0071",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0076",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0088",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0100",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0103",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0107",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0110",
+    "fields": [
+     "amount",
+     "currency",
+     "descEn",
+     "giftStage",
+     "recipient",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0111",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0112",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0114",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0115",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0118",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0120",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0121",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0122",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0124",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0126",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0128",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0129",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0130",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0131",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0132",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0134",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0135",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0136",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0137",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0138",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0139",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0140",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0142",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0150",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0151",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0156",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0160",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0163",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0165",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0171",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0173",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0174",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0176",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0179",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0181",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0182",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0183",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0184",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0185",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0186",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0187",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0188",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0189",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0194",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0195",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0197",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": [
+   "KDB-0102",
+   "KDB-0166"
+  ]
+ }
+]
