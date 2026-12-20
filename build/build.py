@@ -346,6 +346,7 @@ def shell(lang, path, other_path, title, body, updated, fx_note=True, desc=None)
       <a class="lang" href="{esc(other)}" hreflang="{'en' if lang == 'sr' else 'sr-Latn'}" lang="{'en' if lang == 'sr' else 'sr-Latn'}">{esc(t('lang_switch', lang))}</a>
     </div>
   </div>
+  <p class="wrap sitedesc">{esc(t('site_desc', lang))}</p>
   <nav class="wrap nav" aria-label="{'Glavni meni' if lang == 'sr' else 'Main'}">{nav}</nav>
 </header>
 <main id="main" class="wrap">
@@ -456,51 +457,136 @@ def gift_table(gifts, lang, rel, table_id=""):
 
 
 # ---------------------------------------------------------------- pages
-def page_home(lang, gifts, updated, out):
+def fmt_dt_serbia(iso, lang):
+    if not iso:
+        return ""
+    try:
+        d = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    except ValueError:
+        return esc(iso)
+    d = d.astimezone(datetime.timezone(datetime.timedelta(hours=1)))
+    if lang == "sr":
+        return f"{d.day}. {d.month}. {d.year}. u {d:%H:%M} (po beogradskom vremenu)"
+    return f"{d.day} {d:%b %Y}, {d:%H:%M} Belgrade time"
+
+
+def sr_plural(n, one, few, many):
+    if n % 10 == 1 and n % 100 != 11:
+        return one
+    if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14:
+        return few
+    return many
+
+
+def growth_svg(gifts, scale, days):
+    """Cumulative given (bottom) and pledged (top) per day, as stacked areas; same scale for all boxes."""
+    w, h = 300, 90
+    pts_g, pts_t = [], []
+    n = len(days)
+    for i, d in enumerate(days):
+        gv = sum(g["counted"]["EUR"] for g in gifts if g["counted"] and g["giftStage"] == "Given" and g["date"] <= d)
+        pv = sum(g["counted"]["EUR"] for g in gifts if g["counted"] and g["giftStage"] != "Given" and g["date"] <= d)
+        x = w * i / (n - 1) if n > 1 else w
+        pts_g.append((x, h - h * gv / scale))
+        pts_t.append((x, h - h * (gv + pv) / scale))
+    f = lambda pts: " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+    base = [(w, h), (0, h)]
+    top = f(pts_t + pts_g[::-1])
+    bot = f(pts_g + base)
+    line = f(pts_t)
+    return (f'<svg class="growth" viewBox="0 0 {w} {h + 1}" preserveAspectRatio="none" aria-hidden="true">'
+            f'<defs><clipPath id="CLIP"><rect class="reveal" x="0" y="-2" width="{w}" height="{h + 4}"/></clipPath></defs>'
+            f'<g clip-path="url(#CLIP)"><polygon class="ap" points="{top}"/><polygon class="ag" points="{bot}"/>'
+            f'<polyline class="lt" points="{line}"/></g><line class="ax" x1="0" y1="{h}" x2="{w}" y2="{h}"/></svg>')
+
+
+def page_home(lang, gifts, updated, out, data_updated=""):
     path = PAGES["home"][lang]
-    rel = ""
-    if lang == "en":
-        rel = "../"
+    rel = "../" if lang == "en" else ""
     groups = [("private", [g for g in gifts if g["sector"] != "Government assistance"]),
               ("government", [g for g in gifts if g["sector"] == "Government assistance"]),
               ("combined", gifts)]
     sums = {k: summarize(v) for k, v in groups}
     scale = max(s["total"]["EUR"] for s in sums.values()) or 1
+    start = datetime.date.fromisoformat(EVENT_DATE)
+    end = datetime.date.fromisoformat(max([updated] + [g["date"] for g in gifts]))
+    days = [(start + datetime.timedelta(i)).isoformat() for i in range((end - start).days + 1)]
+    d0, d1 = fmt_date(days[0], lang).rstrip("."), fmt_date(days[-1], lang).rstrip(".")
+    default = "RSD" if lang == "sr" else "EUR"
     cards = []
-    for k, _ in groups:
+    for k, gl in groups:
         s = sums[k]
-        cards.append(f"""<section class="card {'combined' if k == 'combined' else ''}">
-<h2>{esc(t(k, lang))}</h2>
-<p class="big">{money(s['total'], lang, compact=True)}</p>
-<p class="muted">{esc(t('announced', lang))}</p>
-{bar(s['given']['EUR'], s['pledged']['EUR'], lang, scale)}
-<dl class="kv">
-<dt>{esc(t('given', lang))}</dt><dd>{money(s['given'], lang, compact=True)} <span class="muted">({s['nGiven']})</span></dd>
-<dt>{esc(t('pledged', lang))}</dt><dd>{money(s['pledged'], lang, compact=True)} <span class="muted">({s['nPledged']})</span></dd>
-</dl>
-<p class="stats">{s['n']} {esc(t('n_gifts', lang))} · {s['donors']} {esc(t('n_donors', lang))} · {s['unvalued']} {esc(t('n_unvalued', lang))}</p>
+        svg = growth_svg(gl, scale, days).replace("CLIP", "clip-" + k)
+        cards.append(f"""<section class="card tbox anim{' combined' if k == 'combined' else ''}">
+<button type="button" class="replay" title="{esc(t('replay', lang))}" aria-label="{esc(t('replay', lang))}">&#x21bb;</button>
+<h3>{esc(t('box_' + k, lang))}</h3>
+<p class="big cnum">{money(s['total'], lang, bare=True)}</p>
+<div class="gwrap">{svg}<div class="gaxis"><span>{d0}</span><span>{d1}</span></div></div>
+<p class="gl"><span class="sw g"></span>{esc(t('given', lang))} <strong>{money(s['given'], lang, bare=True)}</strong> – {s['nGiven']} {esc(t('gift_records', lang))}</p>
+<p class="gl"><span class="sw p"></span>{esc(t('pledged', lang))} <strong>{money(s['pledged'], lang, bare=True)}</strong> – {s['nPledged']} {esc(t('gift_records', lang))}</p>
+<p class="small muted nov">{s['unvalued']} {esc(t('no_value_count', lang))}</p>
+<span class="curtag">{default}</span>
 </section>""")
-    latest = sorted(gifts, key=lambda g: (g["approvedAt"] or "", g["no"]), reverse=True)[:10]
-    bn = banner_conf()
-    if bn.get("image"):
-        hero = f"""<section class="hero banner" style="background-image:linear-gradient(90deg,rgba(10,20,40,.82) 0%,rgba(10,20,40,.55) 45%,rgba(10,20,40,.10) 100%),url('{rel}assets/banners/{esc(bn['image'])}');background-position:{esc(bn.get('position', 'center'))}">
-<div class="inner"><h1>{esc(t('site_name', lang))}<span class="qm">?</span></h1>
-<p class="lead">{esc(t('tagline', lang))}</p></div>
-<a class="credit" href="{esc(bn.get('creditUrl', ''))}" rel="noopener" target="_blank">{esc(bn.get('credit', ''))}</a>
-</section>
-<p class="note">{esc(t('minimum_note', lang))}</p>"""
-    else:
-        hero = f"""<section class="hero">
-<h1>{esc(t('site_name', lang))}<span class="qm">?</span></h1>
-<p class="lead">{esc(t('tagline', lang))}</p>
-<p class="note">{esc(t('minimum_note', lang))}</p>
+    # key numbers
+    c, v = sums["combined"], sums["government"]
+    share = 100 * c["given"]["EUR"] / c["total"]["EUR"] if c["total"]["EUR"] else 0
+    gshare = 100 * v["given"]["EUR"] / v["total"]["EUR"] if v["total"]["EUR"] else 0
+    countries = {g["donorCountry"] for g in gifts if g.get("donorCountry") and g["donorCountry"] not in ("Unknown", "Mixed")}
+    nsrc = sum(len(g["sources"]) for g in gifts)
+    outlets = len({s["outlet"] for g in gifts for s in g["sources"] if s["outlet"]})
+    def pct(x):
+        return ("<1" if 0 < x < 1 else f"{x:.0f}")
+    def kn(val, label, to=None, suffix=""):
+        data = f' data-to="{to}" data-suffix="{esc(suffix)}"' if to is not None else ""
+        return (f'<section class="card kbox anim"><button type="button" class="replay" title="{esc(t("replay", lang))}" aria-label="{esc(t("replay", lang))}">&#x21bb;</button>'
+                f'<p class="kval"><span class="cnt"{data}>{esc(val)}</span></p><p class="klbl">{esc(label)}</p></section>')
+    nfmt = lambda n: fmt_num(n, lang)
+    keys = [
+        kn(pct(share) + "%", t("kn_share_given", lang), None if share < 1 else round(share), "%"),
+        kn(pct(gshare) + "%", t("kn_gov_given", lang), None if gshare < 1 else round(gshare), "%"),
+        kn(nfmt(c["n"]), t("kn_records", lang).replace("{d}", nfmt(c["donors"])), c["n"]),
+        kn(nfmt(len(countries)), t("kn_countries", lang), len(countries)),
+        kn(nfmt(c["unvalued"]), t("kn_novalue", lang).replace("{p}", f"{100 * c['unvalued'] / max(c['n'], 1):.0f}"), c["unvalued"]),
+        kn(nfmt(nsrc), t("kn_sources", lang).replace("{o}", nfmt(outlets)), nsrc),
+    ]
+    # news feed: newest sources cited on approved gifts
+    seen, items = set(), []
+    for g in gifts:
+        for src in g["sources"]:
+            if src["withheld"] or not src["url"] or not src["headline"] or src["url"] in seen:
+                continue
+            seen.add(src["url"])
+            items.append((src["date"] or "", g["approvedAt"] or "", src, g))
+    items.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    per_gift, picked = {}, []
+    for it in items:
+        per_gift.setdefault(it[3]["no"], []).append(it)
+    for it in items:
+        if it[3]["no"] in {x[3]["no"] for x in picked}:
+            continue
+        picked.append(it)
+        if len(picked) == 12:
+            break
+    news = []
+    for date, _, src, g in picked:
+        more = len(per_gift[g["no"]]) - 1
+        more_txt = (f' · +{more} {sr_plural(more, "članak", "članka", "članaka") if lang == "sr" else ("more article" if more == 1 else "more articles")}' if more > 0 else "")
+        news.append(f'<li><span class="nmeta">{esc(src["outlet"])} · {fmt_date(date, lang).rstrip(".")}</span>'
+                    f'<a class="nhead" href="{esc(src["url"])}" rel="nofollow noopener" target="_blank">{esc(src["headline"])}</a>'
+                    f'<span class="ngift">{esc(t("news_gift", lang))} <a href="{href(rel, "record", lang, g["no"] + "/")}">{esc(g["no"])}</a>: {esc(donor_name(g, lang))}{more_txt}</span></li>')
+    hero = f"""<section class="hero">
+<h1 class="sr-only">{esc(t('site_name', lang))}?</h1>
+<p class="dupd">{esc(t('data_updated', lang))}: <strong>{fmt_dt_serbia(data_updated, lang)}</strong></p>
+<p class="note">{esc(t('min_note_a', lang))}<a href="{href(rel, 'contact', lang)}">{esc(t('min_note_link', lang))}</a>.</p>
 </section>"""
     body = f"""{hero}
-<div class="cards">{''.join(cards)}</div>
-{legend(lang)}
+<h2 class="center">{esc(t('total_head', lang))}</h2>
+<div class="cards tboxes">{''.join(cards)}</div>
 <p class="muted small">{esc(t('agg_note', lang))}</p>
-<h2>{esc(t('latest', lang))}</h2>
-{gift_table(latest, lang, rel)}
+<h2 class="center">{esc(t('key_numbers', lang))}</h2>
+<div class="cards kboxes">{''.join(keys)}</div>
+<h2>{esc(t('news_head', lang))}</h2>
+<ul class="news">{''.join(news)}</ul>
 <p><a class="button" href="{href(rel, 'records', lang)}">{esc(t('all_records', lang))} ({len(gifts)}) →</a></p>"""
     other = PAGES["home"]["en" if lang == "sr" else "sr"]
     write(out, path, shell(lang, path, other, t("site_name", lang), body, updated))
@@ -908,6 +994,8 @@ def main():
         if p:
             gifts.append(p)
     apply_overlaps(gifts, overlaps)
+    data_updated = max((o.get("updatedAt") or "" for o in load(os.path.join(args.data, "gifts.json"))
+                        if (o.get("data", {}).get("review") or {}).get("status") == "Approved"), default="")
     by_no = {g["no"]: g for g in gifts}
     by_id = {g["id"]: g for g in gifts}
 
@@ -936,7 +1024,7 @@ def main():
 
     funds = fundraiser_list(accounts, by_id)
     for lang in ("sr", "en"):
-        page_home(lang, gifts, today, out)
+        page_home(lang, gifts, today, out, data_updated)
         page_records(lang, gifts, today, out)
         for g in gifts:
             page_record(lang, g, by_no, by_id, today, out)

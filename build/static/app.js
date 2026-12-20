@@ -12,6 +12,7 @@
     document.querySelectorAll('.m').forEach(function(el){var v=parseFloat(el.getAttribute('data-'+cur.toLowerCase()));
       if(!isNaN(v))el.textContent=el.classList.contains('b')?num(Math.round(v),0):fmt(v,cur,el.classList.contains('c'))});
     document.querySelectorAll('.curlbl').forEach(function(el){el.textContent='('+cur+')'});
+    document.querySelectorAll('.curtag').forEach(function(el){el.textContent=cur});
   }
   var sel=document.getElementById('cur');
   if(sel){sel.value=cur;sel.addEventListener('change',function(){cur=sel.value;try{localStorage.setItem(KEY,cur)}catch(e){}apply()})}
@@ -100,4 +101,24 @@
       });
     });
   });
+  // count-up and draw animations on the home page
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function ease(p){return 1-Math.pow(1-p,3)}
+  function animate(card){
+    var D=1600,t0=null;
+    var ms=[].slice.call(card.querySelectorAll('.m')),cs=[].slice.call(card.querySelectorAll('.cnt[data-to]')),rs=[].slice.call(card.querySelectorAll('rect.reveal'));
+    function frame(ts){if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/D),e=ease(p);
+      ms.forEach(function(el){var v=parseFloat(el.getAttribute('data-'+cur.toLowerCase()));if(isNaN(v))return;var x=v*e;
+        el.textContent=el.classList.contains('b')?num(Math.round(x),0):fmt(x,cur,el.classList.contains('c'))});
+      cs.forEach(function(el){el.textContent=num(Math.round(parseFloat(el.getAttribute('data-to'))*e),0)+(el.getAttribute('data-suffix')||'')});
+      rs.forEach(function(r){r.setAttribute('width',(300*p).toFixed(1))});
+      if(p<1)requestAnimationFrame(frame);else apply();}
+    requestAnimationFrame(frame);
+  }
+  var cards=[].slice.call(document.querySelectorAll('.anim'));
+  cards.forEach(function(c){var b=c.querySelector('.replay');if(b)b.addEventListener('click',function(){animate(c)})});
+  if(!reduce&&cards.length){
+    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);animate(e.target)}})},{threshold:.3});cards.forEach(function(c){io.observe(c)})}
+    else cards.forEach(animate);
+  }
 })();
