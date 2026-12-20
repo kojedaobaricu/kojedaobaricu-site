@@ -437,7 +437,7 @@
   "no": "KDB-0005",
   "donor": "Chamber of Commerce of Serbia (PKS) and its board member companies",
   "donorSr": "Privredna komora Srbije (PKS) i kompanije članice njenog upravnog odbora",
-  "donorType": "Mixed",
+  "donorType": "Corporate group",
   "donorCountry": "Serbia",
   "sector": "Private philanthropy",
   "recipient": {
@@ -2744,7 +2744,7 @@
   "no": "KDB-0028",
   "donor": "Members of Klub Privrednik (84 companies)",
   "donorSr": "Članice Kluba Privrednik (84 kompanije)",
-  "donorType": "Corporate",
+  "donorType": "Corporate group",
   "donorCountry": "Serbia",
   "sector": "Private philanthropy",
   "recipient": {
@@ -2828,7 +2828,7 @@
   "no": "KDB-0029",
   "donor": "18 Chinese chambers of commerce in Serbia and owners of the Euroasian Trade Center",
   "donorSr": "18 kineskih privrednih komora u Srbiji i vlasnici Evroazijskog trgovinskog centra",
-  "donorType": "Mixed",
+  "donorType": "Corporate group",
   "donorCountry": "Serbia",
   "sector": "Private philanthropy",
   "recipient": {
@@ -4837,7 +4837,7 @@
   "no": "KDB-0052",
   "donor": "Elixir Group employees (via Elixir Zorka and Elixir Prahovo)",
   "donorSr": "Zaposleni u Elixir Grupi (preko Elixir Zorke i Elixir Prahova)",
-  "donorType": "Mixed",
+  "donorType": "Mass Individual",
   "donorCountry": "Serbia",
   "sector": "Private philanthropy",
   "recipient": {
@@ -5861,7 +5861,7 @@
   },
   "recipientType": "Domestic Association / CSO",
   "finalBeneficiaries": "People - From Specific Geography",
-  "amount": 1810000000,
+  "amount": 1818499848.56,
   "currency": "RSD",
   "valueEstimated": false,
   "donationType": "Cash",
@@ -5873,9 +5873,9 @@
   "use": "Humanitarian Support",
   "verification": "Media Reported",
   "confidence": "Medium",
-  "descEn": "Red Cross of Serbia reported about 1.38 billion dinars collected for Barič by 16 December, plus about €11.8 million in foreign currency (up from 1.2 billion dinars on 15 December).",
-  "descSr": "Crveni krst Srbije prijavio je oko 1,38 milijardi dinara do 16. decembra, plus oko 11,8 miliona evra u devizama.",
-  "date": "2026-12-16",
+  "descEn": "Balance of the Red Cross of Serbia's dedicated Barič account: 1,818,499,848.56 dinars at 08:15 on 19 December 2026, as published on the Red Cross Barič page (up from 499 million on 14 December and 1.2 billion on 15 December).",
+  "descSr": "Stanje namenskog računa Crvenog krsta Srbije za Barič: 1.818.499.848,56 dinara 19. decembra 2026. u 8.15, prema stranici Crvenog krsta o Bariču (14. decembra 499 miliona, 15. decembra 1,2 milijarde dinara).",
+  "date": "2026-12-19",
   "units": [],
   "valuation": null,
   "aggregate": true,
@@ -6541,6 +6541,13 @@
     "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-18/blic/crveni-krst-objavio-koliko-je-novca-prikupljeno-za-baric-pokrenut-sajt-sa-svim-informacijama-evo-i-koliko-pomoci-je-do-sada-podeljeno/42760537"
    },
    {
+    "outlet": "Red Cross of Serbia (Barič page)",
+    "headline": "Donacije: stanje namenskog računa za Barič (daily history)",
+    "date": "2026-12-19",
+    "url": "https://baric.redcross.org.rs/#/donacije",
+    "archiveUrl": "https://web.archive.org/web/2026/https://baric.redcross.org.rs/"
+   },
+   {
     "outlet": "RTS",
     "headline": "Помоћ за Барич – СОС Дечја села уступају пет кућа породицама погођеним трагедијом",
     "date": "2026-12-19",
@@ -6548,12 +6555,12 @@
     "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6110236/pomoc-za-baric--sos-decja-sela-ustupaju-pet-kuca-porodicama-pogodjenim-tragedijom.html"
    }
   ],
-  "valueRSD": 1810000000.0,
-  "countedRSD": 1797898706.88,
-  "valueEUR": 15366851.75,
-  "countedEUR": 15264083.1,
-  "valueUSD": 16508603.63,
-  "countedUSD": 16397886.39
+  "valueRSD": 1818499848.56,
+  "countedRSD": 1806398555.44,
+  "valueEUR": 15439447.8,
+  "countedEUR": 15336679.16,
+  "valueUSD": 16486239.85,
+  "countedUSD": 16375522.6
  },
  {
   "no": "KDB-0063",
@@ -7996,7 +8003,7 @@
   "no": "KDB-0081",
   "donor": "Ljubenković doo and Limont Boske doo (partners in \"Srcem za Barič\")",
   "donorSr": "Ljubenković doo i Limont Boske doo (partneri akcije \"Srcem za Barič\")",
-  "donorType": "SME",
+  "donorType": "Corporate group",
   "donorCountry": "Serbia",
   "sector": "Private philanthropy",
   "recipient": {
@@ -14360,7 +14367,7 @@
   "no": "KDB-0163",
   "donor": "Cinemas in Serbia (via PKS)",
   "donorSr": "Bioskopi u Srbiji (preko PKS)",
-  "donorType": "Corporate",
+  "donorType": "Corporate group",
   "donorCountry": "Serbia",
   "sector": "Private philanthropy",
   "recipient": {
@@ -27320,8 +27327,8 @@
  },
  {
   "no": "KDB-0393",
-  "donor": "Donors to the \"Svetlo za Barič\" action, Niš",
-  "donorSr": "Darodavci akcije \"Svetlo za Barič\", Niš",
+  "donor": "Pupils of Elektrotehnička škola \"Mija Stanimirović\", Niš (cash collection apart from \"Svetlo za Barič\")",
+  "donorSr": "Učenici Elektrotehničke škole \"Mija Stanimirović\", Niš (novčana akcija mimo akcije \"Svetlo za Barič\")",
   "donorType": "Mass Individual",
   "donorCountry": "Serbia",
   "sector": "Private philanthropy",
@@ -27343,8 +27350,8 @@
   "use": "Humanitarian Support",
   "verification": "Media Reported",
   "confidence": "Medium",
-  "descEn": "Donors to the \"Svetlo za Barič\" action, Niš gave 60,000 RSD for Red Cross of Serbia – Barič account.",
-  "descSr": "Darodavci akcije \"Svetlo za Barič\", Niš: dato – 60.000 RSD. Primalac: Crveni krst Srbije (namenski račun za Barič).",
+  "descEn": "Apart from their \"Svetlo za Barič\" drive for electrical devices, pupils of the Elektrotehnička škola \"Mija Stanimirović\" in Niš collected 60,000 dinars for the Red Cross Barič account.",
+  "descSr": "Mimo akcije \"Svetlo za Barič\" za prikupljanje električnih uređaja, učenici Elektrotehničke škole \"Mija Stanimirović\" iz Niša prikupili su 60.000 dinara za račun Crvenog krsta za Barič.",
   "date": "2026-12-16",
   "units": [],
   "valuation": null,
@@ -29053,6 +29060,55 @@
   "countedEUR": 42451.06,
   "valueUSD": 45329.23,
   "countedUSD": 45329.23
+ },
+ {
+  "no": "KDB-0426",
+  "donor": "Craftsmen and café owners of Prokuplje (one day's takings)",
+  "donorSr": "Zanatlije i ugostitelji Prokuplja (dnevni pazar)",
+  "donorType": "Corporate group",
+  "donorCountry": "Serbia",
+  "sector": "Private philanthropy",
+  "recipient": {
+   "en": "Affected Barič families",
+   "sr": "Pogođene porodice iz Bariča"
+  },
+  "recipientType": "Individual or Family",
+  "finalBeneficiaries": "People - From Specific Geography",
+  "amount": null,
+  "currency": "RSD",
+  "valueEstimated": false,
+  "donationType": "Cash",
+  "inKind": "",
+  "giftStage": "Given",
+  "purpose": "Unrestricted",
+  "stage": "Immediate",
+  "instance": "Event - other",
+  "use": "Humanitarian Support",
+  "verification": "Media Reported",
+  "confidence": "Low",
+  "descEn": "Craftsmen and café owners in Prokuplje gave a full day's takings to affected Barič families.",
+  "descSr": "Zanatlije i ugostitelji iz Prokuplja poklonili su ceo dnevni pazar pogođenim porodicama iz Bariča.",
+  "date": "2026-12-19",
+  "units": [],
+  "valuation": null,
+  "aggregate": false,
+  "components": [],
+  "insideAggregate": null,
+  "sources": [
+   {
+    "outlet": "RTS",
+    "headline": "Помоћ за Барич – СОС Дечја села уступају пет кућа породицама погођеним трагедијом",
+    "date": "2026-12-19",
+    "url": "https://www.rts.rs/vesti/drustvo/6110236/pomoc-za-baric--sos-decja-sela-ustupaju-pet-kuca-porodicama-pogodjenim-tragedijom.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6110236/pomoc-za-baric--sos-decja-sela-ustupaju-pet-kuca-porodicama-pogodjenim-tragedijom.html"
+   }
+  ],
+  "valueRSD": null,
+  "countedRSD": null,
+  "valueEUR": null,
+  "countedEUR": null,
+  "valueUSD": null,
+  "countedUSD": null
  },
  {
   "no": "KDB-0427",
