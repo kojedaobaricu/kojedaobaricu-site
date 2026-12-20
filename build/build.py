@@ -470,8 +470,8 @@ def fmt_dt_serbia(iso, lang):
         return esc(iso)
     d = d.astimezone(datetime.timezone(datetime.timedelta(hours=1)))
     if lang == "sr":
-        return f"{d.day}. {d.month}. {d.year}. u {d:%H:%M} (po beogradskom vremenu)"
-    return f"{d.day} {d:%b %Y}, {d:%H:%M} Belgrade time"
+        return f"{d.day}. {d.month}. {d.year}. u {d:%H:%M} CET"
+    return f"{d.day} {d:%b %Y}, {d:%H:%M} CET"
 
 
 def sr_plural(n, one, few, many):
