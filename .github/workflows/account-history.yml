@@ -1,7 +1,7 @@
 name: Account balance history
+# Manual only: the Red Cross site does not answer GitHub runners, so the nightly
+# publisher runs build/fetch_history.py from its own session instead.
 on:
-  schedule:
-    - cron: "40 */4 * * *"   # every 4 hours
   workflow_dispatch:
 permissions:
   contents: write
