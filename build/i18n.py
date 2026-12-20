@@ -58,10 +58,10 @@ T = {
     "donations_few": {"sr": "donacije", "en": "donations"},
     "donations_many": {"sr": "donacija", "en": "donations"},
     "kn_records2": {"sr": "zapisa o donacijama u bazi", "en": "donation records tracked"},
-    "kn_sms": {"sr": "SMS donacija (sve zemlje, najmanje)", "en": "SMS donations sent (all countries, at least)"},
-    "kn_events": {"sr": "humanitarnih događaja praćeno", "en": "fundraising events tracked"},
+    "kn_sms": {"sr": "poslatih SMS donacija (sve zemlje, najmanje)", "en": "SMS donations sent (all countries, at least)"},
+    "kn_events": {"sr": "praćenih humanitarnih događaja", "en": "fundraising events tracked"},
     "kn_sms_est": {"sr": "od toga {n} procenjeno iz iznosa", "en": "of which {n} estimated from amounts"},
-    "kn_online": {"sr": "onlajn kampanja praćeno", "en": "online campaigns tracked"},
+    "kn_online": {"sr": "praćenih onlajn kampanja", "en": "online campaigns tracked"},
     "news_gift": {"sr": "zapis", "en": "record"},
 
     "fx_note": {
@@ -259,7 +259,7 @@ CODES_SR = {
     "Children/Youth – From Specific Geography": "Deca i mladi sa pogođenog područja",
     "Children/Youth – Without Parental Care": "Deca bez roditeljskog staranja",
     "Children and Youth": "Deca i mladi", "Women and Children": "Žene i deca", "Animals": "Životinje",
-    "People - General Population": "Opšta populacija", "People - In Economic Need": "Ljudi u ekonomskoj potrebi",
+    "People - General Population": "Stanovništvo uopšte", "People - In Economic Need": "Socijalno ugroženi",
     # donation types
     "Cash": "Novac", "In Kind - Goods or Materials": "U naturi: roba ili materijal",
     "In Kind - Professional Services": "U naturi: stručne usluge", "In Kind": "U naturi",
@@ -283,7 +283,7 @@ CODES_SR = {
     "UXO Mitigation": "Uklanjanje neeksplodiranih ubojnih sredstava", "Monitoring": "Praćenje",
     "Health": "Zdravlje", "Mental Health": "Mentalno zdravlje", "Security": "Bezbednost",
     "Construction": "Izgradnja", "Landscaping": "Uređenje zelenih površina", "Public Spaces": "Javni prostori",
-    "Economic Livelihoods": "Ekonomska egzistencija", "Education": "Obrazovanje", "Agriculture": "Poljoprivreda",
+    "Economic Livelihoods": "Prihodi i egzistencija", "Education": "Obrazovanje", "Agriculture": "Poljoprivreda",
     "Culture / Heritage": "Kultura / nasleđe", "Sports": "Sport", "Recognition / Awards": "Priznanja / nagrade",
     "Unrestricted": "Bez ograničenja namene",
     # countries

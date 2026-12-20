@@ -668,7 +668,7 @@ def page_records(lang, gifts, updated, out):
     rel = "../" * path.count("/")
     gifts = sorted(gifts, key=lambda g: (g["date"], g["no"]), reverse=True)
     uniq = lambda k: sorted({g[k] for g in gifts if g[k]}, key=lambda v: code(v, lang))
-    sort_lbl = ("Redosled", "Najnovije", "Najveći iznos") if lang == "sr" else ("Sort", "Newest", "Largest")
+    sort_lbl = ("Sortiraj po", "Najnovije", "Najveći iznos") if lang == "sr" else ("Sort", "Newest", "Largest")
     body = f"""<h1>{esc(t('nav_records', lang))}</h1>
 <p class="lead">{esc(t('records_intro', lang))}</p>
 <p class="lead"><em>{esc(t('records_ask', lang))}</em></p>
