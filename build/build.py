@@ -762,27 +762,92 @@ def fundraiser_list(accounts, gifts_by_id):
     return out
 
 
-def page_fundraisers(lang, funds, updated, out):
+PLATFORM_RE = re.compile(r"gofundme|whydonate|donacije\.rs|gogetfunding|justgiving|betterplace|globalgiving|donorbox|crowdfund|humanost\.com", re.I)
+DONOR_N_RE = re.compile(r"([0-9][0-9,.]*)\+?\s*(?:unique\s+)?(?:donors|payers|contributors|backers)\b", re.I)
+
+
+def is_campaign(g):
+    inst = g["instance"] or ""
+    return not inst.startswith("Event") and (inst.startswith("Call for donations") or bool(g.get("channel")))
+
+
+def campaign_type(g):
+    text = " ".join((x.get("url") or "") + " " + (x.get("outlet") or "") for x in g["sources"]) + " " + g["descEn"] + " " + g["donor"]
+    ch = g.get("channel")
+    if PLATFORM_RE.search(text) and ch in (None, "Online", "Mixed"):
+        return "crowdfunding"
+    return {"Online": "online", "Bank account": "bank", "SMS": "sms", "In person": "inperson", "Mixed": "mixed"}.get(ch, "appeal")
+
+
+def unique_donors(g):
+    m = DONOR_N_RE.search(g["donor"] + " " + g["descEn"])
+    if not m:
+        return None
+    try:
+        return int(re.sub(r"[,.]", "", m.group(1)))
+    except ValueError:
+        return None
+
+
+def expand_table(table_html, n, lang, limit=25):
+    if n <= limit:
+        return table_html
+    return (table_html.replace('<table class="', '<table class="collapsed ', 1).replace("<table>", '<table class="collapsed">', 1)
+            + f'<p class="more"><button type="button" class="button ghost seemore" data-more="{esc(t("see_more", lang))} ({n})" data-less="{esc(t("see_less", lang))}">{esc(t("see_more", lang))} ({n})</button></p>')
+
+
+def stage_pair(g, lang):
+    a = g["value"] and g["giftStage"] == "Given"
+    p = g["value"] and g["giftStage"] != "Given"
+    return (f'<td class="num" data-sort="{g["value"]["EUR"]:.2f}">{money(g["value"], lang, bare=True)}</td>' if a else '<td class="num" data-sort="">—</td>',
+            f'<td class="num" data-sort="{g["value"]["EUR"]:.2f}">{money(g["value"], lang, bare=True)}</td>' if p else '<td class="num" data-sort="">—</td>')
+
+
+def page_fundraisers(lang, funds, updated, out, gifts=None):
     path = PAGES["fundraisers"][lang]
     rel = "../" * path.count("/")
-    with_g = [f for f in funds if f["gifts"]]
-    without = [f for f in funds if not f["gifts"]]
-    scale = max([f["sum"]["total"]["EUR"] for f in with_g] + [1])
+    gifts = gifts or []
+    na = f'<span class="muted na" title="{esc(t("no_value_long", lang))}">{esc(t("no_value", lang))}</span>'
+    parts_of = defaultdict(int)
+    for g in gifts:
+        if g.get("insideAggregate"):
+            parts_of[g["insideAggregate"]] += 1
+    camps = sorted([g for g in gifts if is_campaign(g)], key=lambda g: (-(g["value"] or {}).get("EUR", -1), g["no"]))
     rows = []
-    for f in with_g:
-        a, s = f["a"], f["sum"]
-        link = href(rel, "fundraiser", lang, f["slug"] + "/")
-        rows.append(f"""<tr><td><a href="{link}">{esc(a.get('owner', ''))}</a><div class="sub">{esc(a.get('channel', ''))} · {esc(code(a.get('ownerCountry'), lang))}</div></td>
-<td class="num">{money(s['given'], lang, bare=True)}</td><td class="num">{money(s['pledged'], lang, bare=True)}</td><td class="num">{len(f['gifts'])}</td>
-<td class="barcell">{bar(s['given']['EUR'], s['pledged']['EUR'], lang, scale)}</td></tr>""")
-    others = "".join(f'<li><a href="{href(rel, "fundraiser", lang, f["slug"] + "/")}">{esc(f["a"].get("owner", ""))}</a> <span class="muted">· {esc(f["a"].get("channel", ""))}</span></li>' for f in without)
+    for g in camps:
+        link = href(rel, "record", lang, g["no"] + "/")
+        gv, pv = stage_pair(g, lang)
+        ud = unique_donors(g)
+        rows.append(f'<tr><td data-sort="{esc(donor_name(g, lang))}"><a href="{link}">{esc(donor_name(g, lang))}</a><div class="sub">{esc(g["no"])}</div></td>'
+                    f'<td>{esc(g["recipient"][lang])}</td><td>{esc(t("ct_" + campaign_type(g), lang))}</td>'
+                    f'<td class="num">{1 + parts_of[g["no"]]}</td>'
+                    f'<td class="num" data-sort="{ud if ud is not None else ""}">{fmt_num(ud, lang) if ud is not None else na}</td>{gv}{pv}</tr>')
+    head = (f'<tr><th>{esc(t("col_campaign", lang))}</th><th>{esc(t("recipient", lang))}</th><th>{esc(t("col_ctype", lang))}</th>'
+            f'<th class="num">{esc(t("records_count", lang))}</th><th class="num">{esc(t("col_udonors", lang))}</th>'
+            f'<th class="num">{esc(t("given", lang))}{curlbl(lang)}</th><th class="num">{esc(t("pledged", lang))}{curlbl(lang)}</th></tr>')
+    camp_tbl = expand_table(f'<div class="tablewrap"><table class="rep"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>', len(rows), lang)
+    clabel = lambda k: esc(code(k, lang) or ("Nepoznato" if lang == "sr" else "Unknown"))
+    rtype_tbl = group_table(gifts, lambda g: [g["recipientType"] or "Unknown"], lang, clabel)
+    evs = sorted([g for g in gifts if (g["instance"] or "").startswith("Event")], key=lambda g: (-(g["value"] or {}).get("EUR", -1), g["no"]))
+    erows = []
+    for g in evs:
+        link = href(rel, "record", lang, g["no"] + "/")
+        gv, pv = stage_pair(g, lang)
+        erows.append(f'<tr><td data-sort="{esc(donor_name(g, lang))}"><a href="{link}">{esc(donor_name(g, lang))}</a><div class="sub">{esc(g["no"])}</div></td>'
+                     f'<td>{esc(code(g["instance"], lang))}</td><td>{esc(g["recipient"][lang])}</td>'
+                     f'<td class="nowrap" data-sort="{esc(g["date"])}">{fmt_date(g["date"], lang)}</td>{gv}{pv}</tr>')
+    ehead = (f'<tr><th>{esc(t("col_event", lang))}</th><th>{esc(t("col_etype", lang))}</th><th>{esc(t("recipient", lang))}</th><th>{esc(t("date", lang))}</th>'
+             f'<th class="num">{esc(t("given", lang))}{curlbl(lang)}</th><th class="num">{esc(t("pledged", lang))}{curlbl(lang)}</th></tr>')
+    ev_tbl = expand_table(f'<div class="tablewrap"><table class="rep"><thead>{ehead}</thead><tbody>{"".join(erows)}</tbody></table></div>', len(erows), lang)
+    accts = "".join(f'<li><a href="{href(rel, "fundraiser", lang, f["slug"] + "/")}">{esc(f["a"].get("owner", ""))}</a> <span class="muted">· {esc(f["a"].get("channel", ""))}</span></li>' for f in funds)
     body = f"""<h1>{esc(t('nav_fundraisers', lang))}</h1>
-<p class="lead">{esc(t('fund_intro', lang))}</p>
-{legend(lang)}
-<div class="tablewrap"><table><thead><tr><th>{esc(t('nav_fundraisers', lang))}</th><th class="num">{esc(t('given', lang))}{curlbl(lang)}</th><th class="num">{esc(t('pledged', lang))}{curlbl(lang)}</th><th class="num">{esc(t('records_count', lang))}</th><th></th></tr></thead>
-<tbody>{''.join(rows)}</tbody></table></div>
-<h2>{esc(t('others_title', lang))}</h2>
-<ul class="cols">{others}</ul>"""
+<p class="lead">{esc(t('recip_intro', lang))}</p>
+<section><h2>{esc(t('campaigns_head', lang))}</h2>
+<p>{esc(t('fund_intro', lang))} <em>{esc(t('family_anon', lang))}</em></p>
+{camp_tbl}</section>
+<section><h2>{esc(t('by_recipient_type', lang))}</h2>{rtype_tbl}</section>
+<section><h2>{esc(t('events_head', lang))}</h2><p>{esc(t('events_intro', lang))}</p>{ev_tbl}</section>
+<section><h2>{esc(t('accounts_head', lang))}</h2><ul class="cols">{accts}</ul></section>"""
     other = PAGES["fundraisers"]["en" if lang == "sr" else "sr"]
     write(out, path, shell(lang, path, other, t("nav_fundraisers", lang), body, updated))
 
@@ -846,7 +911,7 @@ def group_table(gifts, key_fn, lang, label_fn, limit=None, sort="value"):
     return f'<div class="tablewrap"><table class="rep"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
 
 
-def report_page(lang, gifts, updated, out, page_key, intro_key, sections):
+def report_page(lang, gifts, updated, out, page_key, intro_key, sections, show_legend=True):
     path = PAGES[page_key][lang]
     dlabel = lambda k: esc(donor_sr(k) if lang == "sr" else k)
     clabel = lambda k: esc(code(k, lang) or ("Nepoznato" if lang == "sr" else "Unknown"))
@@ -862,6 +927,9 @@ def report_page(lang, gifts, updated, out, page_key, intro_key, sections):
                 continue
             if field == "donor":
                 secs.append((key, group_table(gs, lambda g: [g["donor"]], lang, dlabel, limit)))
+            elif field == "stage":
+                slabel = lambda k: clabel(k) + (f'<div class="sub">{esc(t("stdef_" + k, lang))}</div>' if ("stdef_" + str(k)) in T else "")
+                secs.append((key, group_table(gs, lambda g: [g["stage"] or "Unknown"], lang, slabel, limit)))
             else:
                 secs.append((key, group_table(gs, lambda g, f=field: [g[f] or "Unknown"], lang, clabel, limit)))
         html_secs = "".join(f"<section><h2>{esc(t(key, lang))}</h2>{tbl}</section>" for key, tbl in secs if tbl)
@@ -870,22 +938,24 @@ def report_page(lang, gifts, updated, out, page_key, intro_key, sections):
 <p class="lead">{esc(t(intro_key, lang))}</p>
 <p class="muted small">{esc(t('agg_note', lang))}</p>
 <div class="tabs" role="tablist" aria-label="{esc(t('rep_scope', lang))}">{tabs}</div>
-{legend(lang)}
+{legend(lang) if show_legend else ''}
 {''.join(panels)}"""
     other = PAGES[page_key]["en" if lang == "sr" else "sr"]
     write(out, path, shell(lang, path, other, t("nav_" + page_key, lang), body, updated))
 
 
 def page_donors(lang, gifts, updated, out):
+    # unique donors only: collective giving (many donors in one record) is left out
+    gifts = [g for g in gifts if g["donorType"] not in ("Mass Individual", "Mixed")]
     report_page(lang, gifts, updated, out, "donors", "donors_intro", [
         ("top_amount", "donor", 50), ("by_sector", "sector", None),
-        ("by_donor_type", "donorType", None), ("by_country", "donorCountry", None)])
+        ("by_donor_type", "donorType", None), ("by_country", "donorCountry", None)], show_legend=False)
 
 
 def page_reports(lang, gifts, updated, out):
     report_page(lang, gifts, updated, out, "reports", "rep_intro", [
         ("by_stage", "stage", None), ("by_purpose", "purpose", None), ("by_donation_type", "donationType", None),
-        ("by_recipient_type", "recipientType", None), ("by_final", "finalBeneficiaries", None)])
+        ("by_final", "finalBeneficiaries", None)])
 
 
 def page_static(lang, key, updated, out, title_key):
@@ -1089,7 +1159,7 @@ def main():
         page_records(lang, gifts, today, out)
         for g in gifts:
             page_record(lang, g, by_no, by_id, today, out)
-        page_fundraisers(lang, funds, today, out)
+        page_fundraisers(lang, funds, today, out, gifts)
         for f in funds:
             page_fundraiser(lang, f, today, out)
         page_donors(lang, gifts, today, out)

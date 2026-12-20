@@ -93,7 +93,7 @@
         pop.querySelector('span').textContent=L.find+': '+label;
         var inp=pop.querySelector('input');inp.placeholder=L.ph;inp.value=th.getAttribute('data-f')||'';
         var cl=pop.querySelector('button');cl.textContent=L.clear;
-        function set(v){th.setAttribute('data-f',v);filters[i]=fold(v.trim());th.classList.toggle('filtered',!!v.trim());refilter()}
+        function set(v){th.setAttribute('data-f',v);filters[i]=fold(v.trim());th.classList.toggle('filtered',!!v.trim());refilter();if(v.trim())tb.dispatchEvent(new Event('kdb-filter'))}
         inp.addEventListener('input',function(){set(inp.value)});
         cl.addEventListener('click',function(){inp.value='';set('');closePop()});
         inp.addEventListener('keydown',function(e){if(e.key==='Enter')closePop()});
@@ -122,3 +122,10 @@
     else cards.forEach(animate);
   }
 })();
+// See more / See less under long tables
+(function(){[].forEach.call(document.querySelectorAll('.seemore'),function(b){
+  var wrap=b.parentNode.previousElementSibling,tb=wrap&&wrap.querySelector('table');if(!tb)return;
+  b.addEventListener('click',function(){var c=tb.classList.toggle('collapsed');b.textContent=b.getAttribute(c?'data-more':'data-less');
+    if(c)wrap.scrollIntoView({block:'nearest'})});
+  tb.addEventListener('kdb-filter',function(){tb.classList.remove('collapsed');b.textContent=b.getAttribute('data-less')});
+})})();

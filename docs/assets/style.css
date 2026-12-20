@@ -165,3 +165,8 @@ main h1.sr-only::after{display:none}
 main h2{font-family:"Inter Display",system-ui,sans-serif;font-weight:700}
 .suggest{text-align:center;margin:-.2em 0 1.2em}
 .suggest .button{background:var(--pledged);color:#fff;font-size:1rem;padding:9px 18px}
+table.collapsed tbody tr:nth-child(n+26){display:none}
+p.more{text-align:center;margin:10px 0 0}
+.button.ghost{background:var(--surface);color:var(--accent);border:1px solid var(--accent)}
+table.rep th.sortable{white-space:normal}
+table.rep td:first-child{min-width:180px}
