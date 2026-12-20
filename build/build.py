@@ -1204,10 +1204,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True, help="folder with gifts.json and accounts.json (backup format)")
     ap.add_argument("--out", default=os.path.join(REPO, "docs"))
+    ap.add_argument("--no-fetch", action="store_true", help="skip refreshing data/history/ balance feeds")
     ap.add_argument("--today", default=None)
     args = ap.parse_args()
     today = args.today or datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1))).date().isoformat()
 
+    if not args.no_fetch:
+        # best effort: refresh published account balances (kept as stored if the feed is down)
+        try:
+            import fetch_history
+            fetch_history.main()
+        except Exception as e:  # never block a publish on this
+            print(f"history fetch skipped: {e}", file=sys.stderr)
     raw = docs(os.path.join(args.data, "gifts.json"))
     accounts = docs(os.path.join(args.data, "accounts.json"))
     fx = FX(os.path.join(REPO, "data", "fx", "nbs.json"))

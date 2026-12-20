@@ -47,7 +47,7 @@ def main():
                "source": f["page"], "points": sorted([[k, v] for k, v in pts.items()])}
         with open(path, "w", encoding="utf-8") as fh:
             json.dump(out, fh, ensure_ascii=False, indent=1)
-        print(f"{f['file']}: {len(out['points'])} points, latest {out['points'][-1]}")
+        print(f"{f['file']}: {len(out['points'])} points, latest {out['points'][-1]}", file=sys.stderr)
     return 0 if ok else 1
 
 
