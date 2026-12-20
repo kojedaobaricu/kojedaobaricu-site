@@ -248,9 +248,11 @@ def apply_overlaps(gifts, overlaps):
     for agg, members in overlaps.items():
         for m in members:
             comps[agg].append(m)
+    id_to_no = {g["id"]: g["no"] for g in gifts}
     for g in gifts:
         if g.get("partOf"):
-            comps[g["partOf"]].append(g["no"])
+            # partOf holds a record number (KDB-0062) or, on newer records, the record id
+            comps[id_to_no.get(g["partOf"], g["partOf"])].append(g["no"])
     for g in gifts:
         g["counted"] = g["value"]
         g["components"] = []
