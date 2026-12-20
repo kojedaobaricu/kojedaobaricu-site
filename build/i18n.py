@@ -430,3 +430,5 @@ T.update({
     "col_pct": {"sr": "% ukupno najavljenog", "en": "% of total announced"},
     "industry": {"sr": "Delatnost (kompanije)", "en": "Industry (companies)"},
 })
+
+T["col_channels"] = {"sr": "Kanali davanja", "en": "Channels"}

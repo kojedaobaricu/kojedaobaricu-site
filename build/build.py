@@ -797,6 +797,30 @@ PLATFORM_RE = re.compile(r"gofundme|whydonate|donacije\.rs|gogetfunding|justgivi
 DONOR_N_RE = re.compile(r"([0-9][0-9,.]*)\+?\s*(?:unique\s+)?(?:donors|payers|contributors|backers)\b", re.I)
 
 
+CAMPAIGNS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "campaigns.json"), encoding="utf-8"))
+CH_LABEL = {
+    "bank": ("Bankovni račun", "Bank account"), "fx": ("Devizni račun", "Foreign-currency account"),
+    "online": ("Onlajn", "Online"), "card": ("Plaćanje karticom", "Card payment"), "paypal": ("PayPal", "PayPal"),
+    "sms": ("SMS", "SMS"), "phone": ("Telefonska linija", "Phone line"), "tv": ("TV apel", "TV appeal"),
+    "crowd": ("Platforma za grupno finansiranje", "Crowdfunding platform"), "inperson": ("Prikupljanje uživo", "In-person collection"),
+    "church": ("Prilozi u crkvi", "Church collection"), "vipps": ("Vipps/MobilePay", "Vipps/MobilePay"),
+    "app": ("Mobilna aplikacija", "Mobile app"), "match": ("Dodatak kompanije", "Company match"),
+}
+
+
+def campaign_name(g, lang):
+    c = CAMPAIGNS.get(g["no"])
+    return c[lang] if c and c.get(lang) else donor_name(g, lang)
+
+
+def campaign_channels(g, lang):
+    c = CAMPAIGNS.get(g["no"])
+    if c is not None:
+        chs = c.get("channels") or []
+        return ", ".join(CH_LABEL[x][0 if lang == "sr" else 1] for x in chs if x in CH_LABEL)
+    return t("ct_" + campaign_type(g), lang)
+
+
 def is_campaign(g):
     inst = g["instance"] or ""
     return not inst.startswith("Event") and (inst.startswith("Call for donations") or bool(g.get("channel")))
@@ -850,11 +874,12 @@ def page_fundraisers(lang, funds, updated, out, gifts=None):
         link = href(rel, "record", lang, g["no"] + "/")
         gv, pv = stage_pair(g, lang)
         ud = unique_donors(g)
-        rows.append(f'<tr><td data-sort="{esc(donor_name(g, lang))}"><a href="{link}">{esc(donor_name(g, lang))}</a><div class="sub">{esc(g["no"])}</div></td>'
-                    f'<td>{esc(g["recipient"][lang])}</td><td>{esc(t("ct_" + campaign_type(g), lang))}</td>'
+        chs = campaign_channels(g, lang)
+        rows.append(f'<tr><td data-sort="{esc(campaign_name(g, lang))}"><a href="{link}">{esc(campaign_name(g, lang))}</a><div class="sub">{esc(g["no"])}</div></td>'
+                    f'<td>{esc(g["recipient"][lang])}</td><td>{esc(chs) if chs else na}</td>'
                     f'<td class="num">{1 + parts_of[g["no"]]}</td>'
                     f'<td class="num" data-sort="{ud if ud is not None else ""}">{fmt_num(ud, lang) if ud is not None else na}</td>{gv}{pv}</tr>')
-    head = (f'<tr><th>{esc(t("col_campaign", lang))}</th><th>{esc(t("recipient", lang))}</th><th>{esc(t("col_ctype", lang))}</th>'
+    head = (f'<tr><th>{esc(t("col_campaign", lang))}</th><th>{esc(t("recipient", lang))}</th><th>{esc(t("col_channels", lang))}</th>'
             f'<th class="num narrow">{esc(t("records_count", lang))}</th><th class="num">{esc(t("col_udonors", lang))}</th>'
             f'<th class="num">{esc(t("given", lang))}{curlbl(lang)}</th><th class="num">{esc(t("pledged", lang))}{curlbl(lang)}</th></tr>')
     camp_tbl = expand_table(f'<div class="tablewrap"><table class="rep camp"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>', len(rows), lang)
