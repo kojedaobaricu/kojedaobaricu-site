@@ -312,6 +312,8 @@ def href(rel, key, lang, extra=""):
 
 
 DATA_UPDATED = ""
+SOCIAL = [("Instagram", "https://www.instagram.com/kojedaobaricu/"), ("Facebook", "https://www.facebook.com/kojedaobaricu"),
+          ("X", "https://x.com/kojedaobaricu"), ("TikTok", "https://www.tiktok.com/@kojedaobaricu")]
 
 
 def shell(lang, path, other_path, title, body, updated, fx_note=True, desc=None):
@@ -978,7 +980,7 @@ def page_contact(lang, updated, out):
 <p><a class="button" href="mailto:{CONTACT}?subject={esc(s2)}">{esc(t('write_us', lang))}</a></p></section>
 </div>
 <p>E-mail: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
-<p class="muted">Instagram, Facebook, X, TikTok: @kojedaobaricu</p>"""
+<p class="social">{" · ".join(f'<a href="{u}" rel="noopener" target="_blank">{n}</a>' for n, u in SOCIAL)}</p>"""
     other = PAGES["contact"]["en" if lang == "sr" else "sr"]
     write(out, path, shell(lang, path, other, t("contact_title", lang), body, updated))
 

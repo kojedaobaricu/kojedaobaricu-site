@@ -170,8 +170,8 @@ T = {
     "gifts_through": {"sr": "Zabeležene donacije", "en": "Recorded donations"},
     # reports
     "rep_intro": {
-        "sr": "Izveštaji po uzoru na Giving Balkans: najveći donatori i ukupni iznosi po vrsti donatora, nameni i korisnicima. Izaberite valutu gore desno.",
-        "en": "Reports in the Giving Balkans style: top donors and totals by donor type, purpose and beneficiaries. Choose the currency at the top right.",
+        "sr": "Ukupni iznosi po fazi pomoći, nameni, vrsti donacije i krajnjim korisnicima.",
+        "en": "Totals by support stage, purpose, donation type and final beneficiaries.",
     },
     "top_amount": {"sr": "Najveći donatori po vrednosti", "en": "Top donors by value"},
     "top_count": {"sr": "Najveći donatori po broju donacija", "en": "Top donors by number of donations"},
@@ -209,8 +209,8 @@ T = {
     },
     "removal_title": {"sr": "Ispravka ili uklanjanje", "en": "Correction or removal"},
     "removal_text": {
-        "sr": "Navedite broj zapisa (npr. KDB-0012) i šta treba ispraviti ili ukloniti. Zahteve za uklanjanje ličnih podataka rešavamo u roku od 48 sati.",
-        "en": "Give the record number (for example KDB-0012) and what should be corrected or removed. We handle requests to remove personal data within 48 hours.",
+        "sr": "Navedite broj zapisa (npr. KDB-0012) i šta treba ispraviti ili ukloniti. Na sve zahteve za izmenu ili uklanjanje podataka odgovaramo u roku od 48 sati.",
+        "en": "Give the record number (for example KDB-0012) and what should be corrected or removed. We will respond to all requests to change or remove data within 48 hours.",
     },
     "write_us": {"sr": "Pišite nam", "en": "Write to us"},
     "subj_submit": {"sr": "Prijava donacije", "en": "Donation report"},
