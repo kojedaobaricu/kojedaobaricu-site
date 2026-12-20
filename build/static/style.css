@@ -182,3 +182,4 @@ table.camp th:nth-child(1){width:23%}table.camp th:nth-child(2){width:20%}table.
 table.camp th:nth-child(4){width:9%}table.camp th:nth-child(5){width:10%}table.camp th:nth-child(6),table.camp th:nth-child(7){width:13%}
 table.camp td:first-child{min-width:0}
 @media (max-width:700px){table.camp{table-layout:auto}}
+table.hist{max-width:560px}

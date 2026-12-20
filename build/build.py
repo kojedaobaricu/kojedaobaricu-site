@@ -535,14 +535,47 @@ ICONS = {
 }
 
 
+def grown(g, d):
+    """Share of a record's counted value reached by day d. Records with a published balance
+    history (data/history/) follow it; others count in full from their date."""
+    h = g.get("history")
+    if not h:
+        return 1.0 if g["date"] <= d else 0.0
+    last = h[-1][1] or 1
+    v = 0.0
+    for day, val in h:
+        if day <= d:
+            v = val
+    return min(v / last, 1.0)
+
+
+def load_histories(by_no):
+    folder = os.path.join(REPO, "data", "history")
+    if not os.path.isdir(folder):
+        return
+    for name in sorted(os.listdir(folder)):
+        if not name.endswith(".json"):
+            continue
+        hist = load(os.path.join(folder, name))
+        g = by_no.get(hist.get("recordNo"))
+        if not g or not hist.get("points"):
+            continue
+        days = {}
+        for when, v in sorted(hist["points"]):
+            days[when[:10]] = v  # last reading of each day
+        g["history"] = sorted(days.items())
+        g["historySource"] = hist.get("source")
+        g["historyCurrency"] = hist.get("currency") or "RSD"
+
+
 def growth_svg(gifts, scale, days):
     """Cumulative given (bottom) and pledged (top) per day, as stacked areas; same scale for all boxes."""
     w, h = 300, 90
     pts_g, pts_t = [], []
     n = len(days)
     for i, d in enumerate(days):
-        gv = sum(g["counted"]["EUR"] for g in gifts if g["counted"] and g["giftStage"] == "Given" and g["date"] <= d)
-        pv = sum(g["counted"]["EUR"] for g in gifts if g["counted"] and g["giftStage"] != "Given" and g["date"] <= d)
+        gv = sum(g["counted"]["EUR"] * grown(g, d) for g in gifts if g["counted"] and g["giftStage"] == "Given")
+        pv = sum(g["counted"]["EUR"] * grown(g, d) for g in gifts if g["counted"] and g["giftStage"] != "Given")
         x = w * i / (n - 1) if n > 1 else w
         pts_g.append((x, h - h * gv / scale))
         pts_t.append((x, h - h * (gv + pv) / scale))
@@ -734,6 +767,15 @@ def page_record(lang, g, by_no, by_id, updated, out):
         comps = ", ".join(f'<a href="{href(rel, "record", lang, c + "/")}">{esc(c)}</a>' for c in g["components"]) or "—"
         extra += (f'<div class="callout"><p>{esc(t("aggregate_rec", lang))} <strong>{money(g["counted"], lang)}</strong>.</p>'
                   f'<p class="small">{esc(t("related", lang))}: {comps}</p></div>')
+    if g.get("history"):
+        hrows = "".join(f'<tr><td class="nowrap" data-sort="{d}">{fmt_date(d, lang)}</td>'
+                        f'<td class="num" data-sort="{v}">{esc(fmt_money(float(v), g["historyCurrency"], lang))}</td></tr>'
+                        for d, v in g["history"])
+        src = esc(g.get("historySource") or "")
+        extra += (f'<h2>{esc(t("hist_head", lang))}</h2><p class="small">{esc(t("hist_intro", lang))} '
+                  f'<a href="{src}" rel="noopener" target="_blank">{src.split("//")[-1].split("/")[0]}</a></p>'
+                  f'<table class="rep hist"><thead><tr><th>{esc(t("date", lang))}</th><th class="num">{esc(t("hist_balance", lang))}</th></tr></thead>'
+                  f'<tbody>{hrows}</tbody></table>')
     if g.get("insideAggregate"):
         a = g["insideAggregate"]
         extra += (f'<div class="callout"><p>' + (
@@ -1204,6 +1246,7 @@ def main():
     DATA_UPDATED = data_updated
     by_no = {g["no"]: g for g in gifts}
     by_id = {g["id"]: g for g in gifts}
+    load_histories(by_no)
 
     # previous published state, for the change log
     out = args.out
@@ -1224,7 +1267,8 @@ def main():
     open(os.path.join(out, ".nojekyll"), "w").close()
 
     with open(snap_path, "w", encoding="utf-8") as f:
-        json.dump(new_snap, f, ensure_ascii=False, indent=0, sort_keys=True)
+        json.dump({k: {a: b for a, b in v.items() if a not in ("history", "historySource", "historyCurrency")} for k, v in new_snap.items()},
+                  f, ensure_ascii=False, indent=0, sort_keys=True)
     recs = write_data(out, gifts)
     log = diff_log(prev, {r["no"]: r for r in recs}, today, log)
     with open(log_path, "w", encoding="utf-8") as f:
