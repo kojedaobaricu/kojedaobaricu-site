@@ -310,6 +310,9 @@ def href(rel, key, lang, extra=""):
     return rel + PAGES[key][lang] + extra
 
 
+DATA_UPDATED = ""
+
+
 def shell(lang, path, other_path, title, body, updated, fx_note=True, desc=None):
     depth = path.count("/")
     rel = "../" * depth
@@ -359,7 +362,8 @@ def shell(lang, path, other_path, title, body, updated, fx_note=True, desc=None)
 <footer class="foot">
   <div class="wrap">
     <p>{esc(t('footer', lang))} <a href="mailto:{CONTACT}">{CONTACT}</a></p>
-    <p class="muted">{esc(t('updated', lang))}: {fmt_date(updated, lang).rstrip(".")}. {esc(t('fx_note', lang)) if fx_note else ''}</p>
+    {f'<p class="muted">{esc(t("fx_note", lang))}</p>' if fx_note else ''}
+    {f'<p class="dupd">{esc(t("data_updated", lang))}: <strong>{fmt_dt_serbia(DATA_UPDATED, lang)}</strong></p>' if DATA_UPDATED else ''}
   </div>
 </footer>
 <script src="{rel}assets/app.js"></script>
@@ -1039,8 +1043,10 @@ def main():
     if held:
         warnings.append(f"kept last approved version while an update awaits review: {', '.join(sorted(held))}")
     apply_overlaps(gifts, overlaps)
+    global DATA_UPDATED
     data_updated = max((o.get("updatedAt") or "" for o in load(os.path.join(args.data, "gifts.json"))
                         if (o.get("data", {}).get("review") or {}).get("status") == "Approved"), default="")
+    DATA_UPDATED = data_updated
     by_no = {g["no"]: g for g in gifts}
     by_id = {g["id"]: g for g in gifts}
 

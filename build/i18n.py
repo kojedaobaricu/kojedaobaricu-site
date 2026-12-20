@@ -45,7 +45,7 @@ T = {
     "gift_records": {"sr": "zapisa o donacijama", "en": "gift records"},
     "no_value_count": {"sr": "zapisa o donacijama trenutno nema objavljenu vrednost.", "en": "gift records currently have no published value."},
     "replay": {"sr": "Ponovi animaciju", "en": "Replay"},
-    "key_numbers": {"sr": "Ključni brojevi", "en": "Key numbers"},
+    "key_numbers": {"sr": "Ključni brojevi", "en": "Key Numbers"},
     "kn_share_given": {"sr": "obećane vrednosti zabeleženo je i kao dato", "en": "of the value pledged has also been recorded as given"},
     "kn_gov_given": {"sr": "najavljene državne pomoći je dato do sada", "en": "of announced government aid has been given so far"},
     "kn_records": {"sr": "zapisa o donacijama od {d} donatora", "en": "gift records from {d} donors"},
