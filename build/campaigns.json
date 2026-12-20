@@ -94,5 +94,8 @@
  "KDB-0093": {"en": "WhyDonate campaign by colleagues of an affected worker", "sr": "WhyDonate kampanja kolega pogođenog radnika", "channels": ["crowd"]},
  "KDB-0094": {"en": "WhyDonate campaign by colleagues of an affected family", "sr": "WhyDonate kampanja kolega pogođene porodice", "channels": ["crowd"]},
  "KDB-0238": {"en": "Dom kulture Zabrežje (Obrenovac) – volunteer collection", "sr": "Dom kulture Zabrežje (Obrenovac) – volonterski punkt", "channels": ["inperson"]},
- "KDB-0243": {"en": "Gradska biblioteka Zrenjanin – children's book collection", "sr": "Gradska biblioteka Zrenjanin – prikupljanje knjiga za decu", "channels": ["inperson"]}
+ "KDB-0243": {"en": "Gradska biblioteka Zrenjanin – children's book collection", "sr": "Gradska biblioteka Zrenjanin – prikupljanje knjiga za decu", "channels": ["inperson"]},
+ "KDB-0442": {"en": "Krupanj school collection for Barič (OŠ Borivoje Ž. Milojević)", "sr": "Akcija OŠ „Borivoje Ž. Milojević” Krupanj za Barič", "channels": ["inperson"]},
+ "KDB-0449": {"en": "Srbi za Srbe, Bijeljina branch", "sr": "Srbi za Srbe, ogranak Bijeljina", "channels": ["bank", "inperson"]},
+ "KDB-0451": {"en": "Nemanjići – Ticino appeal “Za Barič”", "sr": "Apel „Za Barič” organizacije Nemanjići – Tićino", "channels": ["bank"]}
 }
