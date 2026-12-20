@@ -1369,7 +1369,8 @@
    "KDB-0421",
    "KDB-0422",
    "KDB-0423",
-   "KDB-0424"
+   "KDB-0424",
+   "KDB-0426"
   ],
   "updated": [
    {
@@ -1387,6 +1388,14 @@
    {
     "no": "KDB-0055",
     "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "amount",
+     "descEn",
      "sources"
     ]
    },
@@ -1461,6 +1470,13 @@
     "no": "KDB-0333",
     "fields": [
      "sources"
+    ]
+   },
+   {
+    "no": "KDB-0393",
+    "fields": [
+     "descEn",
+     "donor"
     ]
    },
    {
