@@ -129,3 +129,12 @@
     if(c)wrap.scrollIntoView({block:'nearest'})});
   tb.addEventListener('kdb-filter',function(){tb.classList.remove('collapsed');b.textContent=b.getAttribute('data-less')});
 })})();
+// filters above a single table (Top donors)
+(function(){[].forEach.call(document.querySelectorAll('form.tfilter'),function(f){
+  var wrap=f.nextElementSibling,tb=wrap&&wrap.querySelector('table');if(!tb)return;
+  var sels=[].slice.call(f.querySelectorAll('select[data-filter]'));
+  function run(){var any=false;sels.forEach(function(s){if(s.value)any=true});
+    [].forEach.call(tb.tBodies[0].rows,function(r){var ok=true;sels.forEach(function(s){if(s.value&&r.getAttribute('data-'+s.getAttribute('data-filter'))!==s.value)ok=false});r.hidden=!ok});
+    if(any)tb.dispatchEvent(new Event('kdb-filter'))}
+  sels.forEach(function(s){s.addEventListener('change',run)});
+})})();

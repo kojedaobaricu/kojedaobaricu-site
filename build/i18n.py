@@ -425,3 +425,8 @@ T.update({
     "stdef_Mid-term": {"sr": "od 30 do 90 dana posle 12. 12. 2026.", "en": "30 to 90 days after 12 Dec 2026"},
     "stdef_Long-term": {"sr": "više od 90 dana posle 12. 12. 2026.", "en": "more than 90 days after 12 Dec 2026"},
 })
+
+T.update({
+    "col_pct": {"sr": "% ukupno najavljenog", "en": "% of total announced"},
+    "industry": {"sr": "Delatnost (kompanije)", "en": "Industry (companies)"},
+})

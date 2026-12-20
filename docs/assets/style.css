@@ -170,3 +170,15 @@ p.more{text-align:center;margin:10px 0 0}
 .button.ghost{background:var(--surface);color:var(--accent);border:1px solid var(--accent)}
 table.rep th.sortable{white-space:normal}
 table.rep td:first-child{min-width:180px}
+table.collapsed.collapsed50 tbody tr:nth-child(n+26){display:table-row}
+table.collapsed.collapsed50 tbody tr:nth-child(n+51){display:none}
+th,th.num{text-align:center}
+table.rep th.narrow{width:1%;white-space:normal;min-width:64px}
+table.rep th.narrow .lbl{display:inline-block;max-width:5.5em}
+.tfilter{margin:0 0 10px}
+.kosnote{margin-top:0}
+table.camp{table-layout:fixed}
+table.camp th:nth-child(1){width:23%}table.camp th:nth-child(2){width:20%}table.camp th:nth-child(3){width:12%}
+table.camp th:nth-child(4){width:9%}table.camp th:nth-child(5){width:10%}table.camp th:nth-child(6),table.camp th:nth-child(7){width:13%}
+table.camp td:first-child{min-width:0}
+@media (max-width:700px){table.camp{table-layout:auto}}
