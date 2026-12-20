@@ -10,6 +10,7 @@ fields listed in public_gift(). Private fields (recipientPrivate, review notes,
 internal flags, account numbers) never reach the output.
 """
 import argparse
+from urllib.parse import quote
 import csv, datetime, html, io, json, os, re, shutil, sys, unicodedata
 from collections import defaultdict, Counter
 
@@ -447,7 +448,7 @@ def gift_row(g, lang, rel):
                        " ".join(s["outlet"] for s in g["sources"])]).lower()
     v = g["value"]["EUR"] if g["value"] else -1
     return (f'<tr data-q="{esc(search)}" data-sector="{esc(g["sector"])}" data-stage="{esc(g["giftStage"])}" '
-            f'data-dtype="{esc(g["donorType"] or "")}" data-purpose="{esc(g["purpose"] or "")}" data-date="{esc(g["date"])}" data-v="{v:.2f}">'
+            f'data-dtype="{esc(g["donorType"] or "")}" data-purpose="{esc(g["purpose"] or "")}" data-dcountry="{esc(g["donorCountry"] or "")}" data-dontype="{esc(g["donationType"] or "")}" data-date="{esc(g["date"])}" data-v="{v:.2f}">'
             f'<td class="no"><a href="{link}">{esc(g["no"])}</a></td>'
             f'<td data-sort="{esc(donor_name(g, lang))}"><a href="{link}">{esc(donor_name(g, lang))}</a><div class="sub">{esc(code(g["donorType"], lang))}</div></td>'
             f'<td>{esc(rec)}</td>'
@@ -637,13 +638,16 @@ def page_records(lang, gifts, updated, out):
     uniq = lambda k: sorted({g[k] for g in gifts if g[k]}, key=lambda v: code(v, lang))
     sort_lbl = ("Redosled", "Najnovije", "Najveći iznos") if lang == "sr" else ("Sort", "Newest", "Largest")
     body = f"""<h1>{esc(t('nav_records', lang))}</h1>
-<p class="lead">{esc(t('minimum_note', lang))}</p>
+<p class="lead">{esc(t('records_intro', lang))}</p>
+<p class="lead"><em>{esc(t('records_ask', lang))}</em></p>
 <form class="filters" role="search" onsubmit="return false">
 <label class="grow">{esc(t('search', lang))}<input type="search" id="q" placeholder="{esc(t('search_ph', lang))}"></label>
-{options(uniq('sector'), lang, 'sector', t('sector', lang))}
 {options(['Given', 'Pledged'], lang, 'stage', t('status', lang))}
+{options(uniq('sector'), lang, 'sector', t('sector', lang))}
 {options(uniq('donorType'), lang, 'dtype', t('donor_type', lang))}
 {options(uniq('purpose'), lang, 'purpose', t('purpose', lang))}
+{options(uniq('donorCountry'), lang, 'dcountry', t('donor_country', lang))}
+{options(uniq('donationType'), lang, 'dontype', t('donation_type', lang))}
 <label>{sort_lbl[0]}<select id="sort"><option value="date">{sort_lbl[1]}</option><option value="v">{sort_lbl[2]}</option></select></label>
 </form>
 <p class="muted" id="count" data-of="{esc(t('of', lang))}" data-shown="{esc(t('shown', lang))}">{esc(t('shown', lang))} {len(gifts)} {esc(t('of', lang))} {len(gifts)}</p>
@@ -703,7 +707,7 @@ def page_record(lang, g, by_no, by_id, updated, out):
         extra += (f'<div class="callout"><p>' + (
             f'Ova donacija je deo zbirnog iznosa <a href="{href(rel, "record", lang, a + "/")}">{esc(a)}</a> i oduzeta je od njega, da se ne bi računala dvaput.'
             if lang == "sr" else
-            f'This gift is part of the running total <a href="{href(rel, "record", lang, a + "/")}">{esc(a)}</a> and is subtracted from it, so it is not counted twice.')
+            f'This donation is part of the running total <a href="{href(rel, "record", lang, a + "/")}">{esc(a)}</a> and is subtracted from it, so it is not counted twice.')
             + "</p></div>")
     if g["valuation"]:
         v = g["valuation"]
@@ -734,6 +738,7 @@ def page_record(lang, g, by_no, by_id, updated, out):
     subj = f'{t("subj_removal", lang)} {g["no"]}'
     body = f"""<p class="crumbs"><a href="{href(rel, 'records', lang)}">← {esc(t('back_records', lang))}</a></p>
 <h1><span class="muted">{esc(g['no'])}</span> {esc(donor_name(g, lang))}</h1>
+<p class="suggest"><a class="button" href="mailto:{CONTACT}?subject={esc(quote(t('subj_suggest', lang) + ' ' + g['no']))}">✎ {esc(t('suggest_change', lang))}</a></p>
 <p class="lead">{esc(g['descSr'] if lang == 'sr' else g['descEn'])}</p>
 {extra}
 {dl(rows)}

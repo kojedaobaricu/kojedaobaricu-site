@@ -158,3 +158,10 @@ svg.growth .ax{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-strok
 @media (prefers-color-scheme:dark){.tone-navy{--tone:#9db4e0}.tone-teal{--tone:#4fc0c8}.tone-plum{--tone:#b893d6}.tone-green{--tone:#7cc576}}
 .kbox .kest{display:block;font-size:.74rem;font-weight:400;font-family:system-ui,sans-serif;color:var(--muted);margin-top:.2rem;font-style:italic}
 .hero .note{max-width:none}
+/* page headers in the logo font, centered, like the home page */
+main h1{font-family:"Inter Display",system-ui,sans-serif;font-weight:700;font-size:1.85rem;letter-spacing:-.01em;color:var(--accent);text-align:center;margin:.9em 0 .7em}
+main h1::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--pledged);margin:.35em auto 0}
+main h1.sr-only::after{display:none}
+main h2{font-family:"Inter Display",system-ui,sans-serif;font-weight:700}
+.suggest{text-align:center;margin:-.2em 0 1.2em}
+.suggest .button{background:var(--pledged);color:#fff;font-size:1rem;padding:9px 18px}

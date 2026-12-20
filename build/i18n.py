@@ -23,7 +23,7 @@ T = {
         "en": "A public record of donations and aid for Barič after the explosions at the Prva Iskra factory on 12 December 2026.",
     },
     "nav_home": {"sr": "Ukupno", "en": "Totals"},
-    "nav_records": {"sr": "Donacije", "en": "Gifts"},
+    "nav_records": {"sr": "Donacije", "en": "Donations"},
     "nav_fundraisers": {"sr": "Prikupljanja", "en": "Fundraisers"},
     "nav_reports": {"sr": "Izveštaji", "en": "Reports"},
     "nav_methodology": {"sr": "Metodologija", "en": "Methodology"},
@@ -42,21 +42,21 @@ T = {
     "box_private": {"sr": "Iz privatnih izvora", "en": "From Private Sources"},
     "box_government": {"sr": "Iz državnih izvora", "en": "From Governments"},
     "box_combined": {"sr": "Ukupna davanja", "en": "Total Giving"},
-    "gift_records": {"sr": "zapisa o donacijama", "en": "gift records"},
-    "no_value_count": {"sr": "zapisa o donacijama trenutno nema objavljenu vrednost.", "en": "gift records currently have no published value."},
+    "gift_records": {"sr": "zapisa o donacijama", "en": "donation records"},
+    "no_value_count": {"sr": "zapisa o donacijama trenutno nema objavljenu vrednost.", "en": "donation records currently have no published value."},
     "replay": {"sr": "Ponovi animaciju", "en": "Replay"},
     "key_numbers": {"sr": "Ključni brojevi", "en": "Key Numbers"},
     "kn_share_given": {"sr": "obećane vrednosti zabeleženo je i kao dato", "en": "of the value pledged has also been recorded as given"},
     "kn_gov_given": {"sr": "najavljene državne pomoći je dato do sada", "en": "of announced government aid has been given so far"},
-    "kn_records": {"sr": "zapisa o donacijama od {d} donatora", "en": "gift records from {d} donors"},
+    "kn_records": {"sr": "zapisa o donacijama od {d} donatora", "en": "donation records from {d} donors"},
     "kn_countries": {"sr": "zemalja iz kojih dolaze donatori", "en": "countries donors have given from"},
-    "kn_novalue": {"sr": "donacija bez objavljene vrednosti ({p}% svih)", "en": "gifts with no published value ({p}% of all)"},
+    "kn_novalue": {"sr": "donacija bez objavljene vrednosti ({p}% svih)", "en": "donations with no published value ({p}% of all)"},
     "kn_sources": {"sr": "navoda iz izvora, iz {o} medija i drugih izvora", "en": "source citations from {o} outlets and other sources"},
     "news_head": {"sr": "Najnovije vesti o davanju za Barič", "en": "Latest News on Giving to Barič"},
     "donations_one": {"sr": "donacija", "en": "donation"},
     "donations_few": {"sr": "donacije", "en": "donations"},
     "donations_many": {"sr": "donacija", "en": "donations"},
-    "kn_records2": {"sr": "zapisa o donacijama u bazi", "en": "gift records tracked"},
+    "kn_records2": {"sr": "zapisa o donacijama u bazi", "en": "donation records tracked"},
     "kn_sms": {"sr": "SMS donacija (sve zemlje, najmanje)", "en": "SMS donations sent (all countries, at least)"},
     "kn_events": {"sr": "humanitarnih događaja praćeno", "en": "fundraising events tracked"},
     "kn_sms_est": {"sr": "od toga {n} procenjeno iz iznosa", "en": "of which {n} estimated from amounts"},
@@ -65,7 +65,7 @@ T = {
 
     "fx_note": {
         "sr": "Iznosi preračunati po srednjem kursu Narodne banke Srbije na dan donacije.",
-        "en": "Amounts converted at the National Bank of Serbia middle rate on the date of each gift.",
+        "en": "Amounts converted at the National Bank of Serbia middle rate on the date of each donation.",
     },
     "fx_approx": {
         "sr": "Za neke datume kurs NBS još nije preuzet, pa je korišćen približan kurs.",
@@ -73,30 +73,30 @@ T = {
     },
     "minimum_note": {
         "sr": "Ovo je pouzdani minimum: beležimo samo donacije o kojima postoji javni izvor. Stvarna pomoć je veća.",
-        "en": "This is a reliable minimum: we record only gifts with a public source. Real giving is larger.",
+        "en": "This is a reliable minimum: we record only donations with a public source. Real giving is larger.",
     },
     # totals
-    "private": {"sr": "Privatna filantropija", "en": "Private philanthropy"},
-    "government": {"sr": "Pomoć države i vlasti", "en": "Government aid"},
+    "private": {"sr": "Privatni izvori", "en": "Private sources"},
+    "government": {"sr": "Državni izvori", "en": "Governments"},
     "combined": {"sr": "Ukupno", "en": "Combined"},
     "given": {"sr": "Dato", "en": "Given"},
     "pledged": {"sr": "Obećano", "en": "Pledged"},
     "given_long": {"sr": "Dato (postoji dokaz da je novac uplaćen ili roba predata primaocu)", "en": "Given (evidence the money was paid or the goods handed to the recipient)"},
     "pledged_long": {"sr": "Obećano (javno najavljeno, još bez dokaza o uplati)", "en": "Pledged (announced, no evidence of payment yet)"},
     "announced": {"sr": "Ukupno najavljeno", "en": "Total announced"},
-    "n_gifts": {"sr": "zapisa o donacijama", "en": "gift records"},
+    "n_gifts": {"sr": "zapisa o donacijama", "en": "donation records"},
     "n_donors": {"sr": "donatora", "en": "donors"},
-    "n_unvalued": {"sr": "donacija bez objavljene vrednosti", "en": "gifts with no published value"},
+    "n_unvalued": {"sr": "donacija bez objavljene vrednosti", "en": "donations with no published value"},
     "n_sources": {"sr": "izvora", "en": "sources"},
-    "gifts": {"sr": "Donacije", "en": "Gifts"},
+    "gifts": {"sr": "Donacije", "en": "Donations"},
     "records_count": {"sr": "Broj", "en": "Count"},
     "value": {"sr": "Vrednost", "en": "Value"},
     "share_given": {"sr": "Udeo datog", "en": "Share given"},
-    "latest": {"sr": "Najnovije donacije", "en": "Latest gifts"},
-    "all_records": {"sr": "Sve donacije", "en": "All gifts"},
+    "latest": {"sr": "Najnovije donacije", "en": "Latest donations"},
+    "all_records": {"sr": "Sve donacije", "en": "All donations"},
     "agg_note": {
         "sr": "Neki zapisi su zbirni iznosi (npr. ukupno prikupljeno na računu Crvenog krsta). Donacije koje su već posebno zabeležene oduzimaju se od zbirnog iznosa, da se ništa ne bi računalo dvaput.",
-        "en": "Some records are running totals (for example everything collected on a Red Cross account). Gifts already recorded on their own are subtracted from those totals, so nothing is counted twice.",
+        "en": "Some records are running totals (for example everything collected on a Red Cross account). Donations already recorded on their own are subtracted from those totals, so nothing is counted twice.",
     },
     # records
     "search": {"sr": "Pretraga", "en": "Search"},
@@ -106,7 +106,7 @@ T = {
     "donor": {"sr": "Donator", "en": "Donor"},
     "donor_type": {"sr": "Vrsta donatora", "en": "Donor type"},
     "donor_country": {"sr": "Zemlja donatora", "en": "Donor country"},
-    "sector": {"sr": "Sektor", "en": "Sector"},
+    "sector": {"sr": "Sektor donatora", "en": "Donor sector"},
     "recipient": {"sr": "Primalac", "en": "Recipient"},
     "recipient_type": {"sr": "Vrsta primaoca", "en": "Recipient type"},
     "final_benef": {"sr": "Krajnji korisnici", "en": "Final beneficiaries"},
@@ -141,7 +141,7 @@ T = {
     "aggregate_badge": {"sr": "zbirni iznos", "en": "running total"},
     "aggregate_rec": {
         "sr": "Ovo je zbirni iznos koji je prikupio posrednik. U ukupnim iznosima računa se samo deo koji nije već zabeležen kao posebna donacija:",
-        "en": "This is a running total collected by an intermediary. Totals count only the part not already recorded as separate gifts:",
+        "en": "This is a running total collected by an intermediary. Totals count only the part not already recorded as separate donations:",
     },
     "counted": {"sr": "Računa se u ukupnom iznosu", "en": "Counted in totals"},
     "shown": {"sr": "Prikazano", "en": "Showing"},
@@ -153,7 +153,7 @@ T = {
         "sr": "Pojedinačne porodice ne imenujemo. Svaka ima stalni kod, da bi se videlo koliko je pomoći stiglo istoj porodici.",
         "en": "We do not name individual families. Each has a fixed code, so you can see how much help reached the same family.",
     },
-    "back_records": {"sr": "Nazad na sve donacije", "en": "Back to all gifts"},
+    "back_records": {"sr": "Nazad na sve donacije", "en": "Back to all donations"},
     "rate_used": {"sr": "Kurs", "en": "Rate"},
     # fundraisers
     "fund_intro": {
@@ -166,14 +166,14 @@ T = {
     "where_seen": {"sr": "Gde je objavljeno", "en": "Where it was announced"},
     "no_gifts_yet": {"sr": "Još nema objavljenih zapisa za ovo prikupljanje.", "en": "No published records for this fundraiser yet."},
     "others_title": {"sr": "Ostala aktivna prikupljanja bez objavljenih zapisa", "en": "Other active fundraisers with no published records yet"},
-    "gifts_through": {"sr": "Zabeležene donacije", "en": "Recorded gifts"},
+    "gifts_through": {"sr": "Zabeležene donacije", "en": "Recorded donations"},
     # reports
     "rep_intro": {
         "sr": "Izveštaji po uzoru na Giving Balkans: najveći donatori i ukupni iznosi po vrsti donatora, nameni i korisnicima. Izaberite valutu gore desno.",
         "en": "Reports in the Giving Balkans style: top donors and totals by donor type, purpose and beneficiaries. Choose the currency at the top right.",
     },
     "top_amount": {"sr": "Najveći donatori po iznosu", "en": "Top donors by amount"},
-    "top_count": {"sr": "Najveći donatori po broju donacija", "en": "Top donors by number of gifts"},
+    "top_count": {"sr": "Najveći donatori po broju donacija", "en": "Top donors by number of donations"},
     "by_donor_type": {"sr": "Po vrsti donatora", "en": "By donor type"},
     "by_purpose": {"sr": "Po nameni", "en": "By purpose"},
     "by_recipient_type": {"sr": "Po vrsti primaoca", "en": "By beneficiary type"},
@@ -199,9 +199,9 @@ T = {
     "contact_title": {"sr": "Kontakt", "en": "Contact"},
     "contact_intro": {
         "sr": "Ovaj sajt postoji da bi pomoć bila vidljiva, a ne da bi se iko prozivao. Ako primetite grešku, želite da prijavite donaciju ili tražite da se nešto ukloni, pišite nam.",
-        "en": "This site exists to make help visible, not to call anyone out. If you spot a mistake, want to report a gift, or want something removed, write to us.",
+        "en": "This site exists to make help visible, not to call anyone out. If you spot a mistake, want to report a donation, or want something removed, write to us.",
     },
-    "submit_title": {"sr": "Prijavite donaciju", "en": "Report a gift"},
+    "submit_title": {"sr": "Prijavite donaciju", "en": "Report a donation"},
     "submit_text": {
         "sr": "Pošaljite link ka javnom izvoru (vest, objava, sajt donatora ili primaoca), ko je dao, kome, koliko i kada. Objavljujemo samo ono što ima javni izvor.",
         "en": "Send a link to a public source (news story, post, donor or recipient website), who gave, to whom, how much and when. We publish only what has a public source.",
@@ -212,7 +212,7 @@ T = {
         "en": "Give the record number (for example KDB-0012) and what should be corrected or removed. We handle requests to remove personal data within 48 hours.",
     },
     "write_us": {"sr": "Pišite nam", "en": "Write to us"},
-    "subj_submit": {"sr": "Prijava donacije", "en": "Gift report"},
+    "subj_submit": {"sr": "Prijava donacije", "en": "Donation report"},
     "subj_removal": {"sr": "Ispravka ili uklanjanje", "en": "Correction or removal"},
     "report_this": {"sr": "Prijavite grešku u ovom zapisu", "en": "Report a mistake in this record"},
     "footer": {
@@ -224,8 +224,8 @@ T = {
 # Code-list labels (English codes as stored in the database -> Serbian).
 CODES_SR = {
     # sector
-    "Private philanthropy": "Privatna filantropija",
-    "Government assistance": "Pomoć države i vlasti",
+    "Private philanthropy": "Privatni izvori",
+    "Government assistance": "Državni izvori",
     # gift stage
     "Pledged": "Obećano", "Given": "Dato", "Spent": "Potrošeno", "Delivered": "Isporučeno",
     # support stage
@@ -372,7 +372,7 @@ def t(key, lang):
     return T[key][lang]
 
 
-CODES_EN = {"Government assistance": "Government aid"}
+CODES_EN = {"Government assistance": "Governments", "Private philanthropy": "Private sources"}
 
 
 def code(value, lang):
@@ -382,3 +382,10 @@ def code(value, lang):
     if lang == "sr":
         return CODES_SR.get(value, value)
     return CODES_EN.get(value, value)
+
+T["records_intro"] = {"sr": "Koristite filtere, sortiranje i pretragu po kolonama ispod da biste dalje istražili pojedinačne zapise o donacijama.",
+                      "en": "Use the below filters, column sorts, and column searches to further explore individual records of donation."}
+T["records_ask"] = {"sr": "Potreban nam je vaš doprinos! Prijavite potrebne dopune ili ispravke tako što ćete kliknuti na broj donacije, a zatim na dugme Predloži izmenu.",
+                    "en": "Your input is needed! Please report needed updates or corrections by clicking on the donation number and then using the Suggest Change button."}
+T["suggest_change"] = {"sr": "Predloži izmenu", "en": "Suggest Change"}
+T["subj_suggest"] = {"sr": "Predlog izmene", "en": "Suggested change"}
