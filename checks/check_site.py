@@ -347,7 +347,9 @@ def run(data, site, live_url=None):
     for p in pub:
         for t in (p.get("donor"), p.get("donorSr")):
             public_words.update(fold(w) for w in re.findall(r"\w+", t or ""))
-    last = {t for t in last if fold(t) not in public_words}
+    cleared_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cleared_names.json")
+    cleared = {fold(n) for n in (load(cleared_path).get("names", []) if os.path.exists(cleared_path) else [])}
+    last = {t for t in last if fold(t) not in public_words and fold(t) not in cleared}
     folded = {rel: fold(txt) for rel, txt in texts.items()}
     for name in sorted(full):
         rels = sorted(rel for rel, low in folded.items() if fold(name) in low)
