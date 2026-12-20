@@ -1,0 +1,25 @@
+name: NBS exchange rates
+on:
+  schedule:
+    - cron: "15 14 * * *"   # daily, after NBS publishes the day's list (about 08:00 Belgrade)
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-4ld9h7]
+    paths: [build/fetch_nbs.py, .github/workflows/nbs-rates.yml]
+permissions:
+  contents: write
+concurrency: { group: nbs-rates, cancel-in-progress: false }
+jobs:
+  rates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python build/fetch_nbs.py
+      - name: Commit rates
+        run: |
+          git config user.name "kojedaobaricu-bot"
+          git config user.email "kojedaobaricu-bot@users.noreply.github.com"
+          git add data/fx/nbs.json
+          git diff --cached --quiet || (git commit -m "NBS exchange rates $(date -u +%F)" && git push)
