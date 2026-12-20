@@ -1236,7 +1236,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Večernje novosti",
@@ -2008,6 +2008,76 @@
   "countedEUR": null,
   "valueUSD": null,
   "countedUSD": null
+ },
+ {
+  "no": "KDB-0020",
+  "donor": "Crnogorski Telekom",
+  "donorSr": "Crnogorski Telekom",
+  "donorType": "Corporate",
+  "donorCountry": "Montenegro",
+  "sector": "Private philanthropy",
+  "recipient": {
+   "en": "Barič humanitarian SMS line (Montenegro)",
+   "sr": "Humanitarna SMS linija za Barič (Crna Gora)"
+  },
+  "recipientType": "Other",
+  "finalBeneficiaries": "People - From Specific Geography",
+  "amount": 8950,
+  "currency": "EUR",
+  "valueEstimated": true,
+  "donationType": "Cash",
+  "inKind": "",
+  "giftStage": "Given",
+  "purpose": "Unrestricted",
+  "stage": "Unknown",
+  "instance": "Call for donations / fundraising campaign",
+  "use": "Humanitarian Support",
+  "verification": "Media Reported",
+  "confidence": "Medium",
+  "descEn": "Telekom adds €0.25 to each €1 SMS donation to 14777, capped at €50,000. With more than 35,800 SMS donations by 15 December, the match is at least €8,950 (35,800 × €0.25); updated as SMS totals grow.",
+  "descSr": "Telekom dodaje 0,25 € na svaku SMS donaciju od 1 € na 14777, do 50.000 €. Uz više od 35.800 SMS donacija do 15. decembra, dodatak je najmanje 8.950 €.",
+  "date": "2026-12-15",
+  "units": [],
+  "valuation": null,
+  "aggregate": false,
+  "components": [],
+  "insideAggregate": null,
+  "sources": [
+   {
+    "outlet": "RTCG",
+    "headline": "Crnogorski Telekom pokreće liniju za donacije 14777 za pomoć stanovništvu Bariča :: Sponzorisani tekstovi :: RTCG - Radio Televizija Crne Gore",
+    "date": "2026-12-12",
+    "url": "https://rtcg.me/magazin/sponzorisanitekstovi/912675/crnogorski-telekom-pokrece-liniju-za-donacije-14777-za-pomoc-stanovnistvu-barica.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://rtcg.me/magazin/sponzorisanitekstovi/912675/crnogorski-telekom-pokrece-liniju-za-donacije-14777-za-pomoc-stanovnistvu-barica.html"
+   },
+   {
+    "outlet": "KoSSev",
+    "headline": "Talas solidarnosti sa Baričem: milionske donacije, pomoć iz Srbije, regiona i sveta",
+    "date": "2026-12-14",
+    "url": "https://kossev.info/pomoc-za-baric-donacije-srbija-region/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://kossev.info/pomoc-za-baric-donacije-srbija-region/"
+   },
+   {
+    "outlet": "Dan",
+    "headline": "Za Barič iz Crne Gore i dijaspore najavljeno više od 2,37 miliona eura",
+    "date": "2026-12-14",
+    "url": "https://www.dan.co.me/crna-gora/za-baric-iz-crne-gore-i-dijaspore-najavljeno-vise-od-2-37-miliona-eura/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.dan.co.me/crna-gora/za-baric-iz-crne-gore-i-dijaspore-najavljeno-vise-od-2-37-miliona-eura/"
+   },
+   {
+    "outlet": "Vijesti",
+    "headline": "Crnogorski Telekom: više od 35.800 donacija za pomoć stanovništvu Bariča",
+    "date": "2026-12-15",
+    "url": "https://www.vijesti.me/t-magazin/aktuelno-iz-telekoma/841569/crnogorski-telekom-vise-od-35800-donacija-za-pomoc-stanovnistvu-barica-promo",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.vijesti.me/t-magazin/aktuelno-iz-telekoma/841569/crnogorski-telekom-vise-od-35800-donacija-za-pomoc-stanovnistvu-barica-promo"
+   }
+  ],
+  "valueRSD": 1054035.24,
+  "countedRSD": 1054035.24,
+  "valueEUR": 8950.0,
+  "countedEUR": 8950.0,
+  "valueUSD": 9610.51,
+  "countedUSD": 9610.51
  },
  {
   "no": "KDB-0021",
@@ -4914,7 +4984,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Naslovi.net",
@@ -5763,6 +5833,748 @@
   "countedEUR": 16979.95,
   "valueUSD": 18241.55,
   "countedUSD": 18241.55
+ },
+ {
+  "no": "KDB-0062",
+  "donor": "Donors to the Red Cross of Serbia (mixed: citizens and companies)",
+  "donorSr": "Donatori Crvenog krsta Srbije (građani i kompanije)",
+  "donorType": "Mixed",
+  "donorCountry": "Mixed",
+  "sector": "Private philanthropy",
+  "recipient": {
+   "en": "Red Cross of Serbia – Barič account",
+   "sr": "Crveni krst Srbije – račun za Barič"
+  },
+  "recipientType": "Domestic Association / CSO",
+  "finalBeneficiaries": "People - From Specific Geography",
+  "amount": 1380000000,
+  "currency": "RSD",
+  "valueEstimated": false,
+  "donationType": "Cash",
+  "inKind": "",
+  "giftStage": "Given",
+  "purpose": "Unrestricted",
+  "stage": "Unknown",
+  "instance": "Call for donations / fundraising campaign",
+  "use": "Humanitarian Support",
+  "verification": "Media Reported",
+  "confidence": "Medium",
+  "descEn": "Red Cross of Serbia reported about 1.38 billion dinars collected for Barič by 16 December, plus about €11.8 million in foreign currency (up from 1.2 billion dinars on 15 December).",
+  "descSr": "Crveni krst Srbije prijavio je oko 1,38 milijardi dinara do 16. decembra, plus oko 11,8 miliona evra u devizama.",
+  "date": "2026-12-16",
+  "units": [],
+  "valuation": null,
+  "aggregate": true,
+  "components": [
+   "KDB-0013",
+   "KDB-0054",
+   "KDB-0076",
+   "KDB-0077",
+   "KDB-0098",
+   "KDB-0158"
+  ],
+  "insideAggregate": null,
+  "sources": [
+   {
+    "outlet": "B92",
+    "headline": "Crveni krst Srbije: Ovo je namenski račun za novčanu pomoć građanima iz Bariča",
+    "date": "2026-12-12",
+    "url": "https://www.b92.net/info/hronika/292913/crveni-krst-srbije-ovo-je-namenski-racun-za-novcanu-pomoc-gradjanima-iz-barica/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.b92.net/info/hronika/292913/crveni-krst-srbije-ovo-je-namenski-racun-za-novcanu-pomoc-gradjanima-iz-barica/vest"
+   },
+   {
+    "outlet": "Tanjug",
+    "headline": "Crveni krst Srbije otvorio namenski račun za novčanu pomoć građanima iz Bariča",
+    "date": "2026-12-12",
+    "url": "https://www.tanjug.rs/srbija/drustvo/305755/crveni-krst-srbije-otvorio-namenski-racun-za-novcanu-pomoc-gradanima-iz-barica/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/305755/crveni-krst-srbije-otvorio-namenski-racun-za-novcanu-pomoc-gradanima-iz-barica/vest"
+   },
+   {
+    "outlet": "Danas",
+    "headline": "Gradonačelnik Kragujevca Dašić poziva građane da pomoć stanovništvu Bariča usmere kroz akciju Crvenog krsta Srbije",
+    "date": "2026-12-12",
+    "url": "https://www.danas.rs/vesti/drustvo/gradonacelnik-kragujevca-dasic-poziva-gradjane-da-pomoc-stanovnistvu-barica-usmere-kroz-akciju-crvenog-krsta-srbije/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/gradonacelnik-kragujevca-dasic-poziva-gradjane-da-pomoc-stanovnistvu-barica-usmere-kroz-akciju-crvenog-krsta-srbije/"
+   },
+   {
+    "outlet": "RTV",
+    "headline": "Солидарност у Бачкој Паланци након експлозије у Баричу - Црвени крст позива грађане на стрпљење",
+    "date": "2026-12-12",
+    "url": "https://www.rtv.rs/sr_ci/vojvodina/backa/solidarnost-u-backoj-palanci-nakon-eksplozije-u-baricu-crveni-krst-poziva-gradjane-na-strpljenje_1765984.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/vojvodina/backa/solidarnost-u-backoj-palanci-nakon-eksplozije-u-baricu-crveni-krst-poziva-gradjane-na-strpljenje_1765984.html"
+   },
+   {
+    "outlet": "Dan",
+    "headline": "ДАН - Prijestonica Cetinje i Crveni krst pokrenuli apel za pomoć stanovnicima Bariča",
+    "date": "2026-12-12",
+    "url": "https://www.dan.co.me/crna-gora/prijestonica-cetinje-i-crveni-krst-pokrenuli-apel-za-pomoc-stanovnicima-barica/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.dan.co.me/crna-gora/prijestonica-cetinje-i-crveni-krst-pokrenuli-apel-za-pomoc-stanovnicima-barica/"
+   },
+   {
+    "outlet": "Tanjug",
+    "headline": "Prestonica i Crveni krst Cetinje pokreću akciju prikupljanja pomoći za Barič",
+    "date": "2026-12-12",
+    "url": "https://www.tanjug.rs/region/drustvo/305954/prestonica-i-crveni-krst-cetinje-pokrecu-akciju-prikupljanja-pomoci-za-baric/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/region/drustvo/305954/prestonica-i-crveni-krst-cetinje-pokrecu-akciju-prikupljanja-pomoci-za-baric/vest"
+   },
+   {
+    "outlet": "RTCG",
+    "headline": "Prijestonica i Crveni krst Cetinje pokreću akciju prikupljanja pomoći stanovnicima Bariča :: Društvo :: RTCG - Radio Televizija Crne Gore",
+    "date": "2026-12-12",
+    "url": "https://rtcg.me/vijesti/drustvo/912648/prijestonica-i-crveni-krst-cetinje-pokrecu-akciju-prikupljanja-pomoci-stanovnicima-barica.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://rtcg.me/vijesti/drustvo/912648/prijestonica-i-crveni-krst-cetinje-pokrecu-akciju-prikupljanja-pomoci-stanovnicima-barica.html"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "Србија уз угрожене мештане Барича - пунктови за помоћ, бесплатан смештај и новчане донације",
+    "date": "2026-12-12",
+    "url": "https://www.rts.rs/vesti/drustvo/6105350/srbija-uz-ugrozene-mestane-barica---punktovi-za-pomoc-besplatan-smestaj-i-novcane-donacije.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6105350/srbija-uz-ugrozene-mestane-barica---punktovi-za-pomoc-besplatan-smestaj-i-novcane-donacije.html"
+   },
+   {
+    "outlet": "Informer",
+    "headline": "Ministarstvo spoljnih poslova UAE izrazilo solidarnost sa Srbijom zbog eksplozije u Bariču",
+    "date": "2026-12-12",
+    "url": "https://informer.rs/politika/vesti/1178225/uae-solidarnost-srbija-baric",
+    "archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/politika/vesti/1178225/uae-solidarnost-srbija-baric"
+   },
+   {
+    "outlet": "Glas Srpske",
+    "headline": "Отворен намјенски рачун за помоћ становницима Барича",
+    "date": "2026-12-12",
+    "url": "https://www.glassrpske.com/cir/novosti/srbija/otvoren-namjenski-racun-za-pomoc-stanovnicima-barica/666346",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/srbija/otvoren-namjenski-racun-za-pomoc-stanovnicima-barica/666346"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "Црвени крст збринуо око 400 повређених, за помоћ угроженима у Баричу за дан прикупљен 251 милион динара",
+    "date": "2026-12-13",
+    "url": "https://www.rts.rs/vesti/drustvo/6105727/dragan-radovanovic-crveni-krst-prikupljanje-pomoci.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6105727/dragan-radovanovic-crveni-krst-prikupljanje-pomoci.html"
+   },
+   {
+    "outlet": "Telegraf",
+    "headline": "Uživo Crveni krst Srbije uputio apel građanima - Vesti",
+    "date": "2026-12-13",
+    "url": "https://www.telegraf.rs/vesti/srbija/4450768-pomoc-za-baric-sve-informacije-o-humanitarnim-akcijama-i-skupljanju-sredstava-za-pomoc",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4450768-pomoc-za-baric-sve-informacije-o-humanitarnim-akcijama-i-skupljanju-sredstava-za-pomoc"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Ogromna solidarnost! Za pomoć ugroženima u Bariču preko Crvenog krsta za dan prikupljeno 251 milion dinara - Povezane vesti",
+    "date": "2026-12-13",
+    "url": "https://naslovi.net/tema/2623845",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/tema/2623845"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Ogromna solidarnost! Za pomoć ugroženima u Bariču preko Crvenog krsta za dan prikupljeno 251 milion dinara - Povezane vesti",
+    "date": "2026-12-13",
+    "url": "https://naslovi.net/2026-12-13/blic/ogromna-solidarnost-za-pomoc-ugrozenima-u-baricu-preko-crvenog-krsta-za-dan-prikupljeno-251-milion-dinara/42735163",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-13/blic/ogromna-solidarnost-za-pomoc-ugrozenima-u-baricu-preko-crvenog-krsta-za-dan-prikupljeno-251-milion-dinara/42735163"
+   },
+   {
+    "outlet": "NIN",
+    "headline": "Za pomoć ugroženima u Bariču prikupljen 251 milion dinara",
+    "date": "2026-12-13",
+    "url": "https://www.nin.rs/drustvo/vesti/132144/za-pomoc-ugrozenima-u-baricu-prikupljen-251-milion-dinara",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.nin.rs/drustvo/vesti/132144/za-pomoc-ugrozenima-u-baricu-prikupljen-251-milion-dinara"
+   },
+   {
+    "outlet": "Informer",
+    "headline": "Crveni krst Srbije: Za ugrožene u Bariču uplaćen 251 milion dinara",
+    "date": "2026-12-13",
+    "url": "https://informer.rs/hronika/vesti/1178387/crveni-krst-prikupljena-pomoc-eksplozija-baric",
+    "archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/hronika/vesti/1178387/crveni-krst-prikupljena-pomoc-eksplozija-baric"
+   },
+   {
+    "outlet": "Glas Srpske",
+    "headline": "Crveni krst Srbije: Na račun za pomoć Bariču uplaćen 251 milion dinara",
+    "date": "2026-12-13",
+    "url": "https://www.glassrpske.com/lat/novosti/srbija/crveni-krst-srbije-na-racun-za-pomoc-baricu-uplacen-251-milion-dinara/666432",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/lat/novosti/srbija/crveni-krst-srbije-na-racun-za-pomoc-baricu-uplacen-251-milion-dinara/666432"
+   },
+   {
+    "outlet": "glassrpske.com",
+    "headline": "Crveni krst Srbije: Na račun za pomoć Bariču uplaćen 251 milion dinara",
+    "date": "2026-12-13",
+    "url": "https://www.glassrpske.com/cir/novosti/srbija/crveni-krst-srbije-na-racun-za-pomoc-baricu-uplacen-251-milion-dinara/666432",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/srbija/crveni-krst-srbije-na-racun-za-pomoc-baricu-uplacen-251-milion-dinara/666432"
+   },
+   {
+    "outlet": "Blic",
+    "headline": "Crveni krst apeluje: Pomoć Bariču trenutno dovoljna, pratite zvanične informacije",
+    "date": "2026-12-13",
+    "url": "https://www.blic.rs/vesti/drustvo/crveni-krst-apeluje-pomoc-baricu-trenutno-dovoljna-pratite-zvanicne-informacije/xl6pp9s",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/vesti/drustvo/crveni-krst-apeluje-pomoc-baricu-trenutno-dovoljna-pratite-zvanicne-informacije/xl6pp9s"
+   },
+   {
+    "outlet": "Dnevnik",
+    "headline": "Донације за Барич премашиле 250 милиона динара: Црвени крст објавио шта је сада најпотребније",
+    "date": "2026-12-13",
+    "url": "https://www.dnevnik.rs/vesti/drustvo/donacije-za-baric-premasile-250-miliona-dinara-crveni-krst-objavio-sta-je-sada-najpotrebnije-2026-12-13",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/vesti/drustvo/donacije-za-baric-premasile-250-miliona-dinara-crveni-krst-objavio-sta-je-sada-najpotrebnije-2026-12-13"
+   },
+   {
+    "outlet": "Studio B",
+    "headline": "Za pomoć ugroženima u Bariču preko Crvenog krsta za dan prikupljeno 251 milion dinara",
+    "date": "2026-12-13",
+    "url": "https://studiob.rs/za-pomoc-ugrozenima-u-baricu-preko-crvenog-krsta-za-dan-prikupljeno-251-milion-dinara/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://studiob.rs/za-pomoc-ugrozenima-u-baricu-preko-crvenog-krsta-za-dan-prikupljeno-251-milion-dinara/"
+   },
+   {
+    "outlet": "tanjug.rs",
+    "headline": "Za pomoć ugroženima u Bariču preko Crvenog krsta za dan prikupljeno 251 milion dinara",
+    "date": "2026-12-13",
+    "url": "https://www.tanjug.rs/srbija/drustvo/306088/za-pomoc-ugrozenima-u-baricu-preko-crvenog-krsta-za-dan-prikupljeno-251-milion-dinara/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/306088/za-pomoc-ugrozenima-u-baricu-preko-crvenog-krsta-za-dan-prikupljeno-251-milion-dinara/vest"
+   },
+   {
+    "outlet": "RTRS",
+    "headline": "Солидарност са грађанима Барича и Обреновца, пунктови за прикупљање помоћи широм Српске, хуманитарни број Црвеног крста",
+    "date": "2026-12-13",
+    "url": "https://www.rtrs.tv/vijesti/vijest.php?id=671094",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtrs.tv/vijesti/vijest.php?id=671094"
+   },
+   {
+    "outlet": "Informer",
+    "headline": "Evo gde možete da uplatite pomoć za ugrožene u Bariču",
+    "date": "2026-12-13",
+    "url": "https://informer.rs/hronika/vesti/1178277/baric-eksplozija-pomoc-donacije",
+    "archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/hronika/vesti/1178277/baric-eksplozija-pomoc-donacije"
+   },
+   {
+    "outlet": "RTV",
+    "headline": "Акције помоћи угроженима у Баричу широм Србије - Зубовић: Помозите уплатом - ЈМУ Радио-телевизија Војводине",
+    "date": "2026-12-13",
+    "url": "https://www.rtv.rs/sr_ci/drustvo/akcije-pomoci-ugrozenima-u-baricu-sirom-srbije-zubovic-pomozite-uplatom_1766054.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/akcije-pomoci-ugrozenima-u-baricu-sirom-srbije-zubovic-pomozite-uplatom_1766054.html"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "Солидарност са грађанима Барича, пунктови за прикупљање помоћи широм Србије",
+    "date": "2026-12-13",
+    "url": "https://www.rts.rs/vesti/drustvo/6105700/solidarnost-sa-gradjanima-barica-punktovi-za-prikupljanje-pomoci-sirom-srbije.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6105700/solidarnost-sa-gradjanima-barica-punktovi-za-prikupljanje-pomoci-sirom-srbije.html"
+   },
+   {
+    "outlet": "Dnevnik",
+    "headline": "НОВОСАЂАНИ ПОКАЗАЛИ СОЛИДАРНОСТ Грађани у великом броју дају крв за повређене у Баричу, редови испред Завода од раног јутра",
+    "date": "2026-12-13",
+    "url": "https://www.dnevnik.rs/vesti/drustvo/novosadjani-pokazali-solidarnost-gradjani-velikom-broju-daju-krv-za-povredjene-baricu-redovi-ispred-zavoda-od-ranog-jutra-2026-12-13",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/vesti/drustvo/novosadjani-pokazali-solidarnost-gradjani-velikom-broju-daju-krv-za-povredjene-baricu-redovi-ispred-zavoda-od-ranog-jutra-2026-12-13"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Crveni krst: Prikupljeno 437 miliona dinara pomoći za stanovnike Bariča",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/bujanovacke/crveni-krst-prikupljeno-437-miliona-dinara-pomoci-za-stanovnike-barica/42738073",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/bujanovacke/crveni-krst-prikupljeno-437-miliona-dinara-pomoci-za-stanovnike-barica/42738073"
+   },
+   {
+    "outlet": "Informer",
+    "headline": "Pantelić: Na računu prikupljeno 437 miliona dinara za pomoć građanima iz Bariča",
+    "date": "2026-12-14",
+    "url": "https://informer.rs/drustvo/vesti/1178570/eksplozija-baric-pomoc-crveni-krst",
+    "archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1178570/eksplozija-baric-pomoc-crveni-krst"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Srbija ujedinjena u solidarnosti: Za 48 sati prikupljeno oko 499 miliona dinara za Barič",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/pirotske-vesti/srbija-ujedinjena-u-solidarnosti-za-48-sati-prikupljeno-oko-499-miliona-dinara-za-baric/42738128",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/pirotske-vesti/srbija-ujedinjena-u-solidarnosti-za-48-sati-prikupljeno-oko-499-miliona-dinara-za-baric/42738128"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "Црвени крст: За помоћ становницима Барича прикупљено више од четири милиона евра",
+    "date": "2026-12-14",
+    "url": "https://www.rts.rs/vesti/drustvo/6106162/crveni-krst-za-pomoc-stanovnicima-barica-prikupljeno-vise-od-cetiri-miliona-evra.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6106162/crveni-krst-za-pomoc-stanovnicima-barica-prikupljeno-vise-od-cetiri-miliona-evra.html"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Црвени крст: За помоћ становницима Барича прикупљено више од четири милиона евра",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/rts/crveni-krst-za-pomoc-stanovnicima-barica-prikupljeno-vise-od-cetiri-miliona-evra/42738138",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/rts/crveni-krst-za-pomoc-stanovnicima-barica-prikupljeno-vise-od-cetiri-miliona-evra/42738138"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Srbija pokazala koliko veliko srce ima, za pomoć stanovnicima Bariča prikupljeno skoro pola milijarde dinara: Oglasio se Crveni krst",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/rina/srbija-pokazala-koliko-veliko-srce-ima-za-pomoc-stanovnicima-barica-prikupljeno-skoro-pola-milijarde-dinara-oglasio-se-crveni-krst/42738202",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/rina/srbija-pokazala-koliko-veliko-srce-ima-za-pomoc-stanovnicima-barica-prikupljeno-skoro-pola-milijarde-dinara-oglasio-se-crveni-krst/42738202"
+   },
+   {
+    "outlet": "Novosti",
+    "headline": "Crveni krst: Na računu prikupljeno 437 miliona dinara za pomoć građanima iz Bariča",
+    "date": "2026-12-14",
+    "url": "https://www.novosti.rs/drustvo/vesti/1680532/prikupljeno-437-miliona-dinara-baric-apel-crvenog-krsta-gradjanima-trenutno-odnose-humanitarnu-pomoc-obrenovac",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1680532/prikupljeno-437-miliona-dinara-baric-apel-crvenog-krsta-gradjanima-trenutno-odnose-humanitarnu-pomoc-obrenovac"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Crveni krst: Za pomoć Bariču prikupljeno više od četiri miliona evra",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/beta/crveni-krst-za-pomoc-baricu-prikupljeno-vise-od-cetiri-miliona-evra/42738429",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/beta/crveni-krst-za-pomoc-baricu-prikupljeno-vise-od-cetiri-miliona-evra/42738429"
+   },
+   {
+    "outlet": "Telegraf",
+    "headline": "Oglasio se Crveni krst: Srbija prikupila skoro pola milijarde dinara za pomoć Bariču",
+    "date": "2026-12-14",
+    "url": "https://www.telegraf.rs/vesti/srbija/4451311-asio-se-crveni-krst-srbija-prikupila-skoro-pola-milijarde-dinara-za-pomoc-baricu",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4451311-asio-se-crveni-krst-srbija-prikupila-skoro-pola-milijarde-dinara-za-pomoc-baricu"
+   },
+   {
+    "outlet": "Sputnik Srbija",
+    "headline": "Црвени крст: Досад прикупљено 437 милиона динара за помоћ грађанима из Барича",
+    "date": "2026-12-14",
+    "url": "https://sputnikportal.rs/20261214/crveni-krst-dosad-prikupljeno-437-miliona-dinara-za-pomoc-gradjanima-iz-barica-1206701471.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261214/crveni-krst-dosad-prikupljeno-437-miliona-dinara-za-pomoc-gradjanima-iz-barica-1206701471.html"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Црвени крст: Досад прикупљено 437 милиона динара за помоћ грађанима из Барича",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/sputnik/crveni-krst-dosad-prikupljeno-437-miliona-dinara-za-pomoc-gradjanima-iz-barica/42737956",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/sputnik/crveni-krst-dosad-prikupljeno-437-miliona-dinara-za-pomoc-gradjanima-iz-barica/42737956"
+   },
+   {
+    "outlet": "NIN",
+    "headline": "Za pomoć građanima Bariča prikupljeno 437 miliona dinara",
+    "date": "2026-12-14",
+    "url": "https://www.nin.rs/drustvo/vesti/132182/za-pomoc-gradanima-barica-prikupljeno-437-miliona-dinara",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.nin.rs/drustvo/vesti/132182/za-pomoc-gradanima-barica-prikupljeno-437-miliona-dinara"
+   },
+   {
+    "outlet": "RTV",
+    "headline": "Од данас наменски рачун за помоћ породицама из Барича - ЈМУ Радио-телевизија Војводине",
+    "date": "2026-12-14",
+    "url": "https://www.rtv.rs/sr_ci/drustvo/od-danas-namenski-racun-za-pomoc-porodicama-iz-barica_1766204.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/od-danas-namenski-racun-za-pomoc-porodicama-iz-barica_1766204.html"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Nesreća u Bariču - Pripremljena metodologija za procenu oštećenja i bezbednosti objekata, predstoje i dodatna merenja kvaliteta vazduha, nastavlja se prikupljanje pomoći u Srbiji i regionu",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/ekapija/nesreca-u-baricu-pripremljena-metodologija-za-procenu-ostecenja-i-bezbednosti-objekata-predstoje-i-dodatna-merenja-kvaliteta-vazduha-nastavlja-se-prikupljanje-pomoci-u-srbiji-i-regionu/42737594",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/ekapija/nesreca-u-baricu-pripremljena-metodologija-za-procenu-ostecenja-i-bezbednosti-objekata-predstoje-i-dodatna-merenja-kvaliteta-vazduha-nastavlja-se-prikupljanje-pomoci-u-srbiji-i-regionu/42737594"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Pokrenut sajt „Pomoć za Barič\": Sve informacije o tome kako pomoći ugroženima na jednom mestu",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/infokg/pokrenut-sajt-pomoc-za-baric-sve-informacije-o-tome-kako-pomoci-ugrozenima-na-jednom-mestu/42739108",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/infokg/pokrenut-sajt-pomoc-za-baric-sve-informacije-o-tome-kako-pomoci-ugrozenima-na-jednom-mestu/42739108"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Država otvorila namenski račun za pomoć stanovnicima Bariča",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/radio-021/drzava-otvorila-namenski-racun-za-pomoc-stanovnicima-barica/42739627",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/radio-021/drzava-otvorila-namenski-racun-za-pomoc-stanovnicima-barica/42739627"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "uživo trodnevna žalost u Srbiji Otvoren račun za pomoć građanima Bariča, MUP apeluje da se ne podižu dronovi",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/euronews/uzivo-trodnevna-zalost-u-srbiji-otvoren-racun-za-pomoc-gradjanima-barica-mup-apeluje-da-se-ne-podizu-dronovi/42737264",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/euronews/uzivo-trodnevna-zalost-u-srbiji-otvoren-racun-za-pomoc-gradjanima-barica-mup-apeluje-da-se-ne-podizu-dronovi/42737264"
+   },
+   {
+    "outlet": "RTV",
+    "headline": "Држава отворила наменски рачун за помоћ грађанима Барича, помажу градови,клубови, пријатељи Србије...",
+    "date": "2026-12-14",
+    "url": "https://www.rtv.rs/sr_ci/drustvo/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica-pomazu-gradovi-klubovi-prijatelji-srbije..._1766204.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica-pomazu-gradovi-klubovi-prijatelji-srbije..._1766204.html"
+   },
+   {
+    "outlet": "Happy TV",
+    "headline": "Barič nije zaboravljen: Crveni krst prikupio više od 1,2 milijarde dinara",
+    "date": "2026-12-15",
+    "url": "https://happytv.rs/vesti/drustvo/baric-nije-zaboravljen-crveni-krst-prikupio-vise-od-12-milijarde-dinara/942548/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://happytv.rs/vesti/drustvo/baric-nije-zaboravljen-crveni-krst-prikupio-vise-od-12-milijarde-dinara/942548/"
+   },
+   {
+    "outlet": "Glas javnosti",
+    "headline": "Na račun Crvenog krsta za pomoć stanovništvu Bariča uplaćeno skoro 500 miliona dinara",
+    "date": "2026-12-15",
+    "url": "https://www.glas-javnosti.rs/vesti/drustvo/na-racun-crvenog-krsta-za-pomoc-stanovnistvu-barica-uplaceno-skoro-500-miliona-dinara",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/na-racun-crvenog-krsta-za-pomoc-stanovnistvu-barica-uplaceno-skoro-500-miliona-dinara"
+   },
+   {
+    "outlet": "tanjug.rs",
+    "headline": "Na račun Crvenog krsta za pomoć stanovništvu Bariča uplaćeno skoro 500 miliona dinara",
+    "date": "2026-12-15",
+    "url": "https://www.tanjug.rs/srbija/drustvo/306396/na-racun-crvenog-krsta-za-pomoc-stanovnistvu-barica-uplaceno-skoro-500-miliona-dinara/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/306396/na-racun-crvenog-krsta-za-pomoc-stanovnistvu-barica-uplaceno-skoro-500-miliona-dinara/vest"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Srbija prikupila više od 1,2 milijarde dinara za Barič: Crveni krst objavio tačan iznos",
+    "date": "2026-12-15",
+    "url": "https://naslovi.net/2026-12-15/ozon/srbija-prikupila-vise-od-1-2-milijarde-dinara-za-baric-crveni-krst-objavio-tacan-iznos/42742745",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-15/ozon/srbija-prikupila-vise-od-1-2-milijarde-dinara-za-baric-crveni-krst-objavio-tacan-iznos/42742745"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Crveni krst Srbije saopštio: Na račun za pomoć Bariču uplaćeno 1,2 milijarde dinara, evo kako će se trošiti novac i kako se može donirati",
+    "date": "2026-12-15",
+    "url": "https://naslovi.net/2026-12-15/dnevnik/crveni-krst-srbije-saopstio-na-racun-za-pomoc-baricu-uplaceno-1-2-milijarde-dinara-evo-kako-ce-se-trositi-novac-i-kako-se-moze-donirati/42742811",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-15/dnevnik/crveni-krst-srbije-saopstio-na-racun-za-pomoc-baricu-uplaceno-1-2-milijarde-dinara-evo-kako-ce-se-trositi-novac-i-kako-se-moze-donirati/42742811"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Solidarnost na delu: Za pomoć porodicama iz Bariča prikupljeno više od 1,2 milijarde RSD - Povezane vesti",
+    "date": "2026-12-15",
+    "url": "https://naslovi.net/tema/2624976",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/tema/2624976"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Solidarnost na delu: Za pomoć porodicama iz Bariča prikupljeno više od 1,2 milijarde RSD - Povezane vesti",
+    "date": "2026-12-15",
+    "url": "https://naslovi.net/2026-12-15/luftika/solidarnost-na-delu-za-pomoc-porodicama-iz-barica-prikupljeno-vise-od-1-2-milijarde-rsd/42743416",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-15/luftika/solidarnost-na-delu-za-pomoc-porodicama-iz-barica-prikupljeno-vise-od-1-2-milijarde-rsd/42743416"
+   },
+   {
+    "outlet": "RTV",
+    "headline": "За помоћ мештанима Барича уплаћено више од 1,2 милијарде динара, Поштанска штедионица активирала посебне олакшице",
+    "date": "2026-12-15",
+    "url": "https://www.rtv.rs/sr_ci/drustvo/za-pomoc-mestanima-barica-uplaceno-vise-od-1-2-milijarde-dinara-postanska-stedionica-aktivirala-posebne-olaksice_1766575.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/za-pomoc-mestanima-barica-uplaceno-vise-od-1-2-milijarde-dinara-postanska-stedionica-aktivirala-posebne-olaksice_1766575.html"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "За помоћ мештанима Барича уплаћено више од 1,2 милијарде динара, Поштанска штедионица активирала посебне олакшице",
+    "date": "2026-12-15",
+    "url": "https://naslovi.net/2026-12-15/rtv/za-pomoc-mestanima-barica-uplaceno-vise-od-1-2-milijarde-dinara-postanska-stedionica-aktivirala-posebne-olaksice/42742566",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-15/rtv/za-pomoc-mestanima-barica-uplaceno-vise-od-1-2-milijarde-dinara-postanska-stedionica-aktivirala-posebne-olaksice/42742566"
+   },
+   {
+    "outlet": "Studio B",
+    "headline": "Na račun Crvenog krsta za pomoć meštanima Bariča uplaćeno više od 1,2 mlrd. dinara",
+    "date": "2026-12-15",
+    "url": "https://studiob.rs/na-racun-crvenog-krsta-za-pomoc-mestanima-barica-uplaceno-vise-od-12-mlrd-dinara/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://studiob.rs/na-racun-crvenog-krsta-za-pomoc-mestanima-barica-uplaceno-vise-od-12-mlrd-dinara/"
+   },
+   {
+    "outlet": "tanjug.rs",
+    "headline": "Na račun Crvenog krsta za pomoć meštanima Bariča uplaćeno više od 1,2 mlrd. dinara",
+    "date": "2026-12-15",
+    "url": "https://www.tanjug.rs/srbija/drustvo/306611/na-racun-crvenog-krsta-za-pomoc-mestanima-barica-uplaceno-vise-od-12-mlrd-dinara/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/306611/na-racun-crvenog-krsta-za-pomoc-mestanima-barica-uplaceno-vise-od-12-mlrd-dinara/vest"
+   },
+   {
+    "outlet": "Glas zapadne Srbije",
+    "headline": "HRANA, HIGIJENA I NOVČANE DONACIJE ZA BARIČ: CRVENI KRST ČAČAK UPUTIO APEL ZA POMOĆ",
+    "date": "2026-12-15",
+    "url": "https://glaszapadnesrbije.rs/9654b1cc-1068-4b8b-b8bc-08e77a74df29/HRANA-HIGIJENA-I-NOV%C4%8CANE-DONACIJE-ZA-BARI%C4%8C-CRVENI-KRST-%C4%8CA%C4%8CAK-UPUTIO-APEL-ZA-POMO%C4%86",
+    "archiveUrl": "https://web.archive.org/web/2026/https://glaszapadnesrbije.rs/9654b1cc-1068-4b8b-b8bc-08e77a74df29/HRANA-HIGIJENA-I-NOV%C4%8CANE-DONACIJE-ZA-BARI%C4%8C-CRVENI-KRST-%C4%8CA%C4%8CAK-UPUTIO-APEL-ZA-POMO%C4%86"
+   },
+   {
+    "outlet": "Glas javnosti",
+    "headline": "Crveni krst Srbije:  Do sada prikupljeno od 1,2 milijarde dinara za stanovništvo u Bariču",
+    "date": "2026-12-15",
+    "url": "https://www.glas-javnosti.rs/vesti/drustvo/crveni-krst-srbije-do-sada-prikupljeno-od-1-2-milijarde-dinara-za-stanovnistvo-u-baricu",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/crveni-krst-srbije-do-sada-prikupljeno-od-1-2-milijarde-dinara-za-stanovnistvo-u-baricu"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Crveni krst pozvao građane Bariča da se evidentiraju kako bi dobili humanitarnu pomoć",
+    "date": "2026-12-15",
+    "url": "https://naslovi.net/2026-12-15/newsmax-balkans/crveni-krst-pozvao-gradjane-barica-da-se-evidentiraju-kako-bi-dobili-humanitarnu-pomoc/42744820",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-15/newsmax-balkans/crveni-krst-pozvao-gradjane-barica-da-se-evidentiraju-kako-bi-dobili-humanitarnu-pomoc/42744820"
+   },
+   {
+    "outlet": "Happy TV",
+    "headline": "Pomoć za Barič ne prestaje da stiže: Crveni krst prikupio 1,38 milijardi dinara",
+    "date": "2026-12-16",
+    "url": "https://happytv.rs/vesti/drustvo/pomoc-za-baric-crveni-krst-donacije/942804/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://happytv.rs/vesti/drustvo/pomoc-za-baric-crveni-krst-donacije/942804/"
+   },
+   {
+    "outlet": "Telegraf",
+    "headline": "Na Sajmu smešteno 365 ljudi iz Bariča: Na račun Crvenog krsta prikupljeno milijardu i 380 miliona dinara",
+    "date": "2026-12-16",
+    "url": "https://www.telegraf.rs/vesti/srbija/4452581-na-sajmu-smesteno-365-ljudi-iz-barica-na-racun-crvenog-krsta-prikupljeno-milijardu-i-380-miliona-dinara",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4452581-na-sajmu-smesteno-365-ljudi-iz-barica-na-racun-crvenog-krsta-prikupljeno-milijardu-i-380-miliona-dinara"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "Црвени крст: За помоћ Баричу прикупљено скоро 12 милиона евра",
+    "date": "2026-12-16",
+    "url": "https://www.rts.rs/vesti/drustvo/6107515/crveni-krst-kol-centar-pozivi-baric-eksplozija.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6107515/crveni-krst-kol-centar-pozivi-baric-eksplozija.html"
+   },
+   {
+    "outlet": "glassrpske.com",
+    "headline": "Црвени крст: За помоћ Баричу прикупљено скоро 12 милиона евра",
+    "date": "2026-12-16",
+    "url": "https://www.glassrpske.com/lat/novosti/srbija/crveni-krst-za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra/666868",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/lat/novosti/srbija/crveni-krst-za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra/666868"
+   },
+   {
+    "outlet": "glassrpske.com",
+    "headline": "Црвени крст: За помоћ Баричу прикупљено скоро 12 милиона евра",
+    "date": "2026-12-16",
+    "url": "https://www.glassrpske.com/cir/novosti/srbija/crveni-krst-za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra/666868",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/srbija/crveni-krst-za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra/666868"
+   },
+   {
+    "outlet": "Blic",
+    "headline": "Za pomoć Bariču prikupljeno skoro 12 miliona evra! Oglasili se iz Crvenog Krsta Srbije",
+    "date": "2026-12-16",
+    "url": "https://www.blic.rs/vesti/drustvo/za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra-oglasili-se-iz-crvenog-krsta-srbije/fjtf906",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/vesti/drustvo/za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra-oglasili-se-iz-crvenog-krsta-srbije/fjtf906"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Za pomoć Bariču prikupljeno skoro 12 miliona evra! Oglasili se iz Crvenog Krsta Srbije",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/rina/za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra-oglasili-se-iz-crvenog-krsta-srbije/42747185",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/rina/za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra-oglasili-se-iz-crvenog-krsta-srbije/42747185"
+   },
+   {
+    "outlet": "NIN",
+    "headline": "Tragedija u Bariču: Nastavlja se potraga, za pomoć prikupljeno skoro 12 miliona evra",
+    "date": "2026-12-16",
+    "url": "https://www.nin.rs/drustvo/vesti/132361/tragedija-u-baricu-nastavlja-se-potraga-za-pomoc-prikupljeno-skoro-12-miliona-evra",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.nin.rs/drustvo/vesti/132361/tragedija-u-baricu-nastavlja-se-potraga-za-pomoc-prikupljeno-skoro-12-miliona-evra"
+   },
+   {
+    "outlet": "Tanjug",
+    "headline": "Crveni krst: Za pomoć Bariču prikupljeno više od 1,3 milijarde dinara",
+    "date": "2026-12-16",
+    "url": "https://www.tanjug.rs/srbija/drustvo/306899/crveni-krst-za-pomoc-baricu-prikupljeno-vise-od-13-milijarde-dinara/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/306899/crveni-krst-za-pomoc-baricu-prikupljeno-vise-od-13-milijarde-dinara/vest"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Crveni krst: Za pomoć Bariču prikupljeno više od 1,3 milijarde dinara",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/rtv/crveni-krst-za-pomoc-baricu-prikupljeno-vise-od-1-3-milijarde-dinara/42747074",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/rtv/crveni-krst-za-pomoc-baricu-prikupljeno-vise-od-1-3-milijarde-dinara/42747074"
+   },
+   {
+    "outlet": "sputnikportal.rs",
+    "headline": "Crveni krst: Za pomoć Bariču prikupljeno više od 1,3 milijarde dinara",
+    "date": "2026-12-16",
+    "url": "https://sputnikportal.rs/20261216/crveni-krst-za-pomoc-baricu-prikupljeno-vise-od-13-milijarde-dinara-1206778939.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261216/crveni-krst-za-pomoc-baricu-prikupljeno-vise-od-13-milijarde-dinara-1206778939.html"
+   },
+   {
+    "outlet": "RTCG",
+    "headline": "Crveni krst: Za pomoć Bariču dosad prikupljeno skoro 12 miliona eura :: Region :: RTCG - Radio Televizija Crne Gore",
+    "date": "2026-12-16",
+    "url": "https://rtcg.me/vijesti/region/913744/crveni-krst-za-pomoc-baricu-dosad-prikupljeno-skoro-12-miliona-eura.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://rtcg.me/vijesti/region/913744/crveni-krst-za-pomoc-baricu-dosad-prikupljeno-skoro-12-miliona-eura.html"
+   },
+   {
+    "outlet": "Danas",
+    "headline": "Crveni krst: Za pomoć Bariču dosad prikupljeno skoro 12 miliona evra",
+    "date": "2026-12-16",
+    "url": "https://www.danas.rs/vesti/drustvo/crveni-krst-za-pomoc-baricu-dosad-prikupljeno-skoro-12-miliona-evra/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/crveni-krst-za-pomoc-baricu-dosad-prikupljeno-skoro-12-miliona-evra/"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Pomoć za Barič: Na račun Crvenog krsta uplaćeno 11,8 miliona evra",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/beta/pomoc-za-baric-na-racun-crvenog-krsta-uplaceno-11-8-miliona-evra/42747435",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/beta/pomoc-za-baric-na-racun-crvenog-krsta-uplaceno-11-8-miliona-evra/42747435"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Pomoć za Barič: Na račun Crvenog krsta uplaćeno 11,8 miliona evra",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/glas-sumadije/pomoc-za-baric-na-racun-crvenog-krsta-uplaceno-11-8-miliona-evra/42747514",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/glas-sumadije/pomoc-za-baric-na-racun-crvenog-krsta-uplaceno-11-8-miliona-evra/42747514"
+   },
+   {
+    "outlet": "Glas javnosti",
+    "headline": "Za pomoć raseljenim meštanima Bariča prikupljeno 11,8 miliona evra",
+    "date": "2026-12-16",
+    "url": "https://www.glas-javnosti.rs/vesti/drustvo/za-pomoc-raseljenim-mestanima-barica-prikupljeno-11-8-miliona-evra",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/za-pomoc-raseljenim-mestanima-barica-prikupljeno-11-8-miliona-evra"
+   },
+   {
+    "outlet": "Dnevnik",
+    "headline": "Црвени крст Србије: За помоћ Баричу прикупљено скоро 12 милиона евра",
+    "date": "2026-12-16",
+    "url": "https://www.dnevnik.rs/vesti/drustvo/crveni-krst-srbije-za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra-2026-12-16",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/vesti/drustvo/crveni-krst-srbije-za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra-2026-12-16"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Црвени крст Србије: За помоћ Баричу прикупљено скоро 12 милиона евра",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/dnevnik/crveni-krst-srbije-za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra/42747243",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/dnevnik/crveni-krst-srbije-za-pomoc-baricu-prikupljeno-skoro-12-miliona-evra/42747243"
+   },
+   {
+    "outlet": "Novosti",
+    "headline": "OGROMNA SOLIDARNOST GRAĐANA NAKON TRAGEDIJE U BARIČU: Na namenski račun Crvenog krsta uplaćeno 1,38 milijardi dinara",
+    "date": "2026-12-16",
+    "url": "https://www.novosti.rs/drustvo/vesti/1681217/ogromna-solidarnost-gradjana-nakon-tragedije-baricu-namenski-racun-crvenog-krsta-uplaceno-1-38-milijardi-dinara",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1681217/ogromna-solidarnost-gradjana-nakon-tragedije-baricu-namenski-racun-crvenog-krsta-uplaceno-1-38-milijardi-dinara"
+   },
+   {
+    "outlet": "Dan",
+    "headline": "ДАН - Crveni krst Srbije: Za pomoć Bariču prikupljeno skoro 12 miliona eura",
+    "date": "2026-12-16",
+    "url": "https://www.dan.co.me/srbija/crveni-krst-za-pomoc-baricu-prikupljeno-skoro-12-miliona-eura/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.dan.co.me/srbija/crveni-krst-za-pomoc-baricu-prikupljeno-skoro-12-miliona-eura/"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Namenski računi za pomoć Bariču: Crveni krst sakupio 12 miliona evra",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/nova-ekonomija/namenski-racuni-za-pomoc-baricu-crveni-krst-sakupio-12-miliona-evra/42748389",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/nova-ekonomija/namenski-racuni-za-pomoc-baricu-crveni-krst-sakupio-12-miliona-evra/42748389"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Crveni krst Austrije pridružio se apelima za prikupljanje donacija meštanima Bariča",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/insajder/crveni-krst-austrije-pridruzio-se-apelima-za-prikupljanje-donacija-mestanima-barica/42749338",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/insajder/crveni-krst-austrije-pridruzio-se-apelima-za-prikupljanje-donacija-mestanima-barica/42749338"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "I Crveni krst Austrije prikuplja pomoć za žitelje Bariča",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/rtv/i-crveni-krst-austrije-prikuplja-pomoc-za-zitelje-barica/42749715",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/rtv/i-crveni-krst-austrije-prikuplja-pomoc-za-zitelje-barica/42749715"
+   },
+   {
+    "outlet": "Blic",
+    "headline": "Crveni krst objasnio gde odlazi pomoć za Barič i zašto su donacije obustavljene",
+    "date": "2026-12-16",
+    "url": "https://www.blic.rs/vesti/drustvo/crveni-krst-objasnio-gde-odlazi-pomoc-za-baric-i-zasto-su-donacije-obustavljene/n69gy67",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/vesti/drustvo/crveni-krst-objasnio-gde-odlazi-pomoc-za-baric-i-zasto-su-donacije-obustavljene/n69gy67"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Veliki odziv građana: Na namenski račun za pomoć Bariču više od 352 miliona dinara - Povezane vesti",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/tema/2625722",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/tema/2625722"
+   },
+   {
+    "outlet": "sitel.com.mk",
+    "headline": "Црвен крст на Србија: Досега се собрани речиси 12 милиони евра за помош на Барич",
+    "date": "2026-12-16",
+    "url": "https://sitel.com.mk/crven-krst-na-srbija-dosega-se-sobrani-rechisi-12-milioni-evra-za-pomosh-na-barich",
+    "archiveUrl": "https://web.archive.org/web/2026/https://sitel.com.mk/crven-krst-na-srbija-dosega-se-sobrani-rechisi-12-milioni-evra-za-pomosh-na-barich"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "На рачун Црвеног крста за Барич уплаћено око милијарду и 415 милиона динара; рекордaн одзив грађана Лесковца за давање крви",
+    "date": "2026-12-17",
+    "url": "https://www.rts.rs/vesti/drustvo/6108414/na-racun-crvenog-krsta-za-baric-uplaceno-oko-milijardu-i-415-miliona-dinara-rekordan-odziv-gradjana-leskovca-za-davanje-krvi.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6108414/na-racun-crvenog-krsta-za-baric-uplaceno-oko-milijardu-i-415-miliona-dinara-rekordan-odziv-gradjana-leskovca-za-davanje-krvi.html"
+   },
+   {
+    "outlet": "RTV",
+    "headline": "Несрећа у Баричу покренула велики талас солидарности - грађани осмислили бројне креативне начине да помогну",
+    "date": "2026-12-17",
+    "url": "https://www.rtv.rs/sr_ci/drustvo/nesreca-u-baricu-pokrenula-veliki-talas-solidarnosti-gradjani-osmislili-brojne-kreativne-nacine-da-pomognu_1767527.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/nesreca-u-baricu-pokrenula-veliki-talas-solidarnosti-gradjani-osmislili-brojne-kreativne-nacine-da-pomognu_1767527.html"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Gde je novac koji su građani uplatili Crvenom krstu Srbije: Blic saznaje - evo koliko je prikupljeno za Barič do sada i kada i kako kreće raspodela",
+    "date": "2026-12-17",
+    "url": "https://naslovi.net/2026-12-17/blic/gde-je-novac-koji-su-gradjani-uplatili-crvenom-krstu-srbije-blic-saznaje-evo-koliko-je-prikupljeno-za-baric-do-sada-i-kada-i-kako-krece-raspodela/42753497",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-17/blic/gde-je-novac-koji-su-gradjani-uplatili-crvenom-krstu-srbije-blic-saznaje-evo-koliko-je-prikupljeno-za-baric-do-sada-i-kada-i-kako-krece-raspodela/42753497"
+   },
+   {
+    "outlet": "Vreme",
+    "headline": "Solidarnosti postoji: Milioni evra sakupljeni za Barič",
+    "date": "2026-12-17",
+    "url": "https://vreme.com/drustvo/baric-donacije-humanitarna-pomoc-porodice-eksplozija-crveni-krst/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://vreme.com/drustvo/baric-donacije-humanitarna-pomoc-porodice-eksplozija-crveni-krst/"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "Наставља се прикупљање хуманитарне помоћи за Барич, почиње санирање штете на кућама",
+    "date": "2026-12-18",
+    "url": "https://www.rts.rs/vesti/drustvo/6109265/nastavlja-se-prikupljanje-humanitarne-pomoci-za-baric-pocinje-saniranje-stete-na-kucama.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6109265/nastavlja-se-prikupljanje-humanitarne-pomoci-za-baric-pocinje-saniranje-stete-na-kucama.html"
+   }
+  ],
+  "valueRSD": 1380000000.0,
+  "countedRSD": 1367898706.88,
+  "valueEUR": 11716163.21,
+  "countedEUR": 11613394.57,
+  "valueUSD": 12586670.17,
+  "countedUSD": 12475952.93
+ },
+ {
+  "no": "KDB-0063",
+  "donor": "Citizens donating by SMS to 14777 (Crnogorski Telekom line)",
+  "donorSr": "Građani koji su donirali SMS-om na 14777 (linija Crnogorskog Telekoma)",
+  "donorType": "Mass Individual",
+  "donorCountry": "Montenegro",
+  "sector": "Private philanthropy",
+  "recipient": {
+   "en": "Barič humanitarian SMS line (Montenegro)",
+   "sr": "Humanitarna SMS linija za Barič (Crna Gora)"
+  },
+  "recipientType": "Other",
+  "finalBeneficiaries": "People - From Specific Geography",
+  "amount": 35800,
+  "currency": "EUR",
+  "valueEstimated": true,
+  "donationType": "Cash",
+  "inKind": "",
+  "giftStage": "Given",
+  "purpose": "Unrestricted",
+  "stage": "Unknown",
+  "instance": "Call for donations / fundraising campaign",
+  "use": "Humanitarian Support",
+  "verification": "Media Reported",
+  "confidence": "High",
+  "descEn": "More than 35,800 SMS donations of €1 each to 14777 by 15 December.",
+  "descSr": "Više od 35.800 SMS donacija po 1 € na 14777 do 15. decembra.",
+  "date": "2026-12-15",
+  "units": [],
+  "valuation": null,
+  "aggregate": false,
+  "components": [],
+  "insideAggregate": null,
+  "sources": [
+   {
+    "outlet": "RTCG",
+    "headline": "Crnogorski Telekom pokreće liniju za donacije 14777 za pomoć stanovništvu Bariča :: Sponzorisani tekstovi :: RTCG - Radio Televizija Crne Gore",
+    "date": "2026-12-12",
+    "url": "https://rtcg.me/magazin/sponzorisanitekstovi/912675/crnogorski-telekom-pokrece-liniju-za-donacije-14777-za-pomoc-stanovnistvu-barica.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://rtcg.me/magazin/sponzorisanitekstovi/912675/crnogorski-telekom-pokrece-liniju-za-donacije-14777-za-pomoc-stanovnistvu-barica.html"
+   },
+   {
+    "outlet": "Nova",
+    "headline": "Region se ujedinio zbog Bariča: Crna Gora šalje milione, Banjaluka se odriče dočeka, a pomažu i preživeli iz Kočana",
+    "date": "2026-12-14",
+    "url": "https://nova.rs/vesti/svet/region-se-ujedinio-zbog-barica-crna-gora-salje-milione-banjaluka-se-odrice-doceka-a-pomazu-i-preziveli-iz-kocana/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://nova.rs/vesti/svet/region-se-ujedinio-zbog-barica-crna-gora-salje-milione-banjaluka-se-odrice-doceka-a-pomazu-i-preziveli-iz-kocana/"
+   },
+   {
+    "outlet": "Vijesti",
+    "headline": "Crnogorski Telekom: više od 35.800 donacija za pomoć stanovništvu Bariča",
+    "date": "2026-12-15",
+    "url": "https://www.vijesti.me/t-magazin/aktuelno-iz-telekoma/841569/crnogorski-telekom-vise-od-35800-donacija-za-pomoc-stanovnistvu-barica-promo",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.vijesti.me/t-magazin/aktuelno-iz-telekoma/841569/crnogorski-telekom-vise-od-35800-donacija-za-pomoc-stanovnistvu-barica-promo"
+   }
+  ],
+  "valueRSD": 4216140.94,
+  "countedRSD": 4216140.94,
+  "valueEUR": 35800.0,
+  "countedEUR": 35800.0,
+  "valueUSD": 38442.03,
+  "countedUSD": 38442.03
  },
  {
   "no": "KDB-0064",
@@ -6857,7 +7669,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Telegraf",
@@ -6955,7 +7767,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Facebook post by Jelena Tošović",
@@ -8106,7 +8918,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "eBraničevo",
@@ -11255,6 +12067,489 @@
   "countedUSD": 1096237.16
  },
  {
+  "no": "KDB-0137",
+  "donor": "Citizens and companies paying into the government solidarity account (over 9,000 payers)",
+  "donorSr": "Građani i firme koji uplaćuju na namenski račun Vlade (više od 9.000 uplatilaca)",
+  "donorType": "Mixed",
+  "donorCountry": "Mixed",
+  "sector": "Private philanthropy",
+  "recipient": {
+   "en": "Republic of Serbia: Barič solidarity account (Treasury)",
+   "sr": "Republika Srbija: namenski račun za Barič (Uprava za trezor)"
+  },
+  "recipientType": "Local / National Government",
+  "finalBeneficiaries": "People - From Specific Geography",
+  "amount": 352540000,
+  "currency": "RSD",
+  "valueEstimated": false,
+  "donationType": "Cash",
+  "inKind": "",
+  "giftStage": "Given",
+  "purpose": "Unrestricted",
+  "stage": "Immediate",
+  "instance": "Call for donations / fundraising campaign",
+  "use": "Humanitarian Support",
+  "verification": "Media Reported",
+  "confidence": "High",
+  "descEn": "In two days, more than 9,000 people and firms paid 352.54 million dinars into the government account for Barič.",
+  "descSr": "Za dva dana više od 9.000 građana i firmi uplatilo je 352,54 miliona dinara na namenski račun Vlade za pomoć Baričanima.",
+  "date": "2026-12-13",
+  "units": [],
+  "valuation": null,
+  "aggregate": true,
+  "components": [],
+  "insideAggregate": null,
+  "sources": [
+   {
+    "outlet": "NIN",
+    "headline": "Za pomoć Bariču biće otvoren namenski račun Vlade Srbije",
+    "date": "2026-12-13",
+    "url": "https://www.nin.rs/drustvo/vesti/132154/za-pomoc-baricu-bice-otvoren-namenski-racun-vlade-srbije",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.nin.rs/drustvo/vesti/132154/za-pomoc-baricu-bice-otvoren-namenski-racun-vlade-srbije"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Od danas namenski račun za pomoć porodicama iz Bariča",
+    "date": "2026-12-13",
+    "url": "https://naslovi.net/2026-12-14/rtv/od-danas-namenski-racun-za-pomoc-porodicama-iz-barica/42736992",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/rtv/od-danas-namenski-racun-za-pomoc-porodicama-iz-barica/42736992"
+   },
+   {
+    "outlet": "Blic",
+    "headline": "Namenski račun za pomoć građanima Bariča: Dinarski i devizni broj računa za uplate",
+    "date": "2026-12-14",
+    "url": "https://www.blic.rs/biznis/vesti/namenski-racun-za-pomoc-gradjanima-barica-dinarski-i-devizni-broj-racuna-za-uplate/ebjl60z",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/biznis/vesti/namenski-racun-za-pomoc-gradjanima-barica-dinarski-i-devizni-broj-racuna-za-uplate/ebjl60z"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "Управа за трезор отворила наменски рачун за помоћ мештанима Барича, уплате из иностранства преко девизног рачуна",
+    "date": "2026-12-14",
+    "url": "https://www.rts.rs/vesti/drustvo/6106408/baric-pomoc-drzava-otvorila-namenski-racun.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6106408/baric-pomoc-drzava-otvorila-namenski-racun.html"
+   },
+   {
+    "outlet": "Sputnik Srbija",
+    "headline": "Отворен наменски рачун за помоћ грађанима Барича: Држава најавила и новац из буџета за накнаду штете",
+    "date": "2026-12-14",
+    "url": "https://sputnikportal.rs/20261214/otvoren-namenski-racun-za-pomoc-gradjanima-barica-drzava-najavila-i-novac-iz-budzeta-za-naknadu-stete-1206711175.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261214/otvoren-namenski-racun-za-pomoc-gradjanima-barica-drzava-najavila-i-novac-iz-budzeta-za-naknadu-stete-1206711175.html"
+   },
+   {
+    "outlet": "Danas",
+    "headline": "Država otvorila namenski račun za pomoć građanima Bariča",
+    "date": "2026-12-14",
+    "url": "https://www.danas.rs/vesti/drustvo/namenski-racun-baric/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/namenski-racun-baric/"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Država otvorila namenski račun za pomoć građanima Bariča",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/nedeljnik/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica/42739573",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/nedeljnik/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica/42739573"
+   },
+   {
+    "outlet": "srbija.gov.rs",
+    "headline": "Država otvorila namenski račun za pomoć građanima Bariča",
+    "date": "2026-12-14",
+    "url": "https://www.srbija.gov.rs/vest/1014066/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica.php",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.srbija.gov.rs/vest/1014066/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica.php"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Država otvorila namenski račun za pomoć građanima Bariča",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/biznis/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica/42739951",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/biznis/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica/42739951"
+   },
+   {
+    "outlet": "studiob.rs",
+    "headline": "Država otvorila namenski račun za pomoć građanima Bariča",
+    "date": "2026-12-14",
+    "url": "https://studiob.rs/drzava-otvorila-namenski-racun-za-pomoc-gradanima-barica/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://studiob.rs/drzava-otvorila-namenski-racun-za-pomoc-gradanima-barica/"
+   },
+   {
+    "outlet": "prva.rs",
+    "headline": "Država otvorila namenski račun za pomoć građanima Bariča",
+    "date": "2026-12-14",
+    "url": "https://www.prva.rs/info/vesti/22595/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.prva.rs/info/vesti/22595/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica/vest"
+   },
+   {
+    "outlet": "Telegraf",
+    "headline": "Otvoren namenski račun za pomoć građanima Bariča: Najavljen i novac iz budžeta kao pomoć",
+    "date": "2026-12-14",
+    "url": "https://www.telegraf.rs/vesti/srbija/4451536-otvoren-namenski-racun-za-pomoc-gradjanima-barica",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4451536-otvoren-namenski-racun-za-pomoc-gradjanima-barica"
+   },
+   {
+    "outlet": "Novosti",
+    "headline": "Uprava za trezor otvorila namenski račun za prikupljanje novčanih sredstva za Barič",
+    "date": "2026-12-14",
+    "url": "https://www.novosti.rs/ekonomija/vesti/1680663/uprava-trezor-otvorila-namenski-racun-prikupljanje-novcanih-sredstava-baric-mali-saopstio-detalje-evo-kako-pomoci-inostranstva",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/ekonomija/vesti/1680663/uprava-trezor-otvorila-namenski-racun-prikupljanje-novcanih-sredstava-baric-mali-saopstio-detalje-evo-kako-pomoci-inostranstva"
+   },
+   {
+    "outlet": "RTV",
+    "headline": "Држава отворила наменски рачун за помоћ грађанима Барича, помажу градови,клубови, пријатељи Србије...",
+    "date": "2026-12-14",
+    "url": "https://www.rtv.rs/sr_ci/drustvo/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica-pomazu-gradovi-klubovi-prijatelji-srbije..._1766204.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica-pomazu-gradovi-klubovi-prijatelji-srbije..._1766204.html"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Држава отворила наменски рачун за помоћ грађанима Барича, помажу градови,клубови, пријатељи Србије...",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/rtv/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica-pomazu-gradovi-klubovi-prijatelji-srbije/42736992",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/rtv/drzava-otvorila-namenski-racun-za-pomoc-gradjanima-barica-pomazu-gradovi-klubovi-prijatelji-srbije/42736992"
+   },
+   {
+    "outlet": "RTV",
+    "headline": "Од данас наменски рачун за помоћ породицама из Барича - ЈМУ Радио-телевизија Војводине",
+    "date": "2026-12-14",
+    "url": "https://www.rtv.rs/sr_ci/drustvo/od-danas-namenski-racun-za-pomoc-porodicama-iz-barica_1766204.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/od-danas-namenski-racun-za-pomoc-porodicama-iz-barica_1766204.html"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Država otvorila namenski račun za pomoć stanovnicima Bariča",
+    "date": "2026-12-14",
+    "url": "https://naslovi.net/2026-12-14/radio-021/drzava-otvorila-namenski-racun-za-pomoc-stanovnicima-barica/42739627",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-14/radio-021/drzava-otvorila-namenski-racun-za-pomoc-stanovnicima-barica/42739627"
+   },
+   {
+    "outlet": "Dnevnik",
+    "headline": "ВИШЕ НАМЕНСКИХ РАЧУНА ОТВОРЕНО ЗА ПОМОЋ БАРИЧУ! Грађани и компаније могу да уплате новац, ево инструкција",
+    "date": "2026-12-14",
+    "url": "https://www.dnevnik.rs/biznis/novcanik/vise-namenskih-racuna-otvoreno-za-pomoc-baricu-gradjani-kompanije-mogu-da-uplate-novac-evo-instrukcija-2026-12-14",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/biznis/novcanik/vise-namenskih-racuna-otvoreno-za-pomoc-baricu-gradjani-kompanije-mogu-da-uplate-novac-evo-instrukcija-2026-12-14"
+   },
+   {
+    "outlet": "novilist.hr",
+    "headline": "Tragedija u Bariču pokrenula val solidarnosti i podrške ugroženim mještanima",
+    "date": "2026-12-14",
+    "url": "https://www.novilist.hr/novosti/svijet/tragedija-u-baricu-pokrenula-val-solidarnosti-i-podrske-ugrozenim-mjestanima/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novilist.hr/novosti/svijet/tragedija-u-baricu-pokrenula-val-solidarnosti-i-podrske-ugrozenim-mjestanima/"
+   },
+   {
+    "outlet": "Blic",
+    "headline": "Kompanija Dexyco Kids DONIRALA 100.000 evra za decu Bariča – pomoć stiže porodicama",
+    "date": "2026-12-15",
+    "url": "https://www.blic.rs/vesti/drustvo/kompanija-dexyco-kids-donirala-100000-evra-za-decu-barica-pomoc-stize-porodicama/hq352dr",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/vesti/drustvo/kompanija-dexyco-kids-donirala-100000-evra-za-decu-barica-pomoc-stize-porodicama/hq352dr"
+   },
+   {
+    "outlet": "RTRS",
+    "headline": "Кинеске компаније донирале два милиона евра Баричанима",
+    "date": "2026-12-15",
+    "url": "https://www.rtrs.tv/vijesti/vijest.php?id=671352",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtrs.tv/vijesti/vijest.php?id=671352"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Otvoren namenski račun za pomoć građanima pogođenim nesrećom u Bariču",
+    "date": "2026-12-15",
+    "url": "https://naslovi.net/2026-12-15/jugpress/otvoren-namenski-racun-za-pomoc-gradjanima-pogodjenim-nesrecom-u-baricu/42745498",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-15/jugpress/otvoren-namenski-racun-za-pomoc-gradjanima-pogodjenim-nesrecom-u-baricu/42745498"
+   },
+   {
+    "outlet": "Blic",
+    "headline": "Uplaćeno više od 350 miliona dinara za 2 dana na namenski račun za pomoć građanima Bariča",
+    "date": "2026-12-16",
+    "url": "https://www.blic.rs/vesti/drustvo/uplaceno-vise-od-350-miliona-dinara-za-2-dana-na-namenski-racun-za-pomoc-gradjanima/x5kyqt7",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/vesti/drustvo/uplaceno-vise-od-350-miliona-dinara-za-2-dana-na-namenski-racun-za-pomoc-gradjanima/x5kyqt7"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Uplaćeno više od 350 miliona dinara za 2 dana na namenski račun za pomoć građanima Bariča",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/blic/uplaceno-vise-od-350-miliona-dinara-za-2-dana-na-namenski-racun-za-pomoc-gradjanima-barica-oglasila-se-vlada-srbije/42747995",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/blic/uplaceno-vise-od-350-miliona-dinara-za-2-dana-na-namenski-racun-za-pomoc-gradjanima-barica-oglasila-se-vlada-srbije/42747995"
+   },
+   {
+    "outlet": "Sputnik Srbija",
+    "headline": "На наменски рачун за помоћ грађанима у Баричу уплаћено 352,54 милиона динара за два дана",
+    "date": "2026-12-16",
+    "url": "https://sputnikportal.rs/20261216/na-namenski-racun-za-pomoc-gradjanima-u-baricu-uplaceno-35254-miliona-dinara-za-dva-dana-1206787209.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261216/na-namenski-racun-za-pomoc-gradjanima-u-baricu-uplaceno-35254-miliona-dinara-za-dva-dana-1206787209.html"
+   },
+   {
+    "outlet": "novosti.rs",
+    "headline": "На наменски рачун за помоћ грађанима у Баричу уплаћено 352,54 милиона динара за два дана",
+    "date": "2026-12-16",
+    "url": "https://www.novosti.rs/ekonomija/vesti/1681283/uplaceno-vise-350-miliona-dinara-samo-2-dana-ministar-mali-saopstio-vazne-vesti-gradjane-barica",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/ekonomija/vesti/1681283/uplaceno-vise-350-miliona-dinara-samo-2-dana-ministar-mali-saopstio-vazne-vesti-gradjane-barica"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Na namenski račun za pomoć građanima u Bariču uplaćeno više od 350 miliona dinara za dva dana",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/newsmax-balkans/na-namenski-racun-za-pomoc-gradjanima-u-baricu-uplaceno-vise-od-350-miliona-dinara-za-dva-dana/42747958",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/newsmax-balkans/na-namenski-racun-za-pomoc-gradjanima-u-baricu-uplaceno-vise-od-350-miliona-dinara-za-dva-dana/42747958"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Veliki odziv građana: Na namenski račun za pomoć Bariču više od 352 miliona dinara - Povezane vesti",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/tema/2625722",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/tema/2625722"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Veliki odziv građana: Na namenski račun za pomoć Bariču više od 352 miliona dinara - Povezane vesti",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/nin/veliki-odziv-gradjana-na-namenski-racun-za-pomoc-baricu-vise-od-352-miliona-dinara/42748055",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/nin/veliki-odziv-gradjana-na-namenski-racun-za-pomoc-baricu-vise-od-352-miliona-dinara/42748055"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Veliki odziv građana: Na namenski račun za pomoć Bariču više od 352 miliona dinara - Povezane vesti",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/rtv-novi-pazar/veliki-odziv-gradjana-na-namenski-racun-za-pomoc-baricu-vise-od-352-miliona-dinara/42750864",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/rtv-novi-pazar/veliki-odziv-gradjana-na-namenski-racun-za-pomoc-baricu-vise-od-352-miliona-dinara/42750864"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Na namenski račun za pomoć građanima Bariča stiglo više od 350 miliona dinara",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/telegraf/na-namenski-racun-za-pomoc-gradjanima-barica-stiglo-vise-od-350-miliona-dinara/42748028",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/telegraf/na-namenski-racun-za-pomoc-gradjanima-barica-stiglo-vise-od-350-miliona-dinara/42748028"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Vlada: Na namenski račun za pomoć Bariču za dva dana uplaćeno 352 miliona dinara",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/insajder/vlada-na-namenski-racun-za-pomoc-baricu-za-dva-dana-uplaceno-352-miliona-dinara/42748058",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/insajder/vlada-na-namenski-racun-za-pomoc-baricu-za-dva-dana-uplaceno-352-miliona-dinara/42748058"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Na namenski račun Vlade Srbije za pomoć stanovnicima Bariča za dva dana uplaćeno 352,3 miliona dinara",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/radio-021/na-namenski-racun-vlade-srbije-za-pomoc-stanovnicima-barica-za-dva-dana-uplaceno-352-3-miliona-dinara/42748202",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/radio-021/na-namenski-racun-vlade-srbije-za-pomoc-stanovnicima-barica-za-dva-dana-uplaceno-352-3-miliona-dinara/42748202"
+   },
+   {
+    "outlet": "Tanjug",
+    "headline": "Na namenski račun za pomoć građanima u Bariču uplaćeno 352,54 mln din za dva dana",
+    "date": "2026-12-16",
+    "url": "https://www.tanjug.rs/ekonomija/srbija/306954/na-namenski-racun-za-pomoc-gradanima-u-baricu-uplaceno-35254-mln-din-za-dva-dana/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/ekonomija/srbija/306954/na-namenski-racun-za-pomoc-gradanima-u-baricu-uplaceno-35254-mln-din-za-dva-dana/vest"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Na namenski račun za pomoć Bariču za dva dana uplaćeno 352 miliona dinara",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/pressek/na-namenski-racun-za-pomoc-baricu-za-dva-dana-uplaceno-352-miliona-dinara/42748442",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/pressek/na-namenski-racun-za-pomoc-baricu-za-dva-dana-uplaceno-352-miliona-dinara/42748442"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Na namenski račun za pomoć Bariču za dva dana uplaćeno 352 miliona dinara",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/nedeljnik/na-namenski-racun-za-pomoc-baricu-za-dva-dana-uplaceno-352-miliona-dinara-crveni-krst-prikupio-jos-12-miliona-evra/42748115",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/nedeljnik/na-namenski-racun-za-pomoc-baricu-za-dva-dana-uplaceno-352-miliona-dinara-crveni-krst-prikupio-jos-12-miliona-evra/42748115"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Za dva dana prikupljeno skoro tri miliona evra za žitelje Bariča: Vlada Srbije o uplatama na namenski račun",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/kurir/za-dva-dana-prikupljeno-skoro-tri-miliona-evra-za-zitelje-barica-vlada-srbije-o-uplatama-na-namenski-racun/42748259",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/kurir/za-dva-dana-prikupljeno-skoro-tri-miliona-evra-za-zitelje-barica-vlada-srbije-o-uplatama-na-namenski-racun/42748259"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Vlada Srbije: Za Barič prikupljeno 352 miliona dinara za dva dana",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/beta/vlada-srbije-za-baric-prikupljeno-352-miliona-dinara-za-dva-dana/42748750",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/beta/vlada-srbije-za-baric-prikupljeno-352-miliona-dinara-za-dva-dana/42748750"
+   },
+   {
+    "outlet": "Alo",
+    "headline": "Siniša Mali saopštio da je za pomoć Bariču za dva dana uplaćeno više od 352 miliona dinara",
+    "date": "2026-12-16",
+    "url": "https://www.alo.rs/vesti/drustvo/17101289/sinisa-mali-saopstio-da-je-za-pomoc-baricu-za-dva-dana-uplaceno-vise-od-352-miliona-dinara.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.alo.rs/vesti/drustvo/17101289/sinisa-mali-saopstio-da-je-za-pomoc-baricu-za-dva-dana-uplaceno-vise-od-352-miliona-dinara.html"
+   },
+   {
+    "outlet": "Glas javnosti",
+    "headline": "Za dva dana uplaćeno 352,54 miliona dinara za pomoć građanima Bariča",
+    "date": "2026-12-16",
+    "url": "https://www.glas-javnosti.rs/vesti/drustvo/-za-dva-dana-uplaceno-352-54-miliona-dinara-za-pomoc-gradjanima-barica",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/-za-dva-dana-uplaceno-352-54-miliona-dinara-za-pomoc-gradjanima-barica"
+   },
+   {
+    "outlet": "Vlada Srbije",
+    "headline": "За два дана уплаћено више од 352 милиона динара за помоћ грађанима Барича",
+    "date": "2026-12-16",
+    "url": "https://www.srbija.gov.rs/vest/1014345/za-dva-dana-uplaceno-vise-od-352-miliona-dinara-za-pomoc-gradjanima-barica.php",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.srbija.gov.rs/vest/1014345/za-dva-dana-uplaceno-vise-od-352-miliona-dinara-za-pomoc-gradjanima-barica.php"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Za pomoć građanima Bariča za dva dana prikupljeno više od 352 miliona dinara",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/inmedija/za-pomoc-gradjanima-barica-za-dva-dana-prikupljeno-vise-od-352-miliona-dinara/42748738",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/inmedija/za-pomoc-gradjanima-barica-za-dva-dana-prikupljeno-vise-od-352-miliona-dinara/42748738"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Za samo dva dana prikupljeno skoro 3 miliona evra za Barič: Više od 9.000 ljudi i firmi uplatilo novac",
+    "date": "2026-12-16",
+    "url": "https://naslovi.net/2026-12-16/mondo/za-samo-dva-dana-prikupljeno-skoro-3-miliona-evra-za-baric-vise-od-9-000-ljudi-i-firmi-uplatilo-novac/42748403",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-16/mondo/za-samo-dva-dana-prikupljeno-skoro-3-miliona-evra-za-baric-vise-od-9-000-ljudi-i-firmi-uplatilo-novac/42748403"
+   },
+   {
+    "outlet": "Telegraf",
+    "headline": "Uplaćeno više od 352 miliona dinara na namenski račun Republike Srbije za pomoć ugroženima u Bariču",
+    "date": "2026-12-16",
+    "url": "https://www.telegraf.rs/vesti/srbija/4452703-uplaceno-vise-od-352-miliona-dinara-na-namenski-racun-republike-srbije-za-pomoc-ugrozenima-u-baricu",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4452703-uplaceno-vise-od-352-miliona-dinara-na-namenski-racun-republike-srbije-za-pomoc-ugrozenima-u-baricu"
+   },
+   {
+    "outlet": "Danas",
+    "headline": "Vlada Srbije saopštilakoliko je do sada uplaćeno na namenski račun za pomoć Bariču",
+    "date": "2026-12-16",
+    "url": "https://www.danas.rs/vesti/drustvo/vlada-namenski-racun-pomoc-baric/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/vlada-namenski-racun-pomoc-baric/"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "Црвени крст: За помоћ Баричу прикупљено скоро 12 милиона евра",
+    "date": "2026-12-16",
+    "url": "https://www.rts.rs/vesti/drustvo/6107515/crveni-krst-kol-centar-pozivi-baric-eksplozija.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6107515/crveni-krst-kol-centar-pozivi-baric-eksplozija.html"
+   },
+   {
+    "outlet": "RTRS",
+    "headline": "Влада Србије: На намјенски рачун уплаћено готово три милиона евра помоћи за Барич",
+    "date": "2026-12-16",
+    "url": "https://www.rtrs.tv/vijesti/vijest.php?id=671450",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtrs.tv/vijesti/vijest.php?id=671450"
+   },
+   {
+    "outlet": "Informer",
+    "headline": "Novčana pomoć za Barič - Informer.rs",
+    "date": "2026-12-16",
+    "url": "https://informer.rs/drustvo/vesti/1179213/baric-novac-pomoc",
+    "archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1179213/baric-novac-pomoc"
+   },
+   {
+    "outlet": "Glas javnosti",
+    "headline": "Nastavlja se potraga u Bariču nakon razornih eksplozija, država obezbedila pomoć ugroženima",
+    "date": "2026-12-16",
+    "url": "https://www.glas-javnosti.rs/vesti/drustvo/nastavlja-se-potraga-u-baricu-nakon-razornih-eksplozija-drzava-obezbedila-pomoc-ugrozenima",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/nastavlja-se-potraga-u-baricu-nakon-razornih-eksplozija-drzava-obezbedila-pomoc-ugrozenima"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "На рачун Црвеног крста за Барич уплаћено око милијарду и 415 милиона динара; рекордaн одзив грађана Лесковца за давање крви",
+    "date": "2026-12-17",
+    "url": "https://www.rts.rs/vesti/drustvo/6108414/na-racun-crvenog-krsta-za-baric-uplaceno-oko-milijardu-i-415-miliona-dinara-rekordan-odziv-gradjana-leskovca-za-davanje-krvi.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6108414/na-racun-crvenog-krsta-za-baric-uplaceno-oko-milijardu-i-415-miliona-dinara-rekordan-odziv-gradjana-leskovca-za-davanje-krvi.html"
+   },
+   {
+    "outlet": "Tanjug",
+    "headline": "Na namenski račun za pomoć Bariču uplaćeno skoro milijardu dinara, više od 723.000 evra",
+    "date": "2026-12-18",
+    "url": "https://www.tanjug.rs/srbija/drustvo/307544/na-namenski-racun-za-pomoc-baricu-uplaceno-skoro-milijardu-dinara-vise-od-723000-evra/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/307544/na-namenski-racun-za-pomoc-baricu-uplaceno-skoro-milijardu-dinara-vise-od-723000-evra/vest"
+   },
+   {
+    "outlet": "B92",
+    "headline": "Poštanska štedionica omogućila besplatne onlajn uplate pomoći za građane Bariča",
+    "date": "2026-12-18",
+    "url": "https://www.b92.net/biz/srbija/vesti/294678/postanska-stedionica-omogucila-besplatne-onlajn-uplate-pomoci-za-gradjane-barica/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.b92.net/biz/srbija/vesti/294678/postanska-stedionica-omogucila-besplatne-onlajn-uplate-pomoci-za-gradjane-barica/vest"
+   },
+   {
+    "outlet": "Sputnik Srbija",
+    "headline": "Влада Србије објавила колико је до сада новца уплаћено на наменски рачун за помоћ Баричу",
+    "date": "2026-12-18",
+    "url": "https://sputnikportal.rs/20261218/vlada-srbije-objavila-koliko-je-do-sada-novca-uplaceno-na-namenski-racun-za-pomoc-baricu-1206899155.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261218/vlada-srbije-objavila-koliko-je-do-sada-novca-uplaceno-na-namenski-racun-za-pomoc-baricu-1206899155.html"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Velika solidarnost: Na namenski račun za pomoć građanima Bariča uplaćeno skoro 920 miliona dinara i preko 723.000 evra",
+    "date": "2026-12-18",
+    "url": "https://naslovi.net/2026-12-18/euronews/velika-solidarnost-na-namenski-racun-za-pomoc-gradjanima-barica-uplaceno-skoro-920-miliona-dinara-i-preko-723-000-evra/42757970",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-18/euronews/velika-solidarnost-na-namenski-racun-za-pomoc-gradjanima-barica-uplaceno-skoro-920-miliona-dinara-i-preko-723-000-evra/42757970"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Mup objavio važan apel građanima nakon eksplozije u Bariču: Praznike proslavite bez petardi i vatrometa – pokažimo solidarnost nakon tragedije (foto) - Povezane vesti",
+    "date": "2026-12-18",
+    "url": "https://naslovi.net/tema/2625645",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/tema/2625645"
+   },
+   {
+    "outlet": "B92",
+    "headline": "Svi komentari -  Poštanska štedionica omogućila besplatne onlajn uplate pomoći za građane Bariča",
+    "date": "2026-12-18",
+    "url": "https://www.b92.net/svi-komentari/294678",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.b92.net/svi-komentari/294678"
+   },
+   {
+    "outlet": "RTS",
+    "headline": "Наставља се прикупљање хуманитарне помоћи за Барич, почиње санирање штете на кућама",
+    "date": "2026-12-18",
+    "url": "https://www.rts.rs/vesti/drustvo/6109265/nastavlja-se-prikupljanje-humanitarne-pomoci-za-baric-pocinje-saniranje-stete-na-kucama.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6109265/nastavlja-se-prikupljanje-humanitarne-pomoci-za-baric-pocinje-saniranje-stete-na-kucama.html"
+   },
+   {
+    "outlet": "021",
+    "headline": "Više od 919 miliona dinara uplaćeno na račun Vlade Srbije za pomoć građanima iz Bariča",
+    "date": "2026-12-18",
+    "url": "https://www.021.rs/info/srbija/465066/vise-od-919-miliona-dinara-uplaceno-na-racun-vlade-srbije-za-pomoc-gradjanima-iz-barica",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.021.rs/info/srbija/465066/vise-od-919-miliona-dinara-uplaceno-na-racun-vlade-srbije-za-pomoc-gradjanima-iz-barica"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Vlada Srbije upravo objavila koliko je novca uplaćeno na namenski račun za Barič: Poznato i koliko je ljudi uplatilo",
+    "date": "2026-12-18",
+    "url": "https://naslovi.net/2026-12-18/blic/vlada-srbije-upravo-objavila-koliko-je-novca-uplaceno-na-namenski-racun-za-baric-poznato-i-koliko-je-ljudi-uplatilo/42758066",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-18/blic/vlada-srbije-upravo-objavila-koliko-je-novca-uplaceno-na-namenski-racun-za-baric-poznato-i-koliko-je-ljudi-uplatilo/42758066"
+   },
+   {
+    "outlet": "Vlada Srbije",
+    "headline": "За помоћ грађанима Барича до сада уплаћено више од 919 милиона динара",
+    "date": "2026-12-18",
+    "url": "https://www.srbija.gov.rs/vest/1014645/za-pomoc-gradjanima-barica-do-sada-uplaceno-vise-od-919-miliona-dinara.php",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.srbija.gov.rs/vest/1014645/za-pomoc-gradjanima-barica-do-sada-uplaceno-vise-od-919-miliona-dinara.php"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Vlada Srbije objavila koliko je novca uplaćeno za Barič: Poznato i koliko je ljudi uplatilo",
+    "date": "2026-12-18",
+    "url": "https://naslovi.net/2026-12-18/pravda/vlada-srbije-objavila-koliko-je-novca-uplaceno-za-baric-poznato-i-koliko-je-ljudi-uplatilo/42758148",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-18/pravda/vlada-srbije-objavila-koliko-je-novca-uplaceno-za-baric-poznato-i-koliko-je-ljudi-uplatilo/42758148"
+   },
+   {
+    "outlet": "Informer",
+    "headline": "Za pomoć meštanima Bariča uplaćeno skoro milijardu dinara",
+    "date": "2026-12-18",
+    "url": "https://informer.rs/drustvo/vesti/1179778/baric-pomoc-prikupljanje-novca",
+    "archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1179778/baric-pomoc-prikupljanje-novca"
+   },
+   {
+    "outlet": "Naslovi.net",
+    "headline": "Banka Poštanska štedionica omogućila humanitarne uplate za Barič iz inostranstva bez naknade",
+    "date": "2026-12-18",
+    "url": "https://naslovi.net/2026-12-18/telegraf/banka-postanska-stedionica-omogucila-humanitarne-uplate-za-baric-iz-inostranstva-bez-naknade/42758121",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-18/telegraf/banka-postanska-stedionica-omogucila-humanitarne-uplate-za-baric-iz-inostranstva-bez-naknade/42758121"
+   }
+  ],
+  "valueRSD": 352540000.0,
+  "countedRSD": 352540000.0,
+  "valueEUR": 2995135.26,
+  "countedEUR": 2995135.26,
+  "valueUSD": 3228157.7,
+  "countedUSD": 3228157.7
+ },
+ {
   "no": "KDB-0138",
   "donor": "Viewers of Utisak nedelje (N1, host Olja Bećković), 8,215 donors, via the UNICEF Serbia appeal",
   "donorSr": "Gledaoci emisije Utisak nedelje (N1, voditeljka Olja Bećković), 8.215 donatora, preko apela UNICEF Srbija",
@@ -12665,7 +13960,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Naslovi.net",
@@ -14088,6 +15383,139 @@
   "countedEUR": 8491.18,
   "valueUSD": 9117.82,
   "countedUSD": 9117.82
+ },
+ {
+  "no": "KDB-0181",
+  "donor": "Provisional authority of the Municipality of Zvečan",
+  "donorSr": "Privremeni organ opštine Zvečan",
+  "donorType": "Government - Serbia, city or municipality",
+  "donorCountry": "Serbia",
+  "sector": "Government assistance",
+  "recipient": {
+   "en": "Barič residents",
+   "sr": "Meštani Bariča"
+  },
+  "recipientType": "Unknown",
+  "finalBeneficiaries": "People - From Specific Geography",
+  "amount": 1000000,
+  "currency": "RSD",
+  "valueEstimated": false,
+  "donationType": "Cash",
+  "inKind": "",
+  "giftStage": "Pledged",
+  "purpose": "Unrestricted",
+  "stage": "Immediate",
+  "instance": "Direct donation",
+  "use": "Humanitarian Support",
+  "verification": "Media Reported",
+  "confidence": "Medium",
+  "descEn": "The provisional authority of Zvečan is sending 1 million dinars (about 8,500 euros) for Barič.",
+  "descSr": "Privremeni organ opštine Zvečan upućuje milion dinara pomoći za građane Bariča.",
+  "date": "2026-12-15",
+  "units": [],
+  "valuation": null,
+  "aggregate": false,
+  "components": [],
+  "insideAggregate": null,
+  "sources": [
+   {
+    "outlet": "Telegraf",
+    "headline": "Privremeni organ opštine Zvečan upućuje milion dinara pomoći za građane Bariča",
+    "date": "2026-12-15",
+    "url": "https://www.telegraf.rs/vesti/srbija/4452129-privremeni-organ-opstine-zvecan-upucuje-milion-dinara-pomoci-za-gradjane-barica",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4452129-privremeni-organ-opstine-zvecan-upucuje-milion-dinara-pomoci-za-gradjane-barica"
+   },
+   {
+    "outlet": "RTRS",
+    "headline": "Општина Звечан донира око 8.500 евра помоћи за Барич",
+    "date": "2026-12-15",
+    "url": "https://www.rtrs.tv/vijesti/vijest.php?id=671316",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtrs.tv/vijesti/vijest.php?id=671316"
+   },
+   {
+    "outlet": "RTV",
+    "headline": "За помоћ мештанима Барича уплаћено више од 1,2 милијарде динара, Поштанска штедионица активирала посебне олакшице",
+    "date": "2026-12-15",
+    "url": "https://www.rtv.rs/sr_ci/drustvo/za-pomoc-mestanima-barica-uplaceno-vise-od-1-2-milijarde-dinara-postanska-stedionica-aktivirala-posebne-olaksice_1766575.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/za-pomoc-mestanima-barica-uplaceno-vise-od-1-2-milijarde-dinara-postanska-stedionica-aktivirala-posebne-olaksice_1766575.html"
+   },
+   {
+    "outlet": "Novosti",
+    "headline": "MILION DINARA ZA POMOĆ BARIČU: Privremeni organ grada Prištine pokrenuo akcije",
+    "date": "2026-12-16",
+    "url": "https://www.novosti.rs/vesti/politika/1681427/milion-dinara-pomoc-baricu-privremeni-organ-grada-pristine-pokrenuo-akcije",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/vesti/politika/1681427/milion-dinara-pomoc-baricu-privremeni-organ-grada-pristine-pokrenuo-akcije"
+   },
+   {
+    "outlet": "Novosti",
+    "headline": "I deca prikupljaju pomoć za Barič",
+    "date": "2026-12-16",
+    "url": "https://www.novosti.rs/drustvo/vesti/1681167/baric-namenska-industrija-eksplozija-tragedija-prva-iskra-prikupljanje-pomoci-humanitarna-pomoc",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1681167/baric-namenska-industrija-eksplozija-tragedija-prva-iskra-prikupljanje-pomoci-humanitarna-pomoc"
+   }
+  ],
+  "valueRSD": 1000000.0,
+  "countedRSD": 1000000.0,
+  "valueEUR": 8491.18,
+  "countedEUR": 8491.18,
+  "valueUSD": 9117.82,
+  "countedUSD": 9117.82
+ },
+ {
+  "no": "KDB-0182",
+  "donor": "Provisional authority of the City of Priština",
+  "donorSr": "Privremeni organ grada Prištine",
+  "donorType": "Government - Serbia, city or municipality",
+  "donorCountry": "Serbia",
+  "sector": "Government assistance",
+  "recipient": {
+   "en": "Barič residents",
+   "sr": "Meštani Bariča"
+  },
+  "recipientType": "Unknown",
+  "finalBeneficiaries": "People - From Specific Geography",
+  "amount": 1000000,
+  "currency": "RSD",
+  "valueEstimated": false,
+  "donationType": "Cash",
+  "inKind": "",
+  "giftStage": "Pledged",
+  "purpose": "Unrestricted",
+  "stage": "Immediate",
+  "instance": "Direct donation",
+  "use": "Humanitarian Support",
+  "verification": "Media Reported",
+  "confidence": "Medium",
+  "descEn": "The (Serbian) provisional authority of Priština is giving 1 million dinars for Barič.",
+  "descSr": "Privremeni organ grada Prištine daje milion dinara za pomoć Bariču.",
+  "date": "2026-12-16",
+  "units": [],
+  "valuation": null,
+  "aggregate": false,
+  "components": [],
+  "insideAggregate": null,
+  "sources": [
+   {
+    "outlet": "Novosti",
+    "headline": "MILION DINARA ZA POMOĆ BARIČU: Privremeni organ grada Prištine pokrenuo akcije",
+    "date": "2026-12-16",
+    "url": "https://www.novosti.rs/vesti/politika/1681427/milion-dinara-pomoc-baricu-privremeni-organ-grada-pristine-pokrenuo-akcije",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/vesti/politika/1681427/milion-dinara-pomoc-baricu-privremeni-organ-grada-pristine-pokrenuo-akcije"
+   },
+   {
+    "outlet": "Novosti",
+    "headline": "Slovačka među prvima odgovorila na poziv kompanije Ekspo 2027 za pomoć Bariču",
+    "date": "2026-12-16",
+    "url": "https://www.novosti.rs/vesti/politika/1681446/slovacka-pomoc-baric-ekspo",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/vesti/politika/1681446/slovacka-pomoc-baric-ekspo"
+   }
+  ],
+  "valueRSD": 1000000.0,
+  "countedRSD": 1000000.0,
+  "valueEUR": 8489.97,
+  "countedEUR": 8489.97,
+  "valueUSD": 9120.78,
+  "countedUSD": 9120.78
  },
  {
   "no": "KDB-0183",

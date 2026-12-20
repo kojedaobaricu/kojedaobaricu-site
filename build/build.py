@@ -9,7 +9,8 @@ Only gifts whose review.status is "Approved" are published, and only the public
 fields listed in public_gift(). Private fields (recipientPrivate, review notes,
 internal flags, account numbers) never reach the output.
 """
-import argparse, csv, datetime, html, io, json, os, re, shutil, sys, unicodedata
+import argparse
+import csv, datetime, html, io, json, os, re, shutil, sys, unicodedata
 from collections import defaultdict, Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -227,6 +228,7 @@ def public_gift(gid, g, fx, warnings):
         "descEn": desc_en, "descSr": desc_sr or desc_en,
         "date": date, "sources": sources,
         "units": g.get("units") or [],
+        "channel": g.get("channel"),
         "valuation": g.get("valuationBasis") or None,
         "related": [r for r in (g.get("relatedRecords") or []) if isinstance(r, dict)],
         "partOf": g.get("partOf"),
@@ -341,13 +343,15 @@ def shell(lang, path, other_path, title, body, updated, fx_note=True, desc=None)
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{href(rel, 'home', lang)}"><img src="{rel}assets/logo/logo-{lang}-white.svg" alt="{esc(site)}" width="{201 if lang == 'sr' else 218}" height="40"></a>
+  </div>
+  <p class="wrap sitedesc"><span>{esc(t('site_desc', lang))}</span></p>
+  <div class="wrap navrow">
+    <nav class="nav" aria-label="{'Glavni meni' if lang == 'sr' else 'Main'}">{nav}</nav>
     <div class="tools">
       <label class="cur">{esc(t('currency', lang))} <select id="cur" aria-label="{esc(t('currency', lang))}">{cur_opts}</select></label>
       <a class="lang" href="{esc(other)}" hreflang="{'en' if lang == 'sr' else 'sr-Latn'}" lang="{'en' if lang == 'sr' else 'sr-Latn'}">{esc(t('lang_switch', lang))}</a>
     </div>
   </div>
-  <p class="wrap sitedesc">{esc(t('site_desc', lang))}</p>
-  <nav class="wrap nav" aria-label="{'Glavni meni' if lang == 'sr' else 'Main'}">{nav}</nav>
 </header>
 <main id="main" class="wrap">
 {body}
@@ -478,6 +482,22 @@ def sr_plural(n, one, few, many):
     return many
 
 
+def don_word(n, lang):
+    if lang == "sr":
+        return sr_plural(n, t("donations_one", lang), t("donations_few", lang), t("donations_many", lang))
+    return t("donations_one", lang) if n == 1 else t("donations_many", lang)
+
+
+ICONS = {
+    "records": '<path d="M7 3h7l5 5v13H7z" /><path d="M14 3v5h5M10 12h6M10 16h6"/>',
+    "share": '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 6"/>',
+    "globe": '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5S14.6 18.1 12 20.5M12 3.5C9.4 5.9 8.2 8.7 8.2 12s1.2 6.1 3.8 8.5"/>',
+    "sms": '<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10 18.5h4"/><path d="M9.5 7.5h5M9.5 10.5h5M9.5 13.5h3"/>',
+    "event": '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M12 13.2l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z"/>',
+    "online": '<rect x="3.5" y="4.5" width="17" height="11.5" rx="1.5"/><path d="M2 19.5h20"/><path d="M12 12.6s-3-1.8-3-3.6a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 1.8-3 3.6-3 3.6z"/>',
+}
+
+
 def growth_svg(gifts, scale, days):
     """Cumulative given (bottom) and pledged (top) per day, as stacked areas; same scale for all boxes."""
     w, h = 300, 90
@@ -522,32 +542,40 @@ def page_home(lang, gifts, updated, out, data_updated=""):
 <h3>{esc(t('box_' + k, lang))}</h3>
 <p class="big cnum">{money(s['total'], lang, bare=True)}</p>
 <div class="gwrap">{svg}<div class="gaxis"><span>{d0}</span><span>{d1}</span></div></div>
-<p class="gl"><span class="sw g"></span>{esc(t('given', lang))} <strong>{money(s['given'], lang, bare=True)}</strong> – {s['nGiven']} {esc(t('gift_records', lang))}</p>
-<p class="gl"><span class="sw p"></span>{esc(t('pledged', lang))} <strong>{money(s['pledged'], lang, bare=True)}</strong> – {s['nPledged']} {esc(t('gift_records', lang))}</p>
+<p class="gl"><span class="sw g"></span>{esc(t('given', lang))} <strong>{money(s['given'], lang, bare=True)}</strong> – {s['nGiven']} {esc(don_word(s['nGiven'], lang))}</p>
+<p class="gl"><span class="sw p"></span>{esc(t('pledged', lang))} <strong>{money(s['pledged'], lang, bare=True)}</strong> – {s['nPledged']} {esc(don_word(s['nPledged'], lang))}</p>
 <p class="small muted nov">{s['unvalued']} {esc(t('no_value_count', lang))}</p>
 <span class="curtag">{default}</span>
 </section>""")
     # key numbers
     c, v = sums["combined"], sums["government"]
     share = 100 * c["given"]["EUR"] / c["total"]["EUR"] if c["total"]["EUR"] else 0
-    gshare = 100 * v["given"]["EUR"] / v["total"]["EUR"] if v["total"]["EUR"] else 0
     countries = {g["donorCountry"] for g in gifts if g.get("donorCountry") and g["donorCountry"] not in ("Unknown", "Mixed")}
-    nsrc = sum(len(g["sources"]) for g in gifts)
-    outlets = len({s["outlet"] for g in gifts for s in g["sources"] if s["outlet"]})
+    # SMS and online counts come only from structured fields (units, channel) kept by the agent run
+    sms = sms_est = 0
+    for g in gifts:
+        for x in g.get("units") or []:
+            if "sms" in (x.get("kind") or "").lower() and x.get("count"):
+                sms += int(x["count"])
+                if x.get("estimated"):
+                    sms_est += int(x["count"])
+    events = sum(1 for g in gifts if (g["instance"] or "").startswith("Event"))
+    online = sum(1 for g in gifts if g.get("channel") == "Online")
     def pct(x):
         return ("<1" if 0 < x < 1 else f"{x:.0f}")
-    def kn(val, label, to=None, suffix=""):
+    def kn(icon, tone, val, label, to=None, suffix="", sub=""):
         data = f' data-to="{to}" data-suffix="{esc(suffix)}"' if to is not None else ""
-        return (f'<section class="card kbox anim"><button type="button" class="replay" title="{esc(t("replay", lang))}" aria-label="{esc(t("replay", lang))}">&#x21bb;</button>'
-                f'<p class="kval"><span class="cnt"{data}>{esc(val)}</span></p><p class="klbl">{esc(label)}</p></section>')
+        return (f'<section class="card kbox anim tone-{tone}"><button type="button" class="replay" title="{esc(t("replay", lang))}" aria-label="{esc(t("replay", lang))}">&#x21bb;</button>'
+                f'<span class="kicon"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[icon]}</svg></span>'
+                f'<p class="kval"><span class="cnt"{data}>{esc(val)}</span></p><p class="klbl">{esc(label)}{sub}</p></section>')
     nfmt = lambda n: fmt_num(n, lang)
     keys = [
-        kn(pct(share) + "%", t("kn_share_given", lang), None if share < 1 else round(share), "%"),
-        kn(pct(gshare) + "%", t("kn_gov_given", lang), None if gshare < 1 else round(gshare), "%"),
-        kn(nfmt(c["n"]), t("kn_records", lang).replace("{d}", nfmt(c["donors"])), c["n"]),
-        kn(nfmt(len(countries)), t("kn_countries", lang), len(countries)),
-        kn(nfmt(c["unvalued"]), t("kn_novalue", lang).replace("{p}", f"{100 * c['unvalued'] / max(c['n'], 1):.0f}"), c["unvalued"]),
-        kn(nfmt(nsrc), t("kn_sources", lang).replace("{o}", nfmt(outlets)), nsrc),
+        kn("records", "navy", nfmt(c["n"]), t("kn_records2", lang), c["n"]),
+        kn("share", "blue", pct(share) + "%", t("kn_share_given", lang), None if share < 1 else round(share), "%"),
+        kn("globe", "teal", nfmt(len(countries)), t("kn_countries", lang), len(countries)),
+        kn("sms", "orange", nfmt(sms) + "+", t("kn_sms", lang), sms, "+", (f'<span class="kest">{esc(t("kn_sms_est", lang).format(n=nfmt(sms_est)))}</span>' if sms_est else "")),
+        kn("event", "plum", nfmt(events), t("kn_events", lang), events),
+        kn("online", "green", nfmt(online), t("kn_online", lang), online),
     ]
     # news feed: newest sources cited on approved gifts
     seen, items = set(), []
@@ -580,12 +608,12 @@ def page_home(lang, gifts, updated, out, data_updated=""):
 <p class="note">{esc(t('min_note_a', lang))}<a href="{href(rel, 'contact', lang)}">{esc(t('min_note_link', lang))}</a>.</p>
 </section>"""
     body = f"""{hero}
-<h2 class="center">{esc(t('total_head', lang))}</h2>
+<h2 class="sechead center">{esc(t('total_head', lang))}</h2>
 <div class="cards tboxes">{''.join(cards)}</div>
 <p class="muted small">{esc(t('agg_note', lang))}</p>
-<h2 class="center">{esc(t('key_numbers', lang))}</h2>
+<h2 class="sechead center">{esc(t('key_numbers', lang))}</h2>
 <div class="cards kboxes">{''.join(keys)}</div>
-<h2>{esc(t('news_head', lang))}</h2>
+<h2 class="sechead">{esc(t('news_head', lang))}</h2>
 <ul class="news">{''.join(news)}</ul>
 <p><a class="button" href="{href(rel, 'records', lang)}">{esc(t('all_records', lang))} ({len(gifts)}) →</a></p>"""
     other = PAGES["home"]["en" if lang == "sr" else "sr"]
@@ -987,12 +1015,29 @@ def main():
 
     warnings = []
     gifts = []
+    # Last approved public version of each record, so that a record reopened for review
+    # (Pending / Needs edit) keeps showing its approved version until the update is approved.
+    snap_path = os.path.join(REPO, "data", "approved_snapshot.json")
+    snapshot = load(snap_path) if os.path.exists(snap_path) else {}
+    if not snapshot and os.path.exists(os.path.join(args.out, "data", "gifts.json")):
+        snapshot = {}
+    new_snap = {}
+    held = []
     for gid, g in raw.items():
-        if (g.get("review") or {}).get("status") != "Approved":
-            continue
-        p = public_gift(gid, g, fx, warnings)
-        if p:
+        status = (g.get("review") or {}).get("status")
+        if status == "Approved":
+            p = public_gift(gid, g, fx, warnings)
+            if p:
+                gifts.append(p)
+                new_snap[gid] = p
+        elif status in ("Pending", "Needs edit") and gid in snapshot:
+            p = dict(snapshot[gid])
+            p["updatePending"] = True
             gifts.append(p)
+            new_snap[gid] = snapshot[gid]
+            held.append(p["no"])
+    if held:
+        warnings.append(f"kept last approved version while an update awaits review: {', '.join(sorted(held))}")
     apply_overlaps(gifts, overlaps)
     data_updated = max((o.get("updatedAt") or "" for o in load(os.path.join(args.data, "gifts.json"))
                         if (o.get("data", {}).get("review") or {}).get("status") == "Approved"), default="")
@@ -1017,6 +1062,8 @@ def main():
     shutil.copytree(os.path.join(HERE, "static"), os.path.join(out, "assets"))
     open(os.path.join(out, ".nojekyll"), "w").close()
 
+    with open(snap_path, "w", encoding="utf-8") as f:
+        json.dump(new_snap, f, ensure_ascii=False, indent=0, sort_keys=True)
     recs = write_data(out, gifts)
     log = diff_log(prev, {r["no"]: r for r in recs}, today, log)
     with open(log_path, "w", encoding="utf-8") as f:
