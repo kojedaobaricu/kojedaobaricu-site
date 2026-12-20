@@ -215,6 +215,7 @@ def public_gift(gid, g, fx, warnings):
         "donorType": NORMALIZE.get(g.get("donorType"), g.get("donorType")),
         "donorCountry": g.get("donorCountry"),
         "donorIndustry": g.get("donorIndustry") or g.get("industry"),
+        "donorCount": g.get("donorCount"), "donationCount": g.get("donationCount"),
         "sector": g.get("sector") or "Private philanthropy",
         "recipient": recipient, "recipientType": rtype, "isFamily": is_family,
         "finalBeneficiaries": g.get("finalBeneficiaries"),
@@ -835,6 +836,13 @@ def campaign_type(g):
 
 
 def unique_donors(g):
+    if g.get("donorCount") not in (None, ""):
+        try:
+            return int(g["donorCount"])
+        except (TypeError, ValueError):
+            pass
+    if g.get("donationCount") not in (None, ""):
+        return None  # a count of payments is not a count of donors
     m = DONOR_N_RE.search(g["donor"] + " " + g["descEn"])
     if not m:
         return None
@@ -1015,7 +1023,7 @@ def report_page(lang, gifts, updated, out, page_key, intro_key, sections, show_l
 
 def page_donors(lang, gifts, updated, out):
     # unique donors only: collective giving (many donors in one record) is left out
-    gifts = [g for g in gifts if g["donorType"] not in ("Mass Individual", "Mixed")]
+    gifts = [g for g in gifts if g["donorType"] not in ("Mass Individual", "Mixed", "Corporate group")]
     report_page(lang, gifts, updated, out, "donors", "donors_intro", [
         ("top_amount", "donor", 50), ("by_sector", "sector", None),
         ("by_donor_type", "donorType", None), ("by_country", "donorCountry", None)], show_legend=False)

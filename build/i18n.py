@@ -238,7 +238,7 @@ CODES_SR = {
     "Institutional Foundation": "Institucionalna fondacija", "CSO / Association": "Udruženje / OCD",
     "Foundation or NGO": "Fondacija ili nevladina organizacija",
     "Individual": "Pojedinac", "Mass Individual": "Građani (masovne donacije)",
-    "Political Party": "Politička stranka", "Religious Entity": "Verska zajednica",
+    "Corporate group": "Grupa kompanija", "Political Party": "Politička stranka", "Religious Entity": "Verska zajednica",
     "Religious Organization": "Verska organizacija",
     "Government - Serbia, national": "Država Srbija",
     "Government - Serbia, provincial or regional": "Pokrajina ili region u Srbiji",
