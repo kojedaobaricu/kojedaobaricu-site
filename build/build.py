@@ -304,7 +304,7 @@ def summarize(gifts):
 
 
 # ---------------------------------------------------------------- page shell
-NAV = ["home", "records", "fundraisers", "reports", "methodology", "changes", "contact"]
+NAV = ["home", "records", "fundraisers", "donors", "reports", "methodology", "changes", "contact"]
 
 
 def href(rel, key, lang, extra=""):
@@ -840,18 +840,14 @@ def group_table(gifts, key_fn, lang, label_fn, limit=None, sort="value"):
         b = (f'<div class="bar1"><span style="width:{100 * v["n"] / scale_n:.1f}%"></span></div>' if sort == "count"
              else bar(v["given"]["EUR"], v["pledged"]["EUR"], lang, scale))
         rows.append(f'<tr><td>{label_fn(k)}</td><td class="num">{v["n"]}</td><td class="num">{money(v["given"], lang, bare=True)}</td>'
-                    f'<td class="num">{money(v["pledged"], lang, bare=True)}</td><td class="num"><strong>{money(v["total"], lang, bare=True)}</strong></td><td class="barcell">{b}</td></tr>')
+                    f'<td class="num">{money(v["pledged"], lang, bare=True)}</td><td class="num"><strong>{money(v["total"], lang, bare=True)}</strong></td></tr>')
     head = (f'<tr><th>{esc(t("col_name", lang))}</th><th class="num">{esc(t("records_count", lang))}</th><th class="num">{esc(t("given", lang))}{curlbl(lang)}</th>'
-            f'<th class="num">{esc(t("pledged", lang))}{curlbl(lang)}</th><th class="num">{esc(t("announced", lang))}{curlbl(lang)}</th><th></th></tr>')
+            f'<th class="num">{esc(t("pledged", lang))}{curlbl(lang)}</th><th class="num">{esc(t("announced", lang))}{curlbl(lang)}</th></tr>')
     return f'<div class="tablewrap"><table class="rep"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
 
 
-def page_reports(lang, gifts, updated, out):
-    path = PAGES["reports"][lang]
-    rel = "../" * path.count("/")
-    donor_link = {}
-    for g in gifts:
-        donor_link.setdefault(g["donor"], g)
+def report_page(lang, gifts, updated, out, page_key, intro_key, sections):
+    path = PAGES[page_key][lang]
     dlabel = lambda k: esc(donor_sr(k) if lang == "sr" else k)
     clabel = lambda k: esc(code(k, lang) or ("Nepoznato" if lang == "sr" else "Unknown"))
     scopes = [("combined", gifts), ("private", [g for g in gifts if g["sector"] != "Government assistance"]),
@@ -860,29 +856,36 @@ def page_reports(lang, gifts, updated, out):
                    for i, (k, _) in enumerate(scopes))
     panels = []
     for i, (k, gs) in enumerate(scopes):
-        secs = [
-            ("top_amount", group_table(gs, lambda g: [g["donor"]], lang, dlabel, 20)),
-            ("top_count", group_table(gs, lambda g: [g["donor"]], lang, dlabel, 15, sort="count")),
-            ("by_donor_type", group_table(gs, lambda g: [g["donorType"] or "Unknown"], lang, clabel)),
-            ("by_purpose", group_table(gs, lambda g: [g["purpose"] or "Unknown"], lang, clabel)),
-            ("by_recipient_type", group_table(gs, lambda g: [g["recipientType"] or "Unknown"], lang, clabel)),
-            ("by_final", group_table(gs, lambda g: [g["finalBeneficiaries"] or "Unknown"], lang, clabel)),
-            ("by_donation_type", group_table(gs, lambda g: [g["donationType"] or "Unknown"], lang, clabel)),
-            ("by_stage", group_table(gs, lambda g: [g["stage"] or "Unknown"], lang, clabel)),
-            ("by_country", group_table(gs, lambda g: [g["donorCountry"] or "Unknown"], lang, clabel)),
-        ]
-        if k == "combined":
-            secs.insert(2, ("by_sector", group_table(gs, lambda g: [g["sector"]], lang, clabel)))
+        secs = []
+        for key, field, limit in sections:
+            if field == "sector" and k != "combined":
+                continue
+            if field == "donor":
+                secs.append((key, group_table(gs, lambda g: [g["donor"]], lang, dlabel, limit)))
+            else:
+                secs.append((key, group_table(gs, lambda g, f=field: [g[f] or "Unknown"], lang, clabel, limit)))
         html_secs = "".join(f"<section><h2>{esc(t(key, lang))}</h2>{tbl}</section>" for key, tbl in secs if tbl)
         panels.append(f'<div role="tabpanel" data-panel="{k}"{"" if i == 0 else " hidden"}>{html_secs}</div>')
-    body = f"""<h1>{esc(t('nav_reports', lang))}</h1>
-<p class="lead">{esc(t('rep_intro', lang))}</p>
+    body = f"""<h1>{esc(t('nav_' + page_key, lang))}</h1>
+<p class="lead">{esc(t(intro_key, lang))}</p>
 <p class="muted small">{esc(t('agg_note', lang))}</p>
 <div class="tabs" role="tablist" aria-label="{esc(t('rep_scope', lang))}">{tabs}</div>
 {legend(lang)}
 {''.join(panels)}"""
-    other = PAGES["reports"]["en" if lang == "sr" else "sr"]
-    write(out, path, shell(lang, path, other, t("nav_reports", lang), body, updated))
+    other = PAGES[page_key]["en" if lang == "sr" else "sr"]
+    write(out, path, shell(lang, path, other, t("nav_" + page_key, lang), body, updated))
+
+
+def page_donors(lang, gifts, updated, out):
+    report_page(lang, gifts, updated, out, "donors", "donors_intro", [
+        ("top_amount", "donor", 50), ("by_sector", "sector", None),
+        ("by_donor_type", "donorType", None), ("by_country", "donorCountry", None)])
+
+
+def page_reports(lang, gifts, updated, out):
+    report_page(lang, gifts, updated, out, "reports", "rep_intro", [
+        ("by_stage", "stage", None), ("by_purpose", "purpose", None), ("by_donation_type", "donationType", None),
+        ("by_recipient_type", "recipientType", None), ("by_final", "finalBeneficiaries", None)])
 
 
 def page_static(lang, key, updated, out, title_key):
@@ -1089,6 +1092,7 @@ def main():
         page_fundraisers(lang, funds, today, out)
         for f in funds:
             page_fundraiser(lang, f, today, out)
+        page_donors(lang, gifts, today, out)
         page_reports(lang, gifts, today, out)
         page_static(lang, "methodology", today, out, "nav_methodology")
         page_changes(lang, log, today, out)

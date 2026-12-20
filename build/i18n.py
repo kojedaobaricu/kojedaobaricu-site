@@ -10,6 +10,7 @@ PAGES = {
     "record":       {"sr": "zapis/",        "en": "en/record/"},
     "fundraisers":  {"sr": "prikupljanja/", "en": "en/fundraisers/"},
     "fundraiser":   {"sr": "prikupljanje/", "en": "en/fundraiser/"},
+    "donors":       {"sr": "donatori/",     "en": "en/donors/"},
     "reports":      {"sr": "izvestaji/",    "en": "en/reports/"},
     "methodology":  {"sr": "metodologija/", "en": "en/methodology/"},
     "changes":      {"sr": "promene/",      "en": "en/changes/"},
@@ -89,7 +90,7 @@ T = {
     "n_unvalued": {"sr": "donacija bez objavljene vrednosti", "en": "donations with no published value"},
     "n_sources": {"sr": "izvora", "en": "sources"},
     "gifts": {"sr": "Donacije", "en": "Donations"},
-    "records_count": {"sr": "Broj", "en": "Count"},
+    "records_count": {"sr": "Br. zapisa", "en": "# of Records"},
     "value": {"sr": "Vrednost", "en": "Value"},
     "share_given": {"sr": "Udeo datog", "en": "Share given"},
     "latest": {"sr": "Najnovije donacije", "en": "Latest donations"},
@@ -172,7 +173,7 @@ T = {
         "sr": "Izveštaji po uzoru na Giving Balkans: najveći donatori i ukupni iznosi po vrsti donatora, nameni i korisnicima. Izaberite valutu gore desno.",
         "en": "Reports in the Giving Balkans style: top donors and totals by donor type, purpose and beneficiaries. Choose the currency at the top right.",
     },
-    "top_amount": {"sr": "Najveći donatori po iznosu", "en": "Top donors by amount"},
+    "top_amount": {"sr": "Najveći donatori po vrednosti", "en": "Top donors by value"},
     "top_count": {"sr": "Najveći donatori po broju donacija", "en": "Top donors by number of donations"},
     "by_donor_type": {"sr": "Po vrsti donatora", "en": "By donor type"},
     "by_purpose": {"sr": "Po nameni", "en": "By purpose"},
@@ -181,7 +182,7 @@ T = {
     "by_donation_type": {"sr": "Po vrsti donacije", "en": "By donation type"},
     "by_country": {"sr": "Po zemlji donatora", "en": "By donor country"},
     "by_stage": {"sr": "Po fazi pomoći", "en": "By support stage"},
-    "by_sector": {"sr": "Po sektoru", "en": "By sector"},
+    "by_sector": {"sr": "Po sektoru donatora", "en": "By donor sector"},
     "rep_scope": {"sr": "Obuhvat", "en": "Scope"},
     "table_view": {"sr": "Tabela", "en": "Table"},
     "count_short": {"sr": "br.", "en": "no."},
@@ -389,3 +390,9 @@ T["records_ask"] = {"sr": "Potreban nam je vaš doprinos! Prijavite potrebne dop
                     "en": "Your input is needed! Please report needed updates or corrections by clicking on the donation number and then using the Suggest Change button."}
 T["suggest_change"] = {"sr": "Predloži izmenu", "en": "Suggest Change"}
 T["subj_suggest"] = {"sr": "Predlog izmene", "en": "Suggested change"}
+
+T["nav_donors"] = {"sr": "Donatori", "en": "Donors"}
+T["donors_intro"] = {"sr": "Istražite liste najvećih donatora ispod: po vrednosti, po broju donacija, po sektoru donatora, po vrsti donatora i po zemlji donatora.",
+                     "en": "Explore the below top lists of donors by value, by # of donations, by donor sector, by donor type, and by donor country."}
+T["rep_intro"] = {"sr": "Ukupni iznosi po fazi pomoći, nameni, vrsti donacije, vrsti primaoca i krajnjim korisnicima. Valutu birate gore desno.",
+                  "en": "Totals by support stage, purpose, donation type, beneficiary type and final beneficiaries. Choose the currency at the top right."}
