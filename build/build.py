@@ -267,7 +267,9 @@ def apply_overlaps(gifts, overlaps):
                 continue
             a["components"].append(m)
             c["insideAggregate"] = agg
-            if c["value"] and c["giftStage"] == "Given":
+            # Given parts always come off the total; a pledged part comes off only a pledged
+            # total. A pledged part of a given total stays separate until it is paid.
+            if c["value"] and (c["giftStage"] == "Given" or a["giftStage"] != "Given"):
                 for k in CUR:
                     sub[k] += c["value"][k]
         a["counted"] = {k: max(0.0, a["value"][k] - sub[k]) for k in CUR}
