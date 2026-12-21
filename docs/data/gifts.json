@@ -5130,7 +5130,11 @@
   "units": [],
   "valuation": null,
   "aggregate": false,
-  "components": [],
+  "components": [
+   "KDB-0316",
+   "KDB-0329",
+   "KDB-0436"
+  ],
   "insideAggregate": null,
   "sources": [
    {
@@ -5401,11 +5405,11 @@
    }
   ],
   "valueRSD": 235572000.0,
-  "countedRSD": 235572000.0,
+  "countedRSD": 235312870.0,
   "valueEUR": 2000000.0,
-  "countedEUR": 2000000.0,
+  "countedEUR": 1997799.99,
   "valueUSD": 2148599.32,
-  "countedUSD": 2148599.32
+  "countedUSD": 2146237.17
  },
  {
   "no": "KDB-0056",
@@ -5861,7 +5865,7 @@
   },
   "recipientType": "Domestic Association / CSO",
   "finalBeneficiaries": "People - From Specific Geography",
-  "amount": 1818499848.56,
+  "amount": 1823669427.3,
   "currency": "RSD",
   "valueEstimated": false,
   "donationType": "Cash",
@@ -5873,9 +5877,9 @@
   "use": "Humanitarian Support",
   "verification": "Media Reported",
   "confidence": "Medium",
-  "descEn": "Balance of the Red Cross of Serbia's dedicated Barič account: 1,818,499,848.56 dinars at 08:15 on 19 December 2026, as published on the Red Cross Barič page (up from 499 million on 14 December and 1.2 billion on 15 December).",
-  "descSr": "Stanje namenskog računa Crvenog krsta Srbije za Barič: 1.818.499.848,56 dinara 19. decembra 2026. u 8.15, prema stranici Crvenog krsta o Bariču (14. decembra 499 miliona, 15. decembra 1,2 milijarde dinara).",
-  "date": "2026-12-19",
+  "descEn": "Balance of the Red Cross of Serbia's dedicated Barič account: 1,823,669,427.30 dinars at 08:10 on 20 December 2026, as published on the Red Cross Barič page (up from 499 million on 14 December and 1.2 billion on 15 December).",
+  "descSr": "Stanje namenskog računa Crvenog krsta Srbije za Barič: 1.823.669.427,30 dinara 20. decembra 2026. u 8.10, prema stranici Crvenog krsta o Bariču (14. decembra 499 miliona, 15. decembra 1,2 milijarde dinara).",
+  "date": "2026-12-20",
   "units": [],
   "valuation": null,
   "aggregate": true,
@@ -5885,7 +5889,23 @@
    "KDB-0076",
    "KDB-0077",
    "KDB-0098",
-   "KDB-0158"
+   "KDB-0158",
+   "KDB-0218",
+   "KDB-0220",
+   "KDB-0233",
+   "KDB-0236",
+   "KDB-0262",
+   "KDB-0287",
+   "KDB-0289",
+   "KDB-0290",
+   "KDB-0293",
+   "KDB-0298",
+   "KDB-0370",
+   "KDB-0380",
+   "KDB-0393",
+   "KDB-0408",
+   "KDB-0411",
+   "KDB-0413"
   ],
   "insideAggregate": null,
   "sources": [
@@ -6553,14 +6573,84 @@
     "date": "2026-12-19",
     "url": "https://www.rts.rs/vesti/drustvo/6110236/pomoc-za-baric--sos-decja-sela-ustupaju-pet-kuca-porodicama-pogodjenim-tragedijom.html",
     "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6110236/pomoc-za-baric--sos-decja-sela-ustupaju-pet-kuca-porodicama-pogodjenim-tragedijom.html"
+   },
+   {
+    "outlet": "federalna.ba",
+    "headline": "Crveni križ Srbije prikupio 15,5 milijuna eura za stanovnike Bariča",
+    "date": "2026-12-20",
+    "url": "https://www.federalna.ba/crveni-kriz-srbije-prikupio-155-milijuna-eura-za-stanovnike-barica-s5idd",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.federalna.ba/crveni-kriz-srbije-prikupio-155-milijuna-eura-za-stanovnike-barica-s5idd"
+   },
+   {
+    "outlet": "dnevnik.rs",
+    "headline": "СРБИЈА ПОКАЗАЛА СНАГУ СЛОГЕ За помоћ грађанима Барича прикупљене 1,82 милијарде динара",
+    "date": "2026-12-20",
+    "url": "https://www.dnevnik.rs/vesti/drustvo/srbija-pokazala-snagu-solidarnosti-za-pomoc-gradjanima-barica-prikupljene-1-82-milijarde-dinara-2026-12-20",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/vesti/drustvo/srbija-pokazala-snagu-solidarnosti-za-pomoc-gradjanima-barica-prikupljene-1-82-milijarde-dinara-2026-12-20"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Crveni krst prikupio 1,82 milijarde dinara za Barič: Pokrenut sajt sa informacijama o pomoći",
+    "date": "2026-12-20",
+    "url": "https://naslovi.net/2026-12-20/mondo/crveni-krst-prikupio-1-82-milijarde-dinara-za-baric-pokrenut-sajt-sa-informacijama-o-pomoci/42765631",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-20/mondo/crveni-krst-prikupio-1-82-milijarde-dinara-za-baric-pokrenut-sajt-sa-informacijama-o-pomoci/42765631"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Crveni krst Srbije: Za Barič do sada prikupljeno 1,82 milijarde dinara ili 15,3 miliona evra",
+    "date": "2026-12-20",
+    "url": "https://naslovi.net/2026-12-20/nova/crveni-krst-srbije-za-baric-do-sada-prikupljeno-1-82-milijarde-dinara-ili-15-3-miliona-evra/42765747",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-20/nova/crveni-krst-srbije-za-baric-do-sada-prikupljeno-1-82-milijarde-dinara-ili-15-3-miliona-evra/42765747"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Srbija pokazala snagu sloge Za pomoć građanima Bariča prikupljene 1,82 milijarde dinara",
+    "date": "2026-12-20",
+    "url": "https://naslovi.net/2026-12-20/dnevnik/srbija-pokazala-snagu-sloge-za-pomoc-gradjanima-barica-prikupljene-1-82-milijarde-dinara/42765641",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-20/dnevnik/srbija-pokazala-snagu-sloge-za-pomoc-gradjanima-barica-prikupljene-1-82-milijarde-dinara/42765641"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Crveni krst Srbije prikupio 1,82 milijarde dinara za pomoć stanovnicima Bariča",
+    "date": "2026-12-20",
+    "url": "https://naslovi.net/2026-12-20/radio-021/crveni-krst-srbije-prikupio-1-82-milijarde-dinara-za-pomoc-stanovnicima-barica/42765825",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-20/radio-021/crveni-krst-srbije-prikupio-1-82-milijarde-dinara-za-pomoc-stanovnicima-barica/42765825"
+   },
+   {
+    "outlet": "telegraf.rs",
+    "headline": "Crveni krst Srbije prikupio 1,82 milijarde dinara za pomoć građanima Bariča",
+    "date": "2026-12-20",
+    "url": "https://www.telegraf.rs/vesti/srbija/4455018-crveni-krst-srbije-prikupio-182-milijarde-dinara-za-pomoc-gradjanima-barica",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4455018-crveni-krst-srbije-prikupio-182-milijarde-dinara-za-pomoc-gradjanima-barica"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Crveni krst prikupio 1,82 milijarde dinara za pomoć građanima pogođenim eksplozijama u Bariču - Povezane vesti",
+    "date": "2026-12-20",
+    "url": "https://naslovi.net/tema/2628234",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/tema/2628234"
+   },
+   {
+    "outlet": "novosti.rs",
+    "headline": "NEVEROVATNA SOLIDARNOST! Za Barič prikupljeno čak 1,82 milijarde dinara i 549,5 tona pomoći",
+    "date": "2026-12-20",
+    "url": "https://www.novosti.rs/drustvo/vesti/1682534/neverovatna-solidarnost-baric-prikupljeno-cak-1-82-milijarde-dinara-549-5-tona-pomoci-crveni-krst-pokrenuo-specijalni-sajt",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1682534/neverovatna-solidarnost-baric-prikupljeno-cak-1-82-milijarde-dinara-549-5-tona-pomoci-crveni-krst-pokrenuo-specijalni-sajt"
+   },
+   {
+    "outlet": "strumicadenes.mk",
+    "headline": "СТРУМИЧАНЕЦОТ ГОРАН ЃОРЃИЕВ ДОНИРАШЕ ОКОЛУ 20.000 ЕВРА ЗА НАСТРАДАНИТЕ ВО БАРИЧ, СРБИЈА!",
+    "date": "2026-12-20",
+    "url": "https://strumicadenes.mk/opstini/strumica/strumichanecot-goran-gjorgjiev-donirashe-okolu-20-000-evra-za-nastradanite-vo-barich-srbija/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://strumicadenes.mk/opstini/strumica/strumichanecot-goran-gjorgjiev-donirashe-okolu-20-000-evra-za-nastradanite-vo-barich-srbija/"
    }
   ],
-  "valueRSD": 1818499848.56,
-  "countedRSD": 1806398555.44,
-  "valueEUR": 15439447.8,
-  "countedEUR": 15336679.16,
-  "valueUSD": 16486239.85,
-  "countedUSD": 16375522.6
+  "valueRSD": 1823669427.3,
+  "countedRSD": 1809102414.18,
+  "valueEUR": 15482904.82,
+  "countedEUR": 15359202.14,
+  "valueUSD": 16624000.03,
+  "countedUSD": 16490791.75
  },
  {
   "no": "KDB-0063",
@@ -12175,7 +12265,13 @@
   "units": [],
   "valuation": null,
   "aggregate": true,
-  "components": [],
+  "components": [
+   "KDB-0288",
+   "KDB-0297",
+   "KDB-0387",
+   "KDB-0399",
+   "KDB-0425"
+  ],
   "insideAggregate": null,
   "sources": [
    {
@@ -13470,7 +13566,9 @@
   "units": [],
   "valuation": null,
   "aggregate": false,
-  "components": [],
+  "components": [
+   "KDB-0331"
+  ],
   "insideAggregate": null,
   "sources": [
    {
@@ -17972,7 +18070,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Telegraf",
@@ -18015,6 +18113,13 @@
     "date": "2026-12-18",
     "url": "https://www.dnevnik.rs/vojvodina/backa/koncert-jednim-srcem-subotickoj-sinagogi-prikupio-250-500-dinara-za-baric-2026-12-18",
     "archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/vojvodina/backa/koncert-jednim-srcem-subotickoj-sinagogi-prikupio-250-500-dinara-za-baric-2026-12-18"
+   },
+   {
+    "outlet": "dnevnik.rs",
+    "headline": "СРБИЈА ПОКАЗАЛА СНАГУ СЛОГЕ За помоћ грађанима Барича прикупљене 1,82 милијарде динара",
+    "date": "2026-12-20",
+    "url": "https://www.dnevnik.rs/vesti/drustvo/srbija-pokazala-snagu-solidarnosti-za-pomoc-gradjanima-barica-prikupljene-1-82-milijarde-dinara-2026-12-20",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/vesti/drustvo/srbija-pokazala-snagu-solidarnosti-za-pomoc-gradjanima-barica-prikupljene-1-82-milijarde-dinara-2026-12-20"
    }
   ],
   "valueRSD": null,
@@ -18126,7 +18231,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Tanjug",
@@ -18859,7 +18964,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "RTV",
@@ -19013,7 +19118,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "RTV",
@@ -20484,7 +20589,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Naslovi.net",
@@ -21828,7 +21933,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Novosti",
@@ -21884,7 +21989,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0137",
   "sources": [
    {
     "outlet": "Tanjug",
@@ -21933,7 +22038,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Naslovi.net",
@@ -21948,6 +22053,13 @@
     "date": "2026-12-17",
     "url": "https://www.telegraf.rs/jetset/vesti-jetset/4453194-cekamo-vas-u-knez-mihailovoj-filip-i-angelina-organizuju-humanitarnu-akciju-za-baric-svaka-donacija-znaci",
     "archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/jetset/vesti-jetset/4453194-cekamo-vas-u-knez-mihailovoj-filip-i-angelina-organizuju-humanitarnu-akciju-za-baric-svaka-donacija-znaci"
+   },
+   {
+    "outlet": "blic.rs",
+    "headline": "Filip Mitrović i Angelina prikupljaju pomoć za Barič",
+    "date": "2026-12-20",
+    "url": "https://www.blic.rs/sudbine/filip-mitrovic-i-angelina-prikupljaju-pomoc-za-baric/emgby83",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/sudbine/filip-mitrovic-i-angelina-prikupljaju-pomoc-za-baric/emgby83"
    }
   ],
   "valueRSD": null,
@@ -21989,7 +22101,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Tanjug",
@@ -22164,7 +22276,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Telegraf",
@@ -22367,7 +22479,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0137",
   "sources": [
    {
     "outlet": "Autonomija",
@@ -22416,7 +22528,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Sputnik Srbija",
@@ -23417,7 +23529,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0055",
   "sources": [
    {
     "outlet": "Politika",
@@ -24096,7 +24208,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0055",
   "sources": [
    {
     "outlet": "Danas",
@@ -24194,7 +24306,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0150",
   "sources": [
    {
     "outlet": "Žurnal24",
@@ -26122,7 +26234,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "RTV",
@@ -26673,7 +26785,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Informer",
@@ -27042,7 +27154,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0137",
   "sources": [
    {
     "outlet": "Glas Srpske",
@@ -27267,6 +27379,13 @@
     "date": "2026-12-16",
     "url": "https://www.rtv.rs/sr_ci/vojvodina/banat/zrenjanin-preusmerava-novac-namenjen-organizaciji-novogodisnje-proslave-za-pomoc-stanovnistvu-barica_1766855.html",
     "archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/vojvodina/banat/zrenjanin-preusmerava-novac-namenjen-organizaciji-novogodisnje-proslave-za-pomoc-stanovnistvu-barica_1766855.html"
+   },
+   {
+    "outlet": "glas-javnosti.rs",
+    "headline": "Advokati doniraju pet miliona dinara za građane Bariča",
+    "date": "2026-12-20",
+    "url": "https://www.glas-javnosti.rs/vesti/drustvo/advokati-doniraju-pet-miliona-dinara-za-gradjane-barica",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/advokati-doniraju-pet-miliona-dinara-za-gradjane-barica"
    }
   ],
   "valueRSD": null,
@@ -27357,7 +27476,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Novosti",
@@ -27651,7 +27770,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0137",
   "sources": [
    {
     "outlet": "Danas",
@@ -27724,12 +27843,12 @@
     "archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6110236/pomoc-za-baric--sos-decja-sela-ustupaju-pet-kuca-porodicama-pogodjenim-tragedijom.html"
    }
   ],
-  "valueRSD": 11778270.0,
-  "countedRSD": 11778270.0,
+  "valueRSD": 11778600.0,
+  "countedRSD": 11778600.0,
   "valueEUR": 100000.0,
   "countedEUR": 100000.0,
-  "valueUSD": 106779.98,
-  "countedUSD": 106779.98
+  "valueUSD": 107370.03,
+  "countedUSD": 107370.03
  },
  {
   "no": "KDB-0401",
@@ -28055,10 +28174,10 @@
   ],
   "valueRSD": 1000000.0,
   "countedRSD": 1000000.0,
-  "valueEUR": 8490.21,
-  "countedEUR": 8490.21,
-  "valueUSD": 9065.85,
-  "countedUSD": 9065.85
+  "valueEUR": 8489.97,
+  "countedEUR": 8489.97,
+  "valueUSD": 9115.69,
+  "countedUSD": 9115.69
  },
  {
   "no": "KDB-0407",
@@ -28104,10 +28223,10 @@
   ],
   "valueRSD": 500000.0,
   "countedRSD": 500000.0,
-  "valueEUR": 4245.11,
-  "countedEUR": 4245.11,
-  "valueUSD": 4532.92,
-  "countedUSD": 4532.92
+  "valueEUR": 4244.99,
+  "countedEUR": 4244.99,
+  "valueUSD": 4557.84,
+  "countedUSD": 4557.84
  },
  {
   "no": "KDB-0408",
@@ -28141,7 +28260,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Dnevnik",
@@ -28288,7 +28407,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "Dnevnik",
@@ -28393,7 +28512,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0062",
   "sources": [
    {
     "outlet": "RTV",
@@ -28501,12 +28620,12 @@
     "archiveUrl": "https://web.archive.org/web/2026/https://strumicadenes.mk/opstini/strumica/strumichanecot-rade-milev-donirashe-9-000-evra-za-nastradanite-vo-barich-srbija/"
    }
   ],
-  "valueRSD": 1060044.3,
-  "countedRSD": 1060044.3,
+  "valueRSD": 1060074.0,
+  "countedRSD": 1060074.0,
   "valueEUR": 9000.0,
   "countedEUR": 9000.0,
-  "valueUSD": 9610.2,
-  "countedUSD": 9610.2
+  "valueUSD": 9663.3,
+  "countedUSD": 9663.3
  },
  {
   "no": "KDB-0416",
@@ -28657,10 +28776,10 @@
   ],
   "valueRSD": 100000.0,
   "countedRSD": 100000.0,
-  "valueEUR": 849.02,
-  "countedEUR": 849.02,
-  "valueUSD": 906.58,
-  "countedUSD": 906.58
+  "valueEUR": 849.0,
+  "countedEUR": 849.0,
+  "valueUSD": 911.57,
+  "countedUSD": 911.57
  },
  {
   "no": "KDB-0419",
@@ -29044,7 +29163,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0137",
   "sources": [
    {
     "outlet": "Danas",
@@ -29052,14 +29171,21 @@
     "date": "2026-12-19",
     "url": "https://www.danas.rs/vesti/drustvo/advokatska-komora-beograda-donira-pet-miliona-dinara-za-gradjane-barica/",
     "archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/advokatska-komora-beograda-donira-pet-miliona-dinara-za-gradjane-barica/"
+   },
+   {
+    "outlet": "glas-javnosti.rs",
+    "headline": "Advokati doniraju pet miliona dinara za građane Bariča",
+    "date": "2026-12-20",
+    "url": "https://www.glas-javnosti.rs/vesti/drustvo/advokati-doniraju-pet-miliona-dinara-za-gradjane-barica",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/advokati-doniraju-pet-miliona-dinara-za-gradjane-barica"
    }
   ],
   "valueRSD": 5000000.0,
   "countedRSD": 5000000.0,
-  "valueEUR": 42451.06,
-  "countedEUR": 42451.06,
-  "valueUSD": 45329.23,
-  "countedUSD": 45329.23
+  "valueEUR": 42449.87,
+  "countedEUR": 42449.87,
+  "valueUSD": 45578.44,
+  "countedUSD": 45578.44
  },
  {
   "no": "KDB-0426",
@@ -29172,7 +29298,7 @@
   },
   "recipientType": "Unknown",
   "finalBeneficiaries": "People - From Specific Geography",
-  "amount": 9946,
+  "amount": 16425,
   "currency": "BAM",
   "valueEstimated": false,
   "donationType": "Cash",
@@ -29184,9 +29310,9 @@
   "use": "Humanitarian Support",
   "verification": "Media Reported",
   "confidence": "Medium",
-  "descEn": "Citizens gave 9,946 KM on the first day of a collection for Barič organised by the SNSD city committee in Doboj.",
-  "descSr": "Građani su prvog dana akcije za Barič koju je organizovao gradski odbor SNSD u Doboju priložili 9.946 KM.",
-  "date": "2026-12-18",
+  "descEn": "Citizens gave 16,425 KM over the first two days (9,946 + 6,479 KM) of a collection for Barič organised by the SNSD city committee in Doboj.",
+  "descSr": "Građani su u prva dva dana akcije za Barič koju je organizovao gradski odbor SNSD u Doboju priložili 16.425 KM (9.946 + 6.479 KM).",
+  "date": "2026-12-19",
   "units": [],
   "valuation": null,
   "aggregate": false,
@@ -29206,14 +29332,21 @@
     "date": "2026-12-18",
     "url": "https://www.srna.rs/novost/1458332/prikupljeno-9.946-km-tokom-prvog-dana-akcije-za-podrsku-unesrecenim-u-baricu",
     "archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1458332/prikupljeno-9.946-km-tokom-prvog-dana-akcije-za-podrsku-unesrecenim-u-baricu"
+   },
+   {
+    "outlet": "srna.rs",
+    "headline": "Srna | ГРАДСКИ ОДБОР СНСД-а ПРИКУПИО 16.425 КМ ЗА ПОДРШКУ УНЕСРЕЋЕНИМ У БАРИЧУ",
+    "date": "2026-12-19",
+    "url": "https://www.srna.rs/novost/1458480/gradski-odbor-snsd-a-prikupio-16.425-km-za-podrsku-unesrecenim-u-baricu",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1458480/gradski-odbor-snsd-a-prikupio-16.425-km-za-podrsku-unesrecenim-u-baricu"
    }
   ],
-  "valueRSD": 598961.05,
-  "countedRSD": 598961.05,
-  "valueEUR": 5085.31,
-  "countedEUR": 5085.31,
-  "valueUSD": 5430.09,
-  "countedUSD": 5430.09
+  "valueRSD": 989162.78,
+  "countedRSD": 989162.78,
+  "valueEUR": 8397.97,
+  "countedEUR": 8397.97,
+  "valueUSD": 9016.9,
+  "countedUSD": 9016.9
  },
  {
   "no": "KDB-0429",
@@ -29308,10 +29441,10 @@
   ],
   "valueRSD": 50000.0,
   "countedRSD": 50000.0,
-  "valueEUR": 424.51,
-  "countedEUR": 424.51,
-  "valueUSD": 453.29,
-  "countedUSD": 453.29
+  "valueEUR": 424.5,
+  "countedEUR": 424.5,
+  "valueUSD": 455.78,
+  "countedUSD": 455.78
  },
  {
   "no": "KDB-0431",
@@ -29453,12 +29586,12 @@
     "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1682187/baric-namenska-industrija-eksplozija-tragedija-prva-iskra-banca-intesa"
    }
   ],
-  "valueRSD": 58891350.0,
-  "countedRSD": 58891350.0,
+  "valueRSD": 58893000.0,
+  "countedRSD": 58893000.0,
   "valueEUR": 500000.0,
   "countedEUR": 500000.0,
-  "valueUSD": 533899.92,
-  "countedUSD": 533899.92
+  "valueUSD": 536850.17,
+  "countedUSD": 536850.17
  },
  {
   "no": "KDB-0434",
@@ -29549,14 +29682,28 @@
     "date": "2026-12-19",
     "url": "https://www.telegraf.rs/jetset/vesti-jetset/4454622-hrvat-na-svetog-nikolu-uplatio-za-baric-10000-evra-nikola-objavio-dirljivu-poruku-dobrota-nema-granica",
     "archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/jetset/vesti-jetset/4454622-hrvat-na-svetog-nikolu-uplatio-za-baric-10000-evra-nikola-objavio-dirljivu-poruku-dobrota-nema-granica"
+   },
+   {
+    "outlet": "vecernji.hr",
+    "headline": "Hrvat donirao 10.000 eura za stradale u Bariču, potez otkrio poznati pjevač: 'Dobrota nema granica'",
+    "date": "2026-12-19",
+    "url": "https://www.vecernji.hr/vijesti/hrvat-donirao-10-000-eura-za-stradale-u-baricu-potez-otkrio-poznati-pjevac-dobrota-nema-granica-2024172",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.vecernji.hr/vijesti/hrvat-donirao-10-000-eura-za-stradale-u-baricu-potez-otkrio-poznati-pjevac-dobrota-nema-granica-2024172"
+   },
+   {
+    "outlet": "24sata.hr",
+    "headline": "LIJEPA GESTA Hrvat donirao čak 10.000 eura za pomoć ljudima iz Bariča: 'Onaj gore vidi sve'",
+    "date": "2026-12-19",
+    "url": "https://www.24sata.hr/news/hrvat-iz-dalmacije-donirao-cak-10-000-eura-za-pomoc-ljudima-iz-barica-onaj-gore-vidi-sve-1177154",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.24sata.hr/news/hrvat-iz-dalmacije-donirao-cak-10-000-eura-za-pomoc-ljudima-iz-barica-onaj-gore-vidi-sve-1177154"
    }
   ],
-  "valueRSD": 1177827.0,
-  "countedRSD": 1177827.0,
+  "valueRSD": 1177860.0,
+  "countedRSD": 1177860.0,
   "valueEUR": 10000.0,
   "countedEUR": 10000.0,
-  "valueUSD": 10678.0,
-  "countedUSD": 10678.0
+  "valueUSD": 10737.0,
+  "countedUSD": 10737.0
  },
  {
   "no": "KDB-0436",
@@ -29590,7 +29737,7 @@
   "valuation": null,
   "aggregate": false,
   "components": [],
-  "insideAggregate": null,
+  "insideAggregate": "KDB-0055",
   "sources": [
    {
     "outlet": "Novosti",
@@ -29602,10 +29749,10 @@
   ],
   "valueRSD": 259130.0,
   "countedRSD": 259130.0,
-  "valueEUR": 2200.07,
-  "countedEUR": 2200.07,
-  "valueUSD": 2349.23,
-  "countedUSD": 2349.23
+  "valueEUR": 2200.01,
+  "countedEUR": 2200.01,
+  "valueUSD": 2362.15,
+  "countedUSD": 2362.15
  },
  {
   "no": "KDB-0437",
@@ -29761,10 +29908,10 @@
   ],
   "valueRSD": 11007140.0,
   "countedRSD": 11007140.0,
-  "valueEUR": 93452.94,
-  "countedEUR": 93452.94,
-  "valueUSD": 99789.04,
-  "countedUSD": 99789.04
+  "valueEUR": 93450.33,
+  "countedEUR": 93450.33,
+  "valueUSD": 100337.65,
+  "countedUSD": 100337.65
  },
  {
   "no": "KDB-0440",
@@ -29810,10 +29957,10 @@
   ],
   "valueRSD": 1623109.0,
   "countedRSD": 1623109.0,
-  "valueEUR": 13780.54,
-  "countedEUR": 13780.54,
-  "valueUSD": 14714.86,
-  "countedUSD": 14714.86
+  "valueEUR": 13780.15,
+  "countedEUR": 13780.15,
+  "valueUSD": 14795.75,
+  "countedUSD": 14795.75
  },
  {
   "no": "KDB-0441",
@@ -29866,9 +30013,9 @@
   ],
   "valueRSD": 3628929.0,
   "countedRSD": 3628929.0,
-  "valueEUR": 30810.37,
-  "countedEUR": 30810.37,
-  "valueUSD": 32899.31,
-  "countedUSD": 32899.31
+  "valueEUR": 30809.51,
+  "countedEUR": 30809.51,
+  "valueUSD": 33080.18,
+  "countedUSD": 33080.18
  }
 ]

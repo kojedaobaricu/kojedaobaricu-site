@@ -1506,5 +1506,58 @@
    "KDB-0181",
    "KDB-0182"
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "added": [],
+  "updated": [
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "amount",
+     "descEn",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0218",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0289",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0391",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0425",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0428",
+    "fields": [
+     "amount",
+     "descEn",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0435",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]
