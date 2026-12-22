@@ -97,5 +97,6 @@
  "KDB-0243": {"en": "Gradska biblioteka Zrenjanin – children's book collection", "sr": "Gradska biblioteka Zrenjanin – prikupljanje knjiga za decu", "channels": ["inperson"]},
  "KDB-0442": {"en": "Krupanj school collection for Barič (OŠ Borivoje Ž. Milojević)", "sr": "Akcija OŠ „Borivoje Ž. Milojević” Krupanj za Barič", "channels": ["inperson"]},
  "KDB-0449": {"en": "Srbi za Srbe, Bijeljina branch", "sr": "Srbi za Srbe, ogranak Bijeljina", "channels": ["bank", "inperson"]},
- "KDB-0451": {"en": "Nemanjići – Ticino appeal “Za Barič”", "sr": "Apel „Za Barič” organizacije Nemanjići – Tićino", "channels": ["bank"]}
+ "KDB-0451": {"en": "Nemanjići – Ticino appeal “Za Barič”", "sr": "Apel „Za Barič” organizacije Nemanjići – Tićino", "channels": ["bank"]},
+ "KDB-0482": {"en": "Chamber of Commerce of Republika Srpska – Barič appeal", "sr": "Privredna komora Republike Srpske – akcija za Barič", "channels": ["bank"]}
 }
