@@ -1559,5 +1559,81 @@
    }
   ],
   "removed": []
+ },
+ {
+  "date": "2026-12-22",
+  "added": [
+   "KDB-0442",
+   "KDB-0443",
+   "KDB-0444",
+   "KDB-0445",
+   "KDB-0446",
+   "KDB-0447",
+   "KDB-0448",
+   "KDB-0449",
+   "KDB-0450",
+   "KDB-0451",
+   "KDB-0452",
+   "KDB-0453",
+   "KDB-0454",
+   "KDB-0455",
+   "KDB-0456",
+   "KDB-0457",
+   "KDB-0458",
+   "KDB-0459",
+   "KDB-0460",
+   "KDB-0461",
+   "KDB-0462",
+   "KDB-0463",
+   "KDB-0464",
+   "KDB-0465",
+   "KDB-0466",
+   "KDB-0467",
+   "KDB-0468",
+   "KDB-0469",
+   "KDB-0470",
+   "KDB-0471"
+  ],
+  "updated": [
+   {
+    "no": "KDB-0218",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0232",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0255",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0376",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0381",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0428",
+    "fields": [
+     "amount",
+     "descEn",
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]
