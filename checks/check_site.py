@@ -277,7 +277,10 @@ def run(data, site, live_url=None):
         v, c = p.get("valueEUR"), p.get("countedEUR")
         if v is None:
             continue
-        mem = [m for m in members.get(p["no"], []) if m.get("giftStage") == "Given" and m.get("valueEUR")]
+        # Same rule as build.apply_overlaps: a Given part always comes off the total; a pledged part
+        # comes off only a pledged total (Nathan, 21 Dec). A pledged part of a Given total stays separate.
+        mem = [m for m in members.get(p["no"], []) if m.get("valueEUR")
+               and (m.get("giftStage") == "Given" or p.get("giftStage") != "Given")]
         if mem:
             expect = max(0.0, v - sum(m["valueEUR"] for m in mem))
             if c is None or abs(c - expect) > 1:
