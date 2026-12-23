@@ -1635,5 +1635,140 @@
    }
   ],
   "removed": []
+ },
+ {
+  "date": "2026-12-23",
+  "added": [],
+  "updated": [
+   {
+    "no": "KDB-0002",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0005",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0006",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0021",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0023",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0024",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0026",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0034",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0035",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0037",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0043",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "amount",
+     "descEn",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0076",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0171",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0183",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0223",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0232",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0377",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0429",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0455",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0460",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]
