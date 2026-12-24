@@ -1770,5 +1770,68 @@
    }
   ],
   "removed": []
+ },
+ {
+  "date": "2026-12-24",
+  "added": [],
+  "updated": [
+   {
+    "no": "KDB-0054",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0055",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "amount",
+     "descEn",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0137",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0181",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0185",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0225",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0446",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0459",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]

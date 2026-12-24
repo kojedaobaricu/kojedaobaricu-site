@@ -3586,6 +3586,14 @@
 "outlet": "glassrpske.com",
 "url": "https://www.glassrpske.com/lat/novosti/drustvo/bozicna-akcija-humanitarni-koncert-za-baric/667604",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/lat/novosti/drustvo/humanitarni-koncert-kulturno-umjetnickih-drustava-i-pjesma-ujedinili-humanost-za-baric/667955",
+"date": "2026-12-22",
+"headline": "Humanitarni koncert kulturno-umjetničkih društava i pjesma ujedinili humanost za Barič",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/lat/novosti/drustvo/humanitarni-koncert-kulturno-umjetnickih-drustava-i-pjesma-ujedinili-humanost-za-baric/667955",
+"withheld": false
 }
 ],
 "stage": "Immediate",
@@ -7819,6 +7827,22 @@
 "outlet": "RTS",
 "url": "https://www.rts.rs/vesti/drustvo/6110236/pomoc-za-baric--sos-decja-sela-ustupaju-pet-kuca-porodicama-pogodjenim-tragedijom.html",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/lat/novosti/drustvo/humanitarni-koncert-kulturno-umjetnickih-drustava-i-pjesma-ujedinili-humanost-za-baric/667955",
+"date": "2026-12-22",
+"headline": "Humanitarni koncert kulturno-umjetničkih društava i pjesma ujedinili humanost za Barič",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/lat/novosti/drustvo/humanitarni-koncert-kulturno-umjetnickih-drustava-i-pjesma-ujedinili-humanost-za-baric/667955",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"date": "2026-12-23",
+"headline": "Srbija i svet uz Barič: talas solidarnosti doneo više od 83 miliona evra pomoći",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"withheld": false
 }
 ],
 "stage": "Mixed",
@@ -7835,7 +7859,7 @@
 },
 "donors-to-the-red-cross-of-serbia-mixed--rsd": {
 "aggregate": true,
-"amount": 1920000000,
+"amount": 1970000000,
 "approvedAt": "2026-12-19T19:37:39.535Z",
 "channel": "Mixed",
 "components": [
@@ -7868,14 +7892,14 @@
 ],
 "confidence": "Medium",
 "counted": {
-"EUR": 16155100.996588787,
-"RSD": 1902932986.878,
-"USD": 17263975.38602374
+"EUR": 16578232.181060186,
+"RSD": 1952932986.878,
+"USD": 17701124.280246757
 },
 "currency": "RSD",
-"date": "2026-12-22",
-"descEn": "Balance of the Red Cross of Serbia's dedicated Barič account: about 1.92 billion dinars on 22 December 2026, according to Red Cross president Radovanović (Tanjug); 1,823,669,427.30 dinars at 08:10 on 20 December on the Red Cross Barič page. About 560 tonnes of goods have been distributed.",
-"descSr": "Stanje namenskog računa Crvenog krsta Srbije za Barič: oko 1,92 milijarde dinara 22. decembra 2026, prema predsedniku Crvenog krsta Radovanoviću (Tanjug); 1.823.669.427,30 dinara 20. decembra u 8.10 na stranici Crvenog krsta o Bariču. Podeljeno je oko 560 tona robe.",
+"date": "2026-12-23",
+"descEn": "Balance of the Red Cross of Serbia's dedicated Barič account: about 1.97 billion dinars on 23 December 2026, according to the Red Cross secretary general (Danas); 1,823,669,427.30 dinars at 08:10 on 20 December on the Red Cross Barič page. About 585 tonnes of goods have been distributed; cash payments to families will follow in three phases.",
+"descSr": "Stanje namenskog računa Crvenog krsta Srbije za Barič: oko 1,97 milijardi dinara 23. decembra 2026, prema generalnom sekretaru Crvenog krsta (Danas); 1.823.669.427,30 dinara 20. decembra u 8.10 na stranici Crvenog krsta o Bariču. Podeljeno je oko 585 tona robe, a isplate porodicama slede u tri faze.",
 "donationCount": null,
 "donationType": "Cash",
 "donor": "Donors to the Red Cross of Serbia (mixed: citizens and companies)",
@@ -8862,6 +8886,30 @@
 "outlet": "naslovi.net",
 "url": "https://naslovi.net/2026-12-22/kurir/koliko-je-dosad-prikupljeno-za-pomoc-baricu-na-racunu-crvenog-krsta-1-92-milijarde-dinara/42773591",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1459229/na-racunu-crvenog-krsta-16,3-miliona-evra-pomoci-za-baric",
+"date": "2026-12-22",
+"headline": "НА РАЧУНУ ЦРВЕНОГ КРСТА 16,3 МИЛИОНА ЕВРА ПОМОЋИ ЗА БАРИЧ",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1459229/na-racunu-crvenog-krsta-16,3-miliona-evra-pomoci-za-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"date": "2026-12-23",
+"headline": "Srbija i svet uz Barič: talas solidarnosti doneo više od 83 miliona evra pomoći",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/crveni-krst-srbije-pomoc-za-baric/",
+"date": "2026-12-23",
+"headline": "\"Uskoro podela novčanih sredstava u tri faze\": Generalni sekretar Crvenog krsta Srbije za Danas o kritikama i podeli humanitarne pomoći za Barič",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/crveni-krst-srbije-pomoc-za-baric/",
+"withheld": false
 }
 ],
 "stage": "Unknown",
@@ -8869,9 +8917,9 @@
 "use": "Humanitarian Support",
 "valuation": null,
 "value": {
-"EUR": 16300029.204218991,
-"RSD": 1920000000.0,
-"USD": 17419848.284008853
+"EUR": 16723160.38869039,
+"RSD": 1970000000.0,
+"USD": 17856997.17823187
 },
 "valueEstimated": false,
 "verification": "Media Reported"
@@ -10397,6 +10445,14 @@
 "headline": "Bariçi meriton solidaritet, Beogradi nuk meriton heshtje për Kosovën",
 "outlet": "botasot.info",
 "url": "https://www.botasot.info/editorial-opinione/2560938/barici-meriton-solidaritet-beogradi-nuk-meriton-heshtje-per-kosoven/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"date": "2026-12-23",
+"headline": "Srbija i svet uz Barič: talas solidarnosti doneo više od 83 miliona evra pomoći",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
 "withheld": false
 }
 ],
@@ -12615,6 +12671,14 @@
 "headline": "Акције помоћи угроженима у Баричу широм Србије - Зубовић: Помозите уплатом - ЈМУ Радио-телевизија Војводине",
 "outlet": "RTV",
 "url": "https://www.rtv.rs/sr_ci/drustvo/akcije-pomoci-ugrozenima-u-baricu-sirom-srbije-zubovic-pomozite-uplatom_1766054.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"date": "2026-12-23",
+"headline": "Srbija i svet uz Barič: talas solidarnosti doneo više od 83 miliona evra pomoći",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
 "withheld": false
 }
 ],
@@ -17761,6 +17825,14 @@
 "headline": "Marko Rokvić pokrenuo humanitarnu akciju za Barič",
 "outlet": "informer.rs",
 "url": "https://informer.rs/dzet-set/estrada/1180056/marko-rokvic-humanitarna-akcija-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"date": "2026-12-23",
+"headline": "Srbija i svet uz Barič: talas solidarnosti doneo više od 83 miliona evra pomoći",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
 "withheld": false
 }
 ],
@@ -28063,6 +28135,14 @@
 "outlet": "naslovi.net",
 "url": "https://naslovi.net/2026-12-16/radiostoplus/dve-zidjinove-kompanije-u-srbiji-donirale-dva-miliona-evra-za-pomoc-stanovnicima-barica/42749221",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"date": "2026-12-23",
+"headline": "Srbija i svet uz Barič: talas solidarnosti doneo više od 83 miliona evra pomoći",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"withheld": false
 }
 ],
 "stage": "Unknown",
@@ -33489,6 +33569,14 @@
 "outlet": "RTS",
 "url": "https://www.rts.rs/vesti/drustvo/6110236/pomoc-za-baric--sos-decja-sela-ustupaju-pet-kuca-porodicama-pogodjenim-tragedijom.html",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"date": "2026-12-23",
+"headline": "Srbija i svet uz Barič: talas solidarnosti doneo više od 83 miliona evra pomoći",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"withheld": false
 }
 ],
 "stage": "Immediate",
@@ -38066,6 +38154,14 @@
 "headline": "Bariču milion dinara i od Kosovske Mitrovice",
 "outlet": "Novosti",
 "url": "https://www.novosti.rs/drustvo/vesti/1682348/baricu-milion-dinara-kosovske-mitrovice-nastavljaju-akcije-prikupljanja-pomoci-srpskim-sredinama-kim",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"date": "2026-12-23",
+"headline": "Srbija i svet uz Barič: talas solidarnosti doneo više od 83 miliona evra pomoći",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
 "withheld": false
 }
 ],
