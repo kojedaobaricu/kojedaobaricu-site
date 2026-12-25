@@ -1833,5 +1833,38 @@
    }
   ],
   "removed": []
+ },
+ {
+  "date": "2026-12-25",
+  "added": [],
+  "updated": [
+   {
+    "no": "KDB-0135",
+    "fields": [
+     "amount",
+     "descEn",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0294",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0301",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0425",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]

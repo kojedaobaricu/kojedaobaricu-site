@@ -12186,7 +12186,7 @@
   },
   "recipientType": "Unknown",
   "finalBeneficiaries": "People - From Specific Geography",
-  "amount": 383377,
+  "amount": 550080,
   "currency": "BAM",
   "valueEstimated": false,
   "donationType": "Cash",
@@ -12198,9 +12198,9 @@
   "use": "Humanitarian Support",
   "verification": "Media Reported",
   "confidence": "Medium",
-  "descEn": "The Red Cross of Republika Srpska collected 383,377 KM for people in Barič.",
-  "descSr": "Crveni krst Republike Srpske prikupio je 383.377 KM pomoći za stanovništvo Bariča.",
-  "date": "2026-12-13",
+  "descEn": "The Red Cross of Republika Srpska has collected 550,080 KM for people in Barič so far (24 December), via SMS lines and its bank account.",
+  "descSr": "Crveni krst Republike Srpske prikupio je do 24. decembra 550.080 KM za meštane Bariča, preko SMS linija i bankovnog računa.",
+  "date": "2026-12-24",
   "units": [
    {
     "asOf": "2026-12-16",
@@ -12291,14 +12291,28 @@
     "date": "2026-12-16",
     "url": "https://sputnikportal.rs/20261216/dodik-iz-obrenovca-pomoci-cemo-obnovu-crkve-u-baricu-i-donirati-ambulantna-vozila-1206792921.html",
     "archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261216/dodik-iz-obrenovca-pomoci-cemo-obnovu-crkve-u-baricu-i-donirati-ambulantna-vozila-1206792921.html"
+   },
+   {
+    "outlet": "rtrs.tv",
+    "headline": "Црвени крст Републике Српске: За помоћ Баричу до сада прикупљено 550.080 КМ",
+    "date": "2026-12-24",
+    "url": "https://www.rtrs.tv/vijesti/vijest.php?id=672389",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtrs.tv/vijesti/vijest.php?id=672389"
+   },
+   {
+    "outlet": "tanjug.rs",
+    "headline": "Crveni krst Srpske prikupio više od 550 hiljada KM pomoći stanovništvu Bariča",
+    "date": "2026-12-24",
+    "url": "https://www.tanjug.rs/region/drustvo/309099/crveni-krst-srpske-prikupio-vise-od-550-hiljada-km-pomoci-stanovnistvu-barica/vest",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/region/drustvo/309099/crveni-krst-srpske-prikupio-vise-od-550-hiljada-km-pomoci-stanovnistvu-barica/vest"
    }
   ],
-  "valueRSD": 23072087.91,
-  "countedRSD": 23072087.91,
-  "valueEUR": 196017.54,
-  "countedEUR": 196017.54,
-  "valueUSD": 211267.77,
-  "countedUSD": 211267.77
+  "valueRSD": 33132913.63,
+  "countedRSD": 33132913.63,
+  "valueEUR": 281251.23,
+  "countedEUR": 281251.23,
+  "valueUSD": 300601.36,
+  "countedUSD": 300601.36
  },
  {
   "no": "KDB-0136",
@@ -22661,6 +22675,13 @@
     "date": "2026-12-16",
     "url": "https://sputnikportal.rs/20261216/bocan-harcenko-ruska-solidarnost-sa-srbijom--pomoc-i-podrska-posle-tragedije-u-baricu-1206801878.html",
     "archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261216/bocan-harcenko-ruska-solidarnost-sa-srbijom--pomoc-i-podrska-posle-tragedije-u-baricu-1206801878.html"
+   },
+   {
+    "outlet": "novosti.rs",
+    "headline": "Stranci pomažu u Bariču, iznose šut i kuvaju pasulj",
+    "date": "2026-12-23",
+    "url": "https://www.novosti.rs/reportaze/vesti/1683629/baric-namenska-industrija-eksplozija-tragedija-prva-iskra-prikupljanje-pomoci-humanitarna-pomoc-stranci-srbiji-rusi-srbiji-ukrajinci-srbiji-kirgistan",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/reportaze/vesti/1683629/baric-namenska-industrija-eksplozija-tragedija-prva-iskra-prikupljanje-pomoci-humanitarna-pomoc-stranci-srbiji-rusi-srbiji-ukrajinci-srbiji-kirgistan"
    }
   ],
   "valueRSD": null,
@@ -23032,6 +23053,13 @@
     "date": "2026-12-17",
     "url": "https://www.novosti.rs/drustvo/vesti/1681524/pomoc-baricu-stize-svih-strana-solidarnost-porodicama-pogodjenim-nedavnom-tragedijom-fabrici-prva-iskra-posustaje",
     "archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1681524/pomoc-baricu-stize-svih-strana-solidarnost-porodicama-pogodjenim-nedavnom-tragedijom-fabrici-prva-iskra-posustaje"
+   },
+   {
+    "outlet": "dnevnik.rs",
+    "headline": "Сремци за Барич! Део прихода с „ГАСТРО СРЕМА\" иде у хуманитарне сврхе: Фешта НАЈУКУСНИЈЕГ ЗАЛОГАЈА, рукотворина и пића од 27. до 29. децембра у Старој Пазови",
+    "date": "2026-12-23",
+    "url": "https://www.dnevnik.rs/vojvodina/srem/sremci-za-baric-deo-prihoda-s-gastro-srema-ide-humanitarne-shvrhe-festa-najukusnijeg-zalogaja-rukotvorina-pica-od-27-do-29-decembra-staroj-pazovi-2026-12-23",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/vojvodina/srem/sremci-za-baric-deo-prihoda-s-gastro-srema-ide-humanitarne-shvrhe-festa-najukusnijeg-zalogaja-rukotvorina-pica-od-27-do-29-decembra-staroj-pazovi-2026-12-23"
    }
   ],
   "valueRSD": null,
@@ -29541,6 +29569,13 @@
     "date": "2026-12-20",
     "url": "https://www.glas-javnosti.rs/vesti/drustvo/advokati-doniraju-pet-miliona-dinara-za-gradjane-barica",
     "archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/advokati-doniraju-pet-miliona-dinara-za-gradjane-barica"
+   },
+   {
+    "outlet": "danas.rs",
+    "headline": "Barič - humanitarna pomoć nije zamena za potpunu naknadu štete",
+    "date": "2026-12-24",
+    "url": "https://www.danas.rs/dijalog/licni-stavovi/baric-humanitarna-pomoc-nije-zamena-za-potpunu-naknadu-stete/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/dijalog/licni-stavovi/baric-humanitarna-pomoc-nije-zamena-za-potpunu-naknadu-stete/"
    }
   ],
   "valueRSD": 5000000.0,
