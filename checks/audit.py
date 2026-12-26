@@ -166,7 +166,9 @@ def main():
             continue
         av = val(a)
         given = sum(val(m) or 0 for m in mem if approved[m].get("giftStage") == "Given")
-        pledged = [m for m in mem if approved[m].get("giftStage") != "Given" and val(m)]
+        # pledged parts are netted only out of a pledged total (as the build does), so only a Given total can double count them
+        pledged = [m for m in mem if approved[m].get("giftStage") != "Given" and val(m)
+                   and approved[a].get("giftStage") == "Given"]
         if av is not None and given > av:
             aggs.append(f"- {a}: recorded gifts inside it ({eur(given)}) exceed the running total ({eur(av)}). The total is probably out of date.")
         if pledged:
