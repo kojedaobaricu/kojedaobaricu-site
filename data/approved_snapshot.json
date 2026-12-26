@@ -2248,6 +2248,14 @@
 "outlet": "Grad Beograd",
 "url": "https://www.beograd.rs/cir/beoinfo-vesti/a116970/Gradonacelnik-Sapic-Gradjani-iz-Barica-od-ponedeljka-na-Avali-u-boljem-i-adekvatnijem-smestaju.html",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4458052-aleksandar-sapic-u-baricu-prvo-obracanje-gradonacelnika-beograda-posle-hapsenja-i-pustanja-na-slobodu",
+"date": "2026-12-25",
+"headline": "Uživo Aleksandar Šapić u Bariču: Prvo obraćanje gradonačelnika Beograda posle hapšenja i puštanja na slobodu - Vesti",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4458052-aleksandar-sapic-u-baricu-prvo-obracanje-gradonacelnika-beograda-posle-hapsenja-i-pustanja-na-slobodu",
+"withheld": false
 }
 ],
 "stage": "Mid-term",
@@ -2311,6 +2319,14 @@
 "headline": "I deca prikupljaju pomoć za Barič",
 "outlet": "Novosti",
 "url": "https://www.novosti.rs/drustvo/vesti/1681167/baric-namenska-industrija-eksplozija-tragedija-prva-iskra-prikupljanje-pomoci-humanitarna-pomoc",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1181575/baric-pomoc-porodice-novac",
+"date": "2026-12-25",
+"headline": "Novčana pomoć porodicama stradalih u Bariču",
+"outlet": "informer.rs",
+"url": "https://informer.rs/drustvo/vesti/1181575/baric-pomoc-porodice-novac",
 "withheld": false
 }
 ],
@@ -7867,7 +7883,7 @@
 },
 "donors-to-the-red-cross-of-serbia-mixed--rsd": {
 "aggregate": true,
-"amount": 1970000000,
+"amount": 2103593786.97,
 "approvedAt": "2026-12-19T19:37:39.535Z",
 "channel": "Mixed",
 "components": [
@@ -7900,14 +7916,14 @@
 ],
 "confidence": "Medium",
 "counted": {
-"EUR": 16578232.181060186,
-"RSD": 1952932986.878,
-"USD": 17701124.280246757
+"EUR": 17715588.412225626,
+"RSD": 2086526773.848,
+"USD": 18969167.44118624
 },
 "currency": "RSD",
-"date": "2026-12-23",
-"descEn": "Balance of the Red Cross of Serbia's dedicated Barič account: about 1.97 billion dinars on 23 December 2026, according to the Red Cross secretary general (Danas); 1,823,669,427.30 dinars at 08:10 on 20 December on the Red Cross Barič page. About 585 tonnes of goods have been distributed; cash payments to families will follow in three phases.",
-"descSr": "Stanje namenskog računa Crvenog krsta Srbije za Barič: oko 1,97 milijardi dinara 23. decembra 2026, prema generalnom sekretaru Crvenog krsta (Danas); 1.823.669.427,30 dinara 20. decembra u 8.10 na stranici Crvenog krsta o Bariču. Podeljeno je oko 585 tona robe, a isplate porodicama slede u tri faze.",
+"date": "2026-12-25",
+"descEn": "Balance of the Red Cross of Serbia's dedicated Barič account: 2,103,593,786.97 dinars on 25 December 2026, as reported by the Red Cross (Tanjug, Politika, Telegraf). 609 tonnes of goods and 12,801 packages have been distributed.",
+"descSr": "Stanje namenskog računa Crvenog krsta Srbije za Barič: 2.103.593.786,97 dinara 25. decembra 2026, prema podacima Crvenog krsta (Tanjug, Politika, Telegraf). Podeljeno je 609 tona robe i 12.801 paket.",
 "donationCount": null,
 "donationType": "Cash",
 "donor": "Donors to the Red Cross of Serbia (mixed: citizens and companies)",
@@ -8918,6 +8934,46 @@
 "outlet": "danas.rs",
 "url": "https://www.danas.rs/vesti/drustvo/crveni-krst-srbije-pomoc-za-baric/",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/crveni-krst-za-pomoc-gradjanima-barica-prikupljeno-vise-od-dve-milijarde-dinara",
+"date": "2026-12-25",
+"headline": "Crveni krst: Za pomoć građanima Bariča prikupljeno više od dve milijarde dinara",
+"outlet": "glas-javnosti.rs",
+"url": "https://www.glas-javnosti.rs/vesti/drustvo/crveni-krst-za-pomoc-gradjanima-barica-prikupljeno-vise-od-dve-milijarde-dinara",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814433/crveni-krst-za-pomoc-gradanima-barica-prikupljeno-vise-od-2-1-milijarde-dinara",
+"date": "2026-12-25",
+"headline": "Црвени крст: за помоћ грађанима Барича прикупљено више од 2,1 милијарде динара",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814433/crveni-krst-za-pomoc-gradanima-barica-prikupljeno-vise-od-2-1-milijarde-dinara",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4458151-crveni-krst-srbije-podelio-impresivnu-brojku-za-pomoc-baricu-prikupljeno-210-milijardi-dinara",
+"date": "2026-12-25",
+"headline": "Crveni krst Srbije podelio impresivnu brojku: Za pomoć Bariču prikupljeno 2,10 milijardi dinara",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4458151-crveni-krst-srbije-podelio-impresivnu-brojku-za-pomoc-baricu-prikupljeno-210-milijardi-dinara",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/baric-nakon-eksplozije-batut-izdao-preporuke-zbog-moguceg-azbesta-obnova-kuca-i-dalje-traje-humanitarna-pomoc-stize-ugrozenima_1769291.html",
+"date": "2026-12-25",
+"headline": "Барич након експлозије: Батут издао препоруке због могућег азбеста, обнова кућа и даље траје, хуманитарна помоћ стиже угроженима",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/baric-nakon-eksplozije-batut-izdao-preporuke-zbog-moguceg-azbesta-obnova-kuca-i-dalje-traje-humanitarna-pomoc-stize-ugrozenima_1769291.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-25/rtv/humanitarna-pomoc-stize-u-baric-podeljeno-vise-od-12-000-paketa-mestani-pomazu-najugrozenijima/42789615",
+"date": "2026-12-25",
+"headline": "Humanitarna pomoć stiže u Barič: Podeljeno više od 12.000 paketa, meštani pomažu najugroženijima",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-25/rtv/humanitarna-pomoc-stize-u-baric-podeljeno-vise-od-12-000-paketa-mestani-pomazu-najugrozenijima/42789615",
+"withheld": false
 }
 ],
 "stage": "Unknown",
@@ -8925,9 +8981,9 @@
 "use": "Humanitarian Support",
 "valuation": null,
 "value": {
-"EUR": 16723160.38869039,
-"RSD": 1970000000.0,
-"USD": 17856997.17823187
+"EUR": 17860516.619855832,
+"RSD": 2103593786.97,
+"USD": 19125040.339171354
 },
 "valueEstimated": false,
 "verification": "Media Reported"
@@ -11306,6 +11362,14 @@
 "outlet": "Facebook group: Humanitarna grupa \"Humanitarni cirkus S.M.\" (public, shared post)",
 "url": "https://www.facebook.com/groups/612730172774933",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-25/euronews/coca-cola-sistem-u-srbiji-donira-1-5-miliona-evra-za-pomoc-baricu/42789777",
+"date": "2026-12-25",
+"headline": "Coca-Cola sistem u Srbiji donira 1,5 miliona evra za pomoć Bariču",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-25/euronews/coca-cola-sistem-u-srbiji-donira-1-5-miliona-evra-za-pomoc-baricu/42789777",
+"withheld": false
 }
 ],
 "stage": "Immediate",
@@ -12618,6 +12682,14 @@
 "headline": "Gradonačelnik Šapić ispratio sa Sajma tri porodice iz Bariča u Samački hotel GSP-a",
 "outlet": "Tanjug",
 "url": "https://www.tanjug.rs/beograd/vesti/306526/gradonacelnik-sapic-ispratio-sa-sajma-tri-porodice-iz-barica-u-samacki-hotel-gsp-a/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4458052-aleksandar-sapic-u-baricu-prvo-obracanje-gradonacelnika-beograda-posle-hapsenja-i-pustanja-na-slobodu",
+"date": "2026-12-25",
+"headline": "Uživo Aleksandar Šapić u Bariču: Prvo obraćanje gradonačelnika Beograda posle hapšenja i puštanja na slobodu - Vesti",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4458052-aleksandar-sapic-u-baricu-prvo-obracanje-gradonacelnika-beograda-posle-hapsenja-i-pustanja-na-slobodu",
 "withheld": false
 }
 ],
@@ -21222,6 +21294,14 @@
 "outlet": "Danas",
 "url": "https://www.danas.rs/dijalog/licni-stavovi/tragedija-baric-kladnicanin-solidarnost/",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.dan.co.me/crna-gora/savnicki-daci-prikupljali-pomoc-za-djecu-barica/",
+"date": "2026-12-25",
+"headline": "ДАН - Šavnički đaci prikupljali pomoć za djecu Bariča",
+"outlet": "dan.co.me",
+"url": "https://www.dan.co.me/crna-gora/savnicki-daci-prikupljali-pomoc-za-djecu-barica/",
+"withheld": false
 }
 ],
 "stage": "Unknown",
@@ -26246,20 +26326,20 @@
 },
 "red-cross-rs-383k-bam": {
 "aggregate": true,
-"amount": 550080,
+"amount": 589289,
 "approvedAt": "2026-12-17T19:46:46.147Z",
 "channel": "Mixed",
 "components": [],
 "confidence": "Medium",
 "counted": {
-"EUR": 281251.22984175594,
-"RSD": 33132913.632,
-"USD": 300601.3642636096
+"EUR": 301298.4488457195,
+"RSD": 35486630.0066,
+"USD": 322630.36456056644
 },
 "currency": "BAM",
-"date": "2026-12-24",
-"descEn": "The Red Cross of Republika Srpska has collected 550,080 KM for people in Barič so far (24 December), via SMS lines and its bank account.",
-"descSr": "Crveni krst Republike Srpske prikupio je do 24. decembra 550.080 KM za meštane Bariča, preko SMS linija i bankovnog računa.",
+"date": "2026-12-25",
+"descEn": "Citizens across Bosnia and Herzegovina have given 589,289 KM for Barič through the two humanitarian phone numbers run by the Red Cross of Republika Srpska (25 December).",
+"descSr": "Građani širom Bosne i Hercegovine dali su 589.289 KM za Barič preko dva humanitarna broja Crvenog krsta Republike Srpske (25. decembar).",
 "donationCount": null,
 "donationType": "Cash",
 "donor": "Donors to the Red Cross of Republika Srpska",
@@ -26277,7 +26357,7 @@
 "no": "KDB-0135",
 "partOf": null,
 "purpose": "Unrestricted",
-"rate": 60.2329,
+"rate": 60.2194,
 "rateApprox": false,
 "recipient": {
 "en": "Barič residents",
@@ -26390,6 +26470,14 @@
 "outlet": "tanjug.rs",
 "url": "https://www.tanjug.rs/region/drustvo/309099/crveni-krst-srpske-prikupio-vise-od-550-hiljada-km-pomoci-stanovnistvu-barica/vest",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.klix.ba/vijesti/humanitarne-akcije/za-pomoc-stanovnicima-barica-putem-humanitarnih-brojeva-u-bih-prikupljeno-589289-km/261225194",
+"date": "2026-12-25",
+"headline": "Za pomoć stanovnicima Bariča putem humanitarnih brojeva u BiH prikupljeno 589.289 KM",
+"outlet": "klix.ba",
+"url": "https://www.klix.ba/vijesti/humanitarne-akcije/za-pomoc-stanovnicima-barica-putem-humanitarnih-brojeva-u-bih-prikupljeno-589289-km/261225194",
+"withheld": false
 }
 ],
 "stage": "Immediate",
@@ -26405,9 +26493,9 @@
 "use": "Humanitarian Support",
 "valuation": null,
 "value": {
-"EUR": 281251.22984175594,
-"RSD": 33132913.632,
-"USD": 300601.3642636096
+"EUR": 301298.4488457195,
+"RSD": 35486630.0066,
+"USD": 322630.36456056644
 },
 "valueEstimated": false,
 "verification": "Media Reported"
@@ -31939,6 +32027,14 @@
 "outlet": "Dnevnik",
 "url": "https://www.dnevnik.rs/vojvodina/backa/subotica-pomaze-baricu-humanitarna-tura-kroz-grad-bozicni-bazar-kolacijada-skolama-2026-12-18",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/vojvodina/backa/upoznajte-suboticu-i-pomozite-baricu-turisticka-setnja-u-znaku-solidarnosti_1769349.html",
+"date": "2026-12-25",
+"headline": "Упознајте Суботицу и помозите Баричу: Туристичка шетња у знаку солидарности - ЈМУ Радио-телевизија Војводине",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/vojvodina/backa/upoznajte-suboticu-i-pomozite-baricu-turisticka-setnja-u-znaku-solidarnosti_1769349.html",
+"withheld": false
 }
 ],
 "stage": "Immediate",
@@ -33616,6 +33712,14 @@
 "headline": "Srbija i svet uz Barič: talas solidarnosti doneo više od 83 miliona evra pomoći",
 "outlet": "telegraf.rs",
 "url": "https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.beograd.rs/cir/beoinfo-vesti/a117020/Gradonacelnik-Sapic-obisao-Baric-Prema-dosadasnjim-procenama-strucnjaka-60-odsto-ostecenih-objekata-privremeno-ili-potpuno-neupotrebljivo.html",
+"date": "2026-12-25",
+"headline": "Градоначелник Шапић обишао Барич: Према досадашњим проценама стручњака, 60 одсто оштећених објеката привремено или потпуно неупотребљиво",
+"outlet": "beograd.rs",
+"url": "https://www.beograd.rs/cir/beoinfo-vesti/a117020/Gradonacelnik-Sapic-obisao-Baric-Prema-dosadasnjim-procenama-strucnjaka-60-odsto-ostecenih-objekata-privremeno-ili-potpuno-neupotrebljivo.html",
 "withheld": false
 }
 ],
@@ -35428,6 +35532,14 @@
 "headline": "I deca prikupljaju pomoć za Barič",
 "outlet": "Novosti",
 "url": "https://www.novosti.rs/drustvo/vesti/1681167/baric-namenska-industrija-eksplozija-tragedija-prva-iskra-prikupljanje-pomoci-humanitarna-pomoc",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814347/humanitarni-karavan-za-postradale-u-baricu",
+"date": "2026-12-25",
+"headline": "Хуманитарни караван  за пострадале у Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814347/humanitarni-karavan-za-postradale-u-baricu",
 "withheld": false
 }
 ],

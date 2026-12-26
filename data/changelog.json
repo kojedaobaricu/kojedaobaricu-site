@@ -1866,5 +1866,76 @@
    }
   ],
   "removed": []
+ },
+ {
+  "date": "2026-12-26",
+  "added": [],
+  "updated": [
+   {
+    "no": "KDB-0044",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "amount",
+     "descEn",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0090",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0135",
+    "fields": [
+     "amount",
+     "descEn",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0137",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0179",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0257",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0274",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0275",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0411",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]
