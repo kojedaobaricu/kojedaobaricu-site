@@ -1937,5 +1937,156 @@
    }
   ],
   "removed": []
+ },
+ {
+  "date": "2026-12-27",
+  "added": [
+   "KDB-0473",
+   "KDB-0474",
+   "KDB-0475",
+   "KDB-0476",
+   "KDB-0477",
+   "KDB-0478",
+   "KDB-0479",
+   "KDB-0480",
+   "KDB-0481",
+   "KDB-0482",
+   "KDB-0483",
+   "KDB-0484",
+   "KDB-0485",
+   "KDB-0486",
+   "KDB-0487",
+   "KDB-0488",
+   "KDB-0489",
+   "KDB-0490",
+   "KDB-0491",
+   "KDB-0492",
+   "KDB-0493",
+   "KDB-0494",
+   "KDB-0495",
+   "KDB-0496",
+   "KDB-0497",
+   "KDB-0498",
+   "KDB-0499",
+   "KDB-0500",
+   "KDB-0501",
+   "KDB-0502",
+   "KDB-0503",
+   "KDB-0504",
+   "KDB-0505",
+   "KDB-0506",
+   "KDB-0507",
+   "KDB-0508",
+   "KDB-0509",
+   "KDB-0510",
+   "KDB-0511",
+   "KDB-0512",
+   "KDB-0513",
+   "KDB-0514",
+   "KDB-0515",
+   "KDB-0516",
+   "KDB-0517",
+   "KDB-0518",
+   "KDB-0519",
+   "KDB-0520",
+   "KDB-0521"
+  ],
+  "updated": [
+   {
+    "no": "KDB-0001",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0090",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0114",
+    "fields": [
+     "giftStage",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0129",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0135",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0179",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0289",
+    "fields": [
+     "amount",
+     "descEn",
+     "giftStage",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0342",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0376",
+    "fields": [
+     "giftStage",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0378",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0412",
+    "fields": [
+     "amount",
+     "currency",
+     "descEn",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0440",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0453",
+    "fields": [
+     "giftStage",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0454",
+    "fields": [
+     "giftStage",
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]
