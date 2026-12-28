@@ -2088,5 +2088,24 @@
    }
   ],
   "removed": []
+ },
+ {
+  "date": "2026-12-28",
+  "added": [],
+  "updated": [
+   {
+    "no": "KDB-0505",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0519",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]
