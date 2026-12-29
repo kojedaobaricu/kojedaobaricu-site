@@ -5217,7 +5217,7 @@
   },
   "recipientType": "Domestic Association / CSO",
   "finalBeneficiaries": "People - From Specific Geography",
-  "amount": 2000000,
+  "amount": 3000000,
   "currency": "EUR",
   "valueEstimated": false,
   "donationType": "Cash",
@@ -5229,9 +5229,9 @@
   "use": "Humanitarian Support",
   "verification": "Media Reported",
   "confidence": "High",
-  "descEn": "Srbi za Srbe has collected more than €2 million (over 20,000 donors worldwide by 13 Dec) for Barič, mainly for repairing damaged houses.",
-  "descSr": "Srbi za Srbe prikupili su više od 2 miliona evra (preko 20.000 donatora do 13. decembra), uglavnom za sanaciju kuća.",
-  "date": "2026-12-16",
+  "descEn": "Srbi za Srbe has raised more than 3 million euros for Barič from almost 100,000 donors worldwide and is delivering building materials (Vreme, 27 December).",
+  "descSr": "Srbi za Srbe prikupili su više od 3 miliona evra za Barič od gotovo 100.000 darodavaca iz celog sveta i isporučuju građevinski materijal (Vreme, 27. decembar).",
+  "date": "2026-12-27",
   "units": [],
   "valuation": null,
   "aggregate": false,
@@ -5522,14 +5522,21 @@
     "date": "2026-12-23",
     "url": "https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci",
     "archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4455521-srbija-i-svet-uz-baric-talas-solidarnosti-doneo-vise-od-83-miliona-evra-pomoci"
+   },
+   {
+    "outlet": "vreme.com",
+    "headline": "Pregledano 3.774 objekata u Bariču: Skupljeno tri miliona",
+    "date": "2026-12-27",
+    "url": "https://vreme.com/drustvo/pregledano-3-774-objekata-obrenovac-baric-prikupljeno-tri-miliona-evra/",
+    "archiveUrl": "https://web.archive.org/web/2026/https://vreme.com/drustvo/pregledano-3-774-objekata-obrenovac-baric-prikupljeno-tri-miliona-evra/"
    }
   ],
-  "valueRSD": 235572000.0,
-  "countedRSD": 232904251.12,
-  "valueEUR": 2000000.0,
-  "countedEUR": 1977350.88,
-  "valueUSD": 2148599.32,
-  "countedUSD": 2124280.96
+  "valueRSD": 353337000.0,
+  "countedRSD": 350669251.12,
+  "valueEUR": 3000000.0,
+  "countedEUR": 2977350.88,
+  "valueUSD": 3212399.86,
+  "countedUSD": 3188081.49
  },
  {
   "no": "KDB-0056",
@@ -5985,7 +5992,7 @@
   },
   "recipientType": "Domestic Association / CSO",
   "finalBeneficiaries": "People - From Specific Geography",
-  "amount": 2103593786.97,
+  "amount": 2180000000,
   "currency": "RSD",
   "valueEstimated": false,
   "donationType": "Cash",
@@ -5997,9 +6004,9 @@
   "use": "Humanitarian Support",
   "verification": "Media Reported",
   "confidence": "Medium",
-  "descEn": "Balance of the Red Cross of Serbia's dedicated Barič account: 2,103,593,786.97 dinars on 25 December 2026, as reported by the Red Cross (Tanjug, Politika, Telegraf). 609 tonnes of goods and 12,801 packages have been distributed.",
-  "descSr": "Stanje namenskog računa Crvenog krsta Srbije za Barič: 2.103.593.786,97 dinara 25. decembra 2026, prema podacima Crvenog krsta (Tanjug, Politika, Telegraf). Podeljeno je 609 tona robe i 12.801 paket.",
-  "date": "2026-12-25",
+  "descEn": "Balance of the Red Cross of Serbia's dedicated Barič account: about 2.18 billion dinars on 28 December 2026 (Red Cross via Newsmax Balkans, Sputnik, Informer). From 29 December the Red Cross pays 242,840 dinars to each verified household with a damaged home in Barič, Mala Moštanica and Mislođin, at post offices.",
+  "descSr": "Stanje namenskog računa Crvenog krsta Srbije za Barič: oko 2,18 milijardi dinara 28. decembra 2026 (Crveni krst preko Newsmax Balkans, Sputnjika, Informera). Od 29. decembra Crveni krst isplaćuje po 242.840 dinara svakom proverenom domaćinstvu sa oštećenom kućom u Bariču, Maloj Moštanici i Mislođinu, preko pošte.",
+  "date": "2026-12-28",
   "units": [],
   "valuation": null,
   "aggregate": true,
@@ -6928,14 +6935,56 @@
     "date": "2026-12-25",
     "url": "https://naslovi.net/2026-12-25/rtv/humanitarna-pomoc-stize-u-baric-podeljeno-vise-od-12-000-paketa-mestani-pomazu-najugrozenijima/42789615",
     "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-25/rtv/humanitarna-pomoc-stize-u-baric-podeljeno-vise-od-12-000-paketa-mestani-pomazu-najugrozenijima/42789615"
+   },
+   {
+    "outlet": "blic.rs",
+    "headline": "Crveni krst objavio podatke: Evo koliko novca i pomoći do sada prikupljeno za Barič",
+    "date": "2026-12-27",
+    "url": "https://www.blic.rs/vesti/drustvo/crveni-krst-objavio-podatke-evo-koliko-novca-i-pomoci-do-sada-prikupljeno-za-baric/dcxrq83",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/vesti/drustvo/crveni-krst-objavio-podatke-evo-koliko-novca-i-pomoci-do-sada-prikupljeno-za-baric/dcxrq83"
+   },
+   {
+    "outlet": "rtrs.tv",
+    "headline": "Од сутра исплата хуманитарне новчане помоћи житељима Барича и околних насеља",
+    "date": "2026-12-28",
+    "url": "https://www.rtrs.tv/vijesti/vijest.php?id=672911",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.rtrs.tv/vijesti/vijest.php?id=672911"
+   },
+   {
+    "outlet": "naslovi.net",
+    "headline": "Crveni krst počinje isplatu interventne pomoći za Barič: Koliko će građani dobiti novca i na koji način",
+    "date": "2026-12-28",
+    "url": "https://naslovi.net/2026-12-28/newsmax-balkans/crveni-krst-pocinje-isplatu-interventne-pomoci-za-baric-koliko-ce-gradjani-dobiti-novca-i-na-koji-nacin/42800576",
+    "archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/newsmax-balkans/crveni-krst-pocinje-isplatu-interventne-pomoci-za-baric-koliko-ce-gradjani-dobiti-novca-i-na-koji-nacin/42800576"
+   },
+   {
+    "outlet": "sputnikportal.rs",
+    "headline": "Главаш: Данас или сутра измештање 5,5 милиона литара горива из црвене зоне у Баричу",
+    "date": "2026-12-28",
+    "url": "https://sputnikportal.rs/20261228/glavas-danas-ili-sutra-izmestanje-55-miliona-litara-goriva-iz-crvene-zone-u-baricu-1207258066.html",
+    "archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261228/glavas-danas-ili-sutra-izmestanje-55-miliona-litara-goriva-iz-crvene-zone-u-baricu-1207258066.html"
+   },
+   {
+    "outlet": "informer.rs",
+    "headline": "Crveni krst od sutra isplaćuje pomoć za Barič, Moštanicu i Mislođin",
+    "date": "2026-12-28",
+    "url": "https://informer.rs/drustvo/vesti/1182257/crveni-krst-novcana-pomoc-baric",
+    "archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1182257/crveni-krst-novcana-pomoc-baric"
+   },
+   {
+    "outlet": "srna.rs",
+    "headline": "Srna | ОД СУТРА ИСПЛАТА ХУМАНИТАРНЕ НОВЧАНЕ ПОМОЋИ ЖИТЕЉИМА БАРИЧА И ОКОЛНИХ НАСЕЉА",
+    "date": "2026-12-28",
+    "url": "https://www.srna.rs/novost/1461129/od-sutra-isplata-humanitarne-novcane-pomoci-ziteljima-barica-i-okolnih-naselja",
+    "archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1461129/od-sutra-isplata-humanitarne-novcane-pomoci-ziteljima-barica-i-okolnih-naselja"
    }
   ],
-  "valueRSD": 2103593786.97,
-  "countedRSD": 2086225883.85,
-  "valueEUR": 17860516.62,
-  "countedEUR": 17713033.9,
-  "valueUSD": 19125040.34,
-  "countedUSD": 18966437.94
+  "valueRSD": 2180000000.0,
+  "countedRSD": 2162632096.88,
+  "valueEUR": 18529757.26,
+  "countedEUR": 18382274.54,
+  "valueUSD": 19795345.19,
+  "countedUSD": 19636742.79
  },
  {
   "no": "KDB-0063",
