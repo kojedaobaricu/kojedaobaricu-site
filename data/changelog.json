@@ -2130,5 +2130,48 @@
    }
   ],
   "removed": []
+ },
+ {
+  "date": "2026-12-30",
+  "added": [],
+  "updated": [
+   {
+    "no": "KDB-0055",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0128",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0129",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0140",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0519",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]
