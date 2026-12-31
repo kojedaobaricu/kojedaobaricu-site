@@ -9871,6 +9871,22 @@
 "outlet": "naslovi.net",
 "url": "https://naslovi.net/2026-12-29/rtv/crveni-krst-srbije-pocinje-isplata-novcane-humanitarne-pomoci-gradjanima-barica-male-mostanice-i-mislodjina/42802853",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261230/humanitarna-novcana-pomoc-crvenog-krsta-isplacena-za-262-domacinstva-ostecenih-u-eksploziji-u-1207354205.html",
+"date": "2026-12-30",
+"headline": "Хуманитарна новчана помоћ Црвеног крста исплаћена за 262 домаћинства оштећених у експлозији у Баричу",
+"outlet": "sputnikportal.rs",
+"url": "https://sputnikportal.rs/20261230/humanitarna-novcana-pomoc-crvenog-krsta-isplacena-za-262-domacinstva-ostecenih-u-eksploziji-u-1207354205.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1685583/crveni-krst-srbija-praznici-radno-vreme-baric-najnovije-vesti",
+"date": "2026-12-30",
+"headline": "Radno vreme punktova Crvenog krsta za vreme praznika za pomoć Bariču",
+"outlet": "novosti.rs",
+"url": "https://www.novosti.rs/drustvo/vesti/1685583/crveni-krst-srbija-praznici-radno-vreme-baric-najnovije-vesti",
+"withheld": false
 }
 ],
 "stage": "Unknown",
@@ -33438,20 +33454,20 @@
 },
 "ssss-unions-12-5m-rsd": {
 "aggregate": false,
-"amount": 12500000,
+"amount": 17500000,
 "approvedAt": "2026-12-26T16:52:56.146Z",
 "channel": "Bank account",
 "components": [],
 "confidence": "Medium",
 "counted": {
-"EUR": 106130.9741125328,
-"RSD": 12500000.0,
-"USD": 113645.0419850243
+"EUR": 148989.29916285042,
+"RSD": 17500000.0,
+"USD": 158360.7221972867
 },
 "currency": "RSD",
-"date": "2026-12-25",
-"descEn": "The Confederation of Autonomous Trade Unions of Serbia has collected 12.5 million dinars with its member unions and foreign partners for affected union members and their families.",
-"descSr": "Savez samostalnih sindikata Srbije sa sindikatima članicama i stranim partnerima prikupio je 12,5 miliona dinara za pogođene članove i njihove porodice.",
+"date": "2026-12-30",
+"descEn": "The Confederation of Autonomous Trade Unions of Serbia has collected 17.5 million dinars with its member unions and three foreign union bodies (which gave 8,500 euros) for affected union members and their families in Barič (30 December).",
+"descSr": "Savez samostalnih sindikata Srbije prikupio je sa sindikatima članicama i tri strane sindikalne organizacije (koje su dale 8.500 evra) 17,5 miliona dinara za pogođene članove i njihove porodice u Bariču (30. decembar).",
 "donationCount": null,
 "donationType": "Cash",
 "donor": "Confederation of Autonomous Trade Unions of Serbia (SSSS), member unions and foreign union partners",
@@ -33494,6 +33510,22 @@
 "outlet": "tanjug.rs",
 "url": "https://www.tanjug.rs/ekonomija/srbija/309514/u-humanitarnoj-akciji-saveza-sindikata-za-sindikalce-iz-barica-skupljeno-125-miliona-dinara/vest",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/815687/za-porodice-iz-barica-prikupljeno-17-5-miliona-dinara",
+"date": "2026-12-30",
+"headline": "За породице из Барича прикупљено 17,5 милиона динара",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/815687/za-porodice-iz-barica-prikupljeno-17-5-miliona-dinara",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/310708/u-humanitarnoj-akciji-saveza-sindikata-za-sindikalce-iz-barica-sakupljeno-175-miliona-dinara/vest",
+"date": "2026-12-30",
+"headline": "U humanitarnoj akciji Saveza sindikata za sindikalce iz Bariča sakupljeno 17,5 miliona dinara",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/srbija/drustvo/310708/u-humanitarnoj-akciji-saveza-sindikata-za-sindikalce-iz-barica-sakupljeno-175-miliona-dinara/vest",
+"withheld": false
 }
 ],
 "stage": "Immediate",
@@ -33501,9 +33533,9 @@
 "use": "Humanitarian Support",
 "valuation": null,
 "value": {
-"EUR": 106130.9741125328,
-"RSD": 12500000.0,
-"USD": 113645.0419850243
+"EUR": 148989.29916285042,
+"RSD": 17500000.0,
+"USD": 158360.7221972867
 },
 "valueEstimated": false,
 "verification": "Media Reported"

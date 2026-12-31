@@ -2173,5 +2173,26 @@
    }
   ],
   "removed": []
+ },
+ {
+  "date": "2026-12-31",
+  "added": [],
+  "updated": [
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0514",
+    "fields": [
+     "amount",
+     "descEn",
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]
