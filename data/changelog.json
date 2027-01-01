@@ -2194,5 +2194,109 @@
    }
   ],
   "removed": []
+ },
+ {
+  "date": "2027-01-01",
+  "added": [
+   "KDB-0522",
+   "KDB-0523",
+   "KDB-0524",
+   "KDB-0525",
+   "KDB-0526",
+   "KDB-0527",
+   "KDB-0528",
+   "KDB-0529",
+   "KDB-0530",
+   "KDB-0531",
+   "KDB-0532",
+   "KDB-0533",
+   "KDB-0534",
+   "KDB-0535",
+   "KDB-0536",
+   "KDB-0537",
+   "KDB-0538",
+   "KDB-0539",
+   "KDB-0540",
+   "KDB-0541",
+   "KDB-0542",
+   "KDB-0543",
+   "KDB-0544",
+   "KDB-0545",
+   "KDB-0546",
+   "KDB-0547",
+   "KDB-0548",
+   "KDB-0549",
+   "KDB-0550",
+   "KDB-0551",
+   "KDB-0552",
+   "KDB-0553",
+   "KDB-0554",
+   "KDB-0555",
+   "KDB-0556",
+   "KDB-0557",
+   "KDB-0558",
+   "KDB-0559",
+   "KDB-0560",
+   "KDB-0561"
+  ],
+  "updated": [
+   {
+    "no": "KDB-0021",
+    "fields": [
+     "descEn",
+     "giftStage",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0060",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0062",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0171",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0184",
+    "fields": [
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0216",
+    "fields": [
+     "amount",
+     "currency",
+     "descEn",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0310",
+    "fields": [
+     "amount",
+     "descEn",
+     "giftStage",
+     "sources"
+    ]
+   },
+   {
+    "no": "KDB-0487",
+    "fields": [
+     "sources"
+    ]
+   }
+  ],
+  "removed": []
  }
 ]

@@ -4061,6 +4061,62 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"bosilegrad-bujanovac-trgoviste-citizens": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:43:37.999Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-25",
+"descEn": "Money for Barič residents was also collected in Bosilegrad, Bujanovac and Trgovište (Politika, 25 December).",
+"descSr": "Novac za meštane Bariča prikupljan je i u Bosilegradu, Bujanovcu i Trgovištu (Politika, 25. decembar).",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Citizens of Bosilegrad, Bujanovac and Trgovište",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Građani Bosilegrada, Bujanovca i Trgovišta",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "bosilegrad-bujanovac-trgoviste-citizens",
+"inKind": "",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0528",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/sr/clanak/814347/humanitarni-karavan-za-postradale-u-baricu",
+"date": "2026-12-25",
+"headline": "Humanitarni karavan za postradale u Bariču",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/sr/clanak/814347/humanitarni-karavan-za-postradale-u-baricu",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "bozicna-akcija-concert-kud": {
 "aggregate": false,
 "amount": null,
@@ -4965,6 +5021,151 @@
 "stage": "Immediate",
 "units": [],
 "use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"cacak-tanasko-rajic-school-595630-rsd": {
+"aggregate": false,
+"amount": 595630,
+"approvedAt": "2027-01-01T00:43:12.998Z",
+"channel": "Bank account",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 5070.9997863067765,
+"RSD": 595630.0,
+"USD": 5389.96554070685
+},
+"currency": "RSD",
+"date": "2026-12-30",
+"descEn": "The 'Tanasko Rajić' primary school community in Čačak paid 595,630 dinars into the Red Cross of Serbia account for Barič families.",
+"descSr": "Zajednica OŠ „Tanasko Rajić“ u Čačku uplatila je 595.630 dinara na račun Crvenog krsta Srbije za porodice iz Bariča.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Pupils, parents and staff of OŠ 'Tanasko Rajić', Čačak",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Učenici, roditelji i zaposleni OŠ „Tanasko Rajić“, Čačak",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "cacak-tanasko-rajic-school-595630-rsd",
+"inKind": "",
+"insideAggregate": "KDB-0062",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0551",
+"partOf": "donors-to-the-red-cross-of-serbia-mixed--rsd",
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Red Cross of Serbia – Barič account",
+"sr": "Crveni krst Srbije – račun za Barič"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://glaszapadnesrbije.rs/62b00a14-0c86-483f-bb5c-410c19575465/IZ-%C4%8CA%C4%8CANSKE-%C5%A0KOLE-TANASKO-RAJI%C4%86-STI%C5%BDE-LEKCIJA-IZ-HUMANOSTI--ZA-PORODICE-IZ-BARI%C4%8CA-PRIKUPLJENO-GOTOVO-600.000-DINARA",
+"date": "2026-12-30",
+"headline": "IZ ČAČANSKE ŠKOLE „TANASKO RAJIĆ\" STIŽE LEKCIJA IZ HUMANOSTI – ZA PORODICE IZ BARIČA PRIKUPLJENO GOTOVO 600.000 DINARA",
+"outlet": "glaszapadnesrbije.rs",
+"url": "https://glaszapadnesrbije.rs/62b00a14-0c86-483f-bb5c-410c19575465/IZ-%C4%8CA%C4%8CANSKE-%C5%A0KOLE-TANASKO-RAJI%C4%86-STI%C5%BDE-LEKCIJA-IZ-HUMANOSTI--ZA-PORODICE-IZ-BARI%C4%8CA-PRIKUPLJENO-GOTOVO-600.000-DINARA",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.b92.net/lokal/cacak/drustvo/297909/veliko-srce-cacanskih-osnovaca-za-ugrozene-u-baricu-prikupili-gotovo-600000-dinara/vest",
+"date": "2026-12-30",
+"headline": "Veliko srce čačanskih osnovaca: Za ugrožene u Bariču prikupili gotovo 600.000 dinara",
+"outlet": "b92.net",
+"url": "https://www.b92.net/lokal/cacak/drustvo/297909/veliko-srce-cacanskih-osnovaca-za-ugrozene-u-baricu-prikupili-gotovo-600000-dinara/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.b92.net/svi-komentari/297909",
+"date": "2026-12-30",
+"headline": "Svi komentari -  Veliko srce čačanskih osnovaca: Za ugrožene u Bariču prikupili gotovo 600.000 dinara",
+"outlet": "b92.net",
+"url": "https://www.b92.net/svi-komentari/297909",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 5070.9997863067765,
+"RSD": 595630.0,
+"USD": 5389.96554070685
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"cacak-tanasko-rajic-school-goods": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:41:06.173Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-30",
+"descEn": "The 'Tanasko Rajić' school community in Čačak handed about four tonnes of clothing and supplies to the Red Cross for Barič.",
+"descSr": "Zajednica OŠ „Tanasko Rajić“ u Čačku predala je Crvenom krstu oko četiri tone odeće i potrepština za Barič.",
+"donationCount": null,
+"donationType": "In Kind - Goods or Materials",
+"donor": "Pupils, parents and staff of OŠ 'Tanasko Rajić', Čačak",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Učenici, roditelji i zaposleni OŠ „Tanasko Rajić“, Čačak",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "cacak-tanasko-rajic-school-goods",
+"inKind": "About four tonnes of clothing and supplies",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0552",
+"partOf": null,
+"purpose": "Mixed",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Red Cross of Serbia – Barič account",
+"sr": "Crveni krst Srbije – račun za Barič"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://glaszapadnesrbije.rs/62b00a14-0c86-483f-bb5c-410c19575465/IZ-%C4%8CA%C4%8CANSKE-%C5%A0KOLE-TANASKO-RAJI%C4%86-STI%C5%BDE-LEKCIJA-IZ-HUMANOSTI--ZA-PORODICE-IZ-BARI%C4%8CA-PRIKUPLJENO-GOTOVO-600.000-DINARA",
+"date": "2026-12-30",
+"headline": "IZ ČAČANSKE ŠKOLE „TANASKO RAJIĆ\" STIŽE LEKCIJA IZ HUMANOSTI – ZA PORODICE IZ BARIČA PRIKUPLJENO GOTOVO 600.000 DINARA",
+"outlet": "glaszapadnesrbije.rs",
+"url": "https://glaszapadnesrbije.rs/62b00a14-0c86-483f-bb5c-410c19575465/IZ-%C4%8CA%C4%8CANSKE-%C5%A0KOLE-TANASKO-RAJI%C4%86-STI%C5%BDE-LEKCIJA-IZ-HUMANOSTI--ZA-PORODICE-IZ-BARI%C4%8CA-PRIKUPLJENO-GOTOVO-600.000-DINARA",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.b92.net/lokal/cacak/drustvo/297909/veliko-srce-cacanskih-osnovaca-za-ugrozene-u-baricu-prikupili-gotovo-600000-dinara/vest",
+"date": "2026-12-30",
+"headline": "Veliko srce čačanskih osnovaca: Za ugrožene u Bariču prikupili gotovo 600.000 dinara",
+"outlet": "b92.net",
+"url": "https://www.b92.net/lokal/cacak/drustvo/297909/veliko-srce-cacanskih-osnovaca-za-ugrozene-u-baricu-prikupili-gotovo-600000-dinara/vest",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Supplies / Consumables",
 "valuation": null,
 "value": null,
 "valueEstimated": false,
@@ -6136,6 +6337,30 @@
 "headline": "Solidarnost sa porodicama pogođenim nedavnom tragedijom u fabrici \"Prva iskra\" ne posustaje",
 "outlet": "Novosti",
 "url": "https://www.novosti.rs/drustvo/vesti/1681524/pomoc-baricu-stize-svih-strana-solidarnost-porodicama-pogodjenim-nedavnom-tragedijom-fabrici-prva-iskra-posustaje",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/815961/sredstva-namenjena-za-praznicne-manifestacije-gradovi-preusmerili-za-pomoc-baricu",
+"date": "2026-12-31",
+"headline": "Средства намењена за празничне манифестације градови преусмерили за помоћ Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/815961/sredstva-namenjena-za-praznicne-manifestacije-gradovi-preusmerili-za-pomoc-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/311060/sredstva-namenjena-za-praznicne-manifestacije-mnoga-mesta-preusmerila-za-pomoc-baricu/vest",
+"date": "2026-12-31",
+"headline": "Sredstva namenjena za praznične manifestacije mnoga mesta preusmerila za pomoć Bariču",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/srbija/drustvo/311060/sredstva-namenjena-za-praznicne-manifestacije-mnoga-mesta-preusmerila-za-pomoc-baricu/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4461506-soliodarnost-na-delu-sredstva-namenjena-za-praznicne-manifestacije-mnoga-mesta-preusmerila-za-pomoc-baricu",
+"date": "2026-12-31",
+"headline": "Soliodarnost na delu: Sredstva namenjena za praznične manifestacije mnoga mesta preusmerila za pomoć Bariču",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4461506-soliodarnost-na-delu-sredstva-namenjena-za-praznicne-manifestacije-mnoga-mesta-preusmerila-za-pomoc-baricu",
 "withheld": false
 }
 ],
@@ -8721,19 +8946,20 @@
 "KDB-0447",
 "KDB-0448",
 "KDB-0464",
-"KDB-0466"
+"KDB-0466",
+"KDB-0551"
 ],
 "confidence": "Medium",
 "counted": {
-"EUR": 18382274.537002623,
-"RSD": 2162632096.878,
-"USD": 19636742.789983213
+"EUR": 18377203.537216317,
+"RSD": 2162036466.878,
+"USD": 19631352.824442506
 },
 "currency": "RSD",
 "date": "2026-12-28",
 "descEn": "Balance of the Red Cross of Serbia's dedicated Barič account: about 2.18 billion dinars on 28 December 2026 (Red Cross via Newsmax Balkans, Sputnik, Informer). From 29 December the Red Cross pays 242,840 dinars to each verified household with a damaged home in Barič, Mala Moštanica and Mislođin, at post offices.",
 "descSr": "Stanje namenskog računa Crvenog krsta Srbije za Barič: oko 2,18 milijardi dinara 28. decembra 2026 (Crveni krst preko Newsmax Balkans, Sputnjika, Informera). Od 29. decembra Crveni krst isplaćuje po 242.840 dinara svakom proverenom domaćinstvu sa oštećenom kućom u Bariču, Maloj Moštanici i Mislođinu, preko pošte.",
-"donationCount": null,
+"donationCount": 207000,
 "donationType": "Cash",
 "donor": "Donors to the Red Cross of Serbia (mixed: citizens and companies)",
 "donorCount": null,
@@ -9886,6 +10112,46 @@
 "headline": "Radno vreme punktova Crvenog krsta za vreme praznika za pomoć Bariču",
 "outlet": "novosti.rs",
 "url": "https://www.novosti.rs/drustvo/vesti/1685583/crveni-krst-srbija-praznici-radno-vreme-baric-najnovije-vesti",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/vesti/drustvo/vise-od-207000-uplata-za-gradjane-barica-preko-crvenog-krsta-srbije/hxj801c",
+"date": "2026-12-31",
+"headline": "Više od 207.000 uplata za građane Bariča preko Crvenog krsta Srbije",
+"outlet": "blic.rs",
+"url": "https://www.blic.rs/vesti/drustvo/vise-od-207000-uplata-za-gradjane-barica-preko-crvenog-krsta-srbije/hxj801c",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://studiob.rs/hvala-darodavcima-vise-od-207-000-uplata-darodavaca/",
+"date": "2026-12-31",
+"headline": "Crveni krst: Darodavci realizovali više od 207.000 uplata za građane Bariča",
+"outlet": "studiob.rs",
+"url": "https://studiob.rs/hvala-darodavcima-vise-od-207-000-uplata-darodavaca/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-31/mondo/najveci-humanitarni-podvig-u-2026-godini-vise-od-207-000-donatorskih-uplata-za-pomoc-gradjanima-barica/42812979",
+"date": "2026-12-31",
+"headline": "Najveći humanitarni podvig u 2026. godini: Više od 207.000 donatorskih uplata za pomoć građanima Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-31/mondo/najveci-humanitarni-podvig-u-2026-godini-vise-od-207-000-donatorskih-uplata-za-pomoc-gradjanima-barica/42812979",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261231/crveni-krst-darodavci-realizovali-vise-od-207000-uplata-za-gradjane-barica-1207394590.html",
+"date": "2026-12-31",
+"headline": "Црвени крст: Дародавци реализовали више од 207.000 уплата за грађане Барича",
+"outlet": "sputnikportal.rs",
+"url": "https://sputnikportal.rs/20261231/crveni-krst-darodavci-realizovali-vise-od-207000-uplata-za-gradjane-barica-1207394590.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/815884/preko-crvenog-krsta-realizovano-vise-od-207-000-uplata-za-pomoc-gradanima-barica",
+"date": "2026-12-31",
+"headline": "Преко Црвеног крста реализовано више од 207.000 уплата за помоћ грађанима Барича",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/815884/preko-crvenog-krsta-realizovano-vise-od-207-000-uplata-za-pomoc-gradanima-barica",
 "withheld": false
 }
 ],
@@ -16738,6 +17004,102 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"korak-za-baric-walk-nis-700k-rsd": {
+"aggregate": false,
+"amount": 700000,
+"approvedAt": "2027-01-01T00:38:41.376Z",
+"channel": "Mixed",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 5943.334550301836,
+"RSD": 700000.0,
+"USD": 6364.122351161361
+},
+"currency": "RSD",
+"date": "2026-12-27",
+"descEn": "Nikolaj Suharijevič, a Belarusian living in Niš, walked for eight days from Niš to Barič while livestreaming and collected about 700,000 dinars through Milenijalci za Srbiju for house repairs and food.",
+"descSr": "Nikolaj Suharijevič, Belorus koji živi u Nišu, osam dana je pešačio od Niša do Bariča uz prenos uživo i preko Milenijalci za Srbiju prikupio oko 700.000 dinara za popravku kuća i hranu.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Donors to 'Korak za Barič', the walk from Niš to Barič by Nikolaj Suharijevič (a Belarusian living in Niš), via Milenijalci za Srbiju",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Darodavci akcije „Korak za Barič“, pešačenja Nikolaja Suharijeviča (Belorus koji živi u Nišu) od Niša do Bariča, preko Milenijalci za Srbiju",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "korak-za-baric-walk-nis-700k-rsd",
+"inKind": "",
+"instance": "Event - sports event",
+"isFamily": false,
+"no": "KDB-0531",
+"partOf": null,
+"purpose": "Housing",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Milenijalci za Srbiju (for Barič residents)",
+"sr": "Milenijalci za Srbiju (za meštane Bariča)"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/309848/belorus-osam-dana-pesacio-do-barica-i-sakupio-700000-dinara-humanitarne-pomoci/vest",
+"date": "2026-12-27",
+"headline": "Belorus osam dana pešačio do Bariča i sakupio 700.000 dinara humanitarne pomoći",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/srbija/drustvo/309848/belorus-osam-dana-pesacio-do-barica-i-sakupio-700000-dinara-humanitarne-pomoci/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814983/belorus-pesacio-osam-dana-od-nisa-do-barica-i-prikupio-700-000-dinara-pomoci",
+"date": "2026-12-27",
+"headline": "Белорус пешачио осам дана од Ниша до Барича и прикупио 700.000 динара помоћи",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814983/belorus-pesacio-osam-dana-od-nisa-do-barica-i-prikupio-700-000-dinara-pomoci",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/vesti/drustvo/humanitarna-misija-iz-nisa-do-barica-700000-dinara-za-obnovu-kuca/8qtdl9p",
+"date": "2026-12-27",
+"headline": "Humanitarna misija iz Niša do Bariča: 700.000 dinara za obnovu kuća",
+"outlet": "blic.rs",
+"url": "https://www.blic.rs/vesti/drustvo/humanitarna-misija-iz-nisa-do-barica-700000-dinara-za-obnovu-kuca/8qtdl9p",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/belorus-osam-dana-pesacio-do-barica-i-sakupio-700.000-dinara-humanitarne-pomoci_1769884.html",
+"date": "2026-12-27",
+"headline": "Белорус осам дана пешачио до Барича и сакупио 700.000 динара хуманитарне помоћи",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/belorus-osam-dana-pesacio-do-barica-i-sakupio-700.000-dinara-humanitarne-pomoci_1769884.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261227/belorus-pesacio-osam-dana-od-nisa-do-barica-za-ugrozene-prikupio-700000-dinara-1207236710.html",
+"date": "2026-12-27",
+"headline": "Белорус пешачио осам дана од Ниша до Барича: За угрожене прикупио 700.000 динара",
+"outlet": "sputnikportal.rs",
+"url": "https://sputnikportal.rs/20261227/belorus-pesacio-osam-dana-od-nisa-do-barica-za-ugrozene-prikupio-700000-dinara-1207236710.html",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 5943.334550301836,
+"RSD": 700000.0,
+"USD": 6364.122351161361
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "kosovska-mitrovica-provisional-1m-rsd": {
 "aggregate": false,
 "amount": 1000000,
@@ -17168,6 +17530,22 @@
 "headline": "I deca prikupljaju pomoć za Barič",
 "outlet": "Novosti",
 "url": "https://www.novosti.rs/drustvo/vesti/1681167/baric-namenska-industrija-eksplozija-tragedija-prva-iskra-prikupljanje-pomoci-humanitarna-pomoc",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/815961/sredstva-namenjena-za-praznicne-manifestacije-gradovi-preusmerili-za-pomoc-baricu",
+"date": "2026-12-31",
+"headline": "Средства намењена за празничне манифестације градови преусмерили за помоћ Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/815961/sredstva-namenjena-za-praznicne-manifestacije-gradovi-preusmerili-za-pomoc-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4461506-soliodarnost-na-delu-sredstva-namenjena-za-praznicne-manifestacije-mnoga-mesta-preusmerila-za-pomoc-baricu",
+"date": "2026-12-31",
+"headline": "Soliodarnost na delu: Sredstva namenjena za praznične manifestacije mnoga mesta preusmerila za pomoć Bariču",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4461506-soliodarnost-na-delu-sredstva-namenjena-za-praznicne-manifestacije-mnoga-mesta-preusmerila-za-pomoc-baricu",
 "withheld": false
 }
 ],
@@ -17645,6 +18023,166 @@
 "use": "Humanitarian Support",
 "valuation": null,
 "value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"krofne-iz-bloka-dobrljin-1390-bam": {
+"aggregate": false,
+"amount": 1390,
+"approvedAt": "2027-01-01T00:39:59.882Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 710.695166370915,
+"RSD": 83704.966,
+"USD": 761.0123500340026
+},
+"currency": "BAM",
+"date": "2026-12-27",
+"descEn": "A 'Krofne iz bloka' sale by Srbi za Srbe in the churchyard of St Nicholas in Dobrljin on 27 December raised almost 1,390 KM for Barič; a local bakery donated the pastries.",
+"descSr": "Akcija „Krofne iz bloka“ udruženja Srbi za Srbe u porti hrama Svetog Nikole u Dobrljinu 27. decembra prikupila je gotovo 1.390 KM za Barič; lokalna pekara donirala je krofne.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Worshippers at the Church of St Nicholas, Dobrljin (Novi Grad), 'Krofne iz bloka' sale by Srbi za Srbe, with pastries from Savaneli bakery",
+"donorCount": null,
+"donorCountry": "Bosnia and Herzegovina",
+"donorIndustry": null,
+"donorSr": "Vernici hrama Svetog Nikole u Dobrljinu (Novi Grad), akcija „Krofne iz bloka“ udruženja Srbi za Srbe, uz krofne pekare Savaneli",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "krofne-iz-bloka-dobrljin-1390-bam",
+"inKind": "",
+"instance": "Event - other",
+"isFamily": false,
+"no": "KDB-0530",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 60.2194,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents (via Srbi za Srbe)",
+"sr": "Meštani Bariča (preko Srbi za Srbe)"
+},
+"recipientType": "Foreign Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1460802/za-baric-prikupljeno-gotovo-1.390-km",
+"date": "2026-12-27",
+"headline": "Srna | ЗА БАРИЧ ПРИКУПЉЕНО ГОТОВО 1.390 КМ",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1460802/za-baric-prikupljeno-gotovo-1.390-km",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 710.695166370915,
+"RSD": 83704.966,
+"USD": 761.0123500340026
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"krofne-iz-bloka-sarajevo-17170-bam": {
+"aggregate": false,
+"amount": 17170,
+"approvedAt": "2027-01-01T00:37:56.802Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 8778.874824883893,
+"RSD": 1033967.098,
+"USD": 9400.418741067499
+},
+"currency": "BAM",
+"date": "2026-12-27",
+"descEn": "A 'Krofne iz bloka' pastry sale by Srbi za Srbe at nine Orthodox churches in Sarajevo and Istočno Sarajevo raised about 17,170 KM for Barič residents.",
+"descSr": "Humanitarna prodaja krofni „Krofne iz bloka“ udruženja Srbi za Srbe kod devet pravoslavnih hramova u Sarajevu i Istočnom Sarajevu prikupila je oko 17.170 KM za meštane Bariča.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Buyers at the 'Krofne iz bloka' charity sale at churches in Sarajevo and Istočno Sarajevo (organised by Srbi za Srbe)",
+"donorCount": null,
+"donorCountry": "Bosnia and Herzegovina",
+"donorIndustry": null,
+"donorSr": "Kupci na humanitarnoj akciji „Krofne iz bloka“ kod hramova u Sarajevu i Istočnom Sarajevu (organizator Srbi za Srbe)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "krofne-iz-bloka-sarajevo-17170-bam",
+"inKind": "",
+"instance": "Event - other",
+"isFamily": false,
+"no": "KDB-0529",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 60.2194,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents (via Srbi za Srbe)",
+"sr": "Meštani Bariča (preko Srbi za Srbe)"
+},
+"recipientType": "Foreign Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/lat/novosti/drustvo/u-humanitarnoj-akciji-krofne-iz-bloka-prikupljeno-oko-17170-km-za-baric/668709",
+"date": "2026-12-27",
+"headline": "U humanitarnoj akciji \"Krofne iz bloka\" prikupljeno oko 17.170 km za Barič",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/lat/novosti/drustvo/u-humanitarnoj-akciji-krofne-iz-bloka-prikupljeno-oko-17170-km-za-baric/668709",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/region/drustvo/309880/u-humanitarnoj-akciji-u-istocnom-sarajevu-i-sarajevu-prikupljeno-17000-km-za-baric/vest",
+"date": "2026-12-27",
+"headline": "U humanitarnoj akciji u Istočnom Sarajevu i Sarajevu prikupljeno 17.000 KM za Barič",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/region/drustvo/309880/u-humanitarnoj-akciji-u-istocnom-sarajevu-i-sarajevu-prikupljeno-17000-km-za-baric/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/815026/humanitarna-akcija-u-istocnom-sarajevu-i-sarajevu-prikupljeno-17-000-km-za-baric",
+"date": "2026-12-27",
+"headline": "Хуманитарна акција у Источном Сарајеву и Сарајеву, прикупљено 17.000 КМ за Барич",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/815026/humanitarna-akcija-u-istocnom-sarajevu-i-sarajevu-prikupljeno-17-000-km-za-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/drustvo/u-humanitarnoj-akciji-krofne-iz-bloka-prikupljeno-oko-17170-km-za-baric/668709",
+"date": "2026-12-27",
+"headline": "У хуманитарној акцији \"Крофне из блока\" прикупљено око 17.170 км за Барич",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/cir/novosti/drustvo/u-humanitarnoj-akciji-krofne-iz-bloka-prikupljeno-oko-17170-km-za-baric/668709",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/sr/clanak/815026/humanitarna-akcija-u-istocnom-sarajevu-i-sarajevu-prikupljeno-17-000-km-za-baric",
+"date": "2026-12-27",
+"headline": "Humanitarna akcija u Istočnom Sarajevu i Sarajevu, prikupljeno 17.000 KM za Barič",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/sr/clanak/815026/humanitarna-akcija-u-istocnom-sarajevu-i-sarajevu-prikupljeno-17-000-km-za-baric",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 8778.874824883893,
+"RSD": 1033967.098,
+"USD": 9400.418741067499
+},
 "valueEstimated": false,
 "verification": "Media Reported"
 },
@@ -21047,19 +21585,19 @@
 "mitropolija-crnogorsko-primorska-serbian-eur": {
 "aggregate": false,
 "amount": 50000,
-"approvedAt": "2026-12-17T02:24:31.132Z",
+"approvedAt": "2027-01-01T00:35:42.507Z",
 "channel": null,
 "components": [],
 "confidence": "High",
 "counted": {
 "EUR": 50000.0,
-"RSD": 5887375.0,
-"USD": 53905.0024904411
+"RSD": 5888950.0,
+"USD": 53539.997599816714
 },
 "currency": "EUR",
-"date": "2026-12-14",
-"descEn": "The Metropolitanate announced €50,000.",
-"descSr": "Mitropolija je najavila 50.000 evra.",
+"date": "2026-12-26",
+"descEn": "The Metropolitanate of Montenegro and the Littoral paid 50,000 euros into the account of the Archbishopric of Belgrade-Karlovci charity for Barič families (SPC statement, 26 December).",
+"descSr": "Mitropolija crnogorsko-primorska uplatila je 50.000 evra na račun dobrotvorne ustanove Arhiepiskopije beogradsko-karlovačke za porodice iz Bariča (saopštenje SPC, 26. decembar).",
 "donationCount": null,
 "donationType": "Cash",
 "donor": "Mitropolija crnogorsko-primorska (Serbian Orthodox Church in Montenegro)",
@@ -21069,15 +21607,16 @@
 "donorSr": "Mitropolija crnogorsko-primorska (SPC u Crnoj Gori)",
 "donorType": "Religious Entity",
 "finalBeneficiaries": "People - From Specific Geography",
-"giftStage": "Pledged",
+"giftStage": "Given",
 "id": "mitropolija-crnogorsko-primorska-serbian-eur",
 "inKind": "",
+"insideAggregate": "KDB-0216",
 "instance": "Direct donation",
 "isFamily": false,
 "no": "KDB-0021",
-"partOf": null,
+"partOf": "spc-baric-appeal-donors",
 "purpose": "Unrestricted",
-"rate": 117.7475,
+"rate": 117.779,
 "rateApprox": false,
 "recipient": {
 "en": "People affected in Barič",
@@ -21230,6 +21769,118 @@
 "outlet": "Informer",
 "url": "https://informer.rs/dzet-set/estrada/1179459/dragana-mirkovci-baric-donacija",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"date": "2026-12-26",
+"headline": "U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"date": "2026-12-26",
+"headline": "SPC: U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič: Podela pomoći počinje sledeće nedelje",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"date": "2026-12-26",
+"headline": "SPC skuplja pomoć za Barič - Informer.rs",
+"outlet": "informer.rs",
+"url": "https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/309587/spc-uz-blagoslov-patrijarha-porfirija-prikupila-novcanu-pomoc-za-postradale-u-baricu/vest",
+"date": "2026-12-26",
+"headline": "SPC, uz blagoslov patrijarha Porfirija, prikupila novčanu pomoć za postradale u Bariču",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/srbija/drustvo/309587/spc-uz-blagoslov-patrijarha-porfirija-prikupila-novcanu-pomoc-za-postradale-u-baricu/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Епархије СПЦ прикупиле десетине милиона динара и више од 130.000 евра за пострадале у Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"date": "2026-12-26",
+"headline": "SPC, uz blagoslov patrijarha Porfirija,prikupila novčanu pomoć za postradale u Bariču",
+"outlet": "novosti.rs",
+"url": "https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Srna | ЕПАРХИЈЕ ДО САДА ПРИКУПИЛЕ ОКО 600.000 ЕВРА ЗА СТРАДАЛЕ У БАРИЧУ",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"date": "2026-12-26",
+"headline": "Српска православна црква прикупила новчану помоћ за пострадале у Баричу - ЈМУ Радио-телевизија Војводине",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara pomoći za stanovnike postradale u katastrofi u Bariču",
+"outlet": "glas-javnosti.rs",
+"url": "https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"date": "2026-12-26",
+"headline": "СПЦ прикупила више од милион КМ за помоћ пострадалима у Баричу",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/snm/spc-prikuplja-novcanu-pomoc-za-postradale-u-baricu/42792295",
+"date": "2026-12-26",
+"headline": "SPC prikuplja novčanu pomoć za postradale u Bariču",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/snm/spc-prikuplja-novcanu-pomoc-za-postradale-u-baricu/42792295",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara za ugrožene porodice iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič",
+"outlet": "kurir.rs",
+"url": "https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"withheld": false
 }
 ],
 "stage": "Unknown",
@@ -21238,8 +21889,8 @@
 "valuation": null,
 "value": {
 "EUR": 50000.0,
-"RSD": 5887375.0,
-"USD": 53905.0024904411
+"RSD": 5888950.0,
+"USD": 53539.997599816714
 },
 "valueEstimated": false,
 "verification": "Media Reported"
@@ -21842,6 +22493,151 @@
 "RSD": 5887375.0,
 "USD": 53905.0024904411
 },
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"mount-athos-holy-community-30k-eur": {
+"aggregate": false,
+"amount": 30000,
+"approvedAt": "2027-01-01T00:37:33.069Z",
+"channel": null,
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 30000.0,
+"RSD": 3523743.0,
+"USD": 31886.999218150493
+},
+"currency": "EUR",
+"date": "2026-12-30",
+"descEn": "The Holy Community of Mount Athos set aside 30,000 euros for people affected in Barič, announced in a letter to Patriarch Porfirije (SPC information service, 30 December).",
+"descSr": "Sveštena opština Svete Gore izdvojila je 30.000 evra za pogođeno stanovništvo Bariča, kako je saopšteno u pismu patrijarhu Porfiriju (Informativna služba SPC, 30. decembar).",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Holy Community of Mount Athos (abbots of the Athos monasteries)",
+"donorCount": null,
+"donorCountry": "Greece",
+"donorIndustry": null,
+"donorSr": "Sveštena opština Svete Gore (igumani svetogorskih manastira)",
+"donorType": "Religious Entity",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "mount-athos-holy-community-30k-eur",
+"inKind": "",
+"instance": "Direct donation",
+"isFamily": false,
+"no": "KDB-0550",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 117.4581,
+"rateApprox": false,
+"recipient": {
+"en": "Serbian Orthodox Church (Patriarch Porfirije), aid for Barič",
+"sr": "Srpska pravoslavna crkva (patrijarh Porfirije), pomoć za Barič"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/svet/drustvo/310643/sveta-gora-izdvojila-30000-evra-za-pomoc-stanovnistvu-u-baricu/vest",
+"date": "2026-12-30",
+"headline": "Sveta Gora izdvojila 30.000 evra za pomoć stanovništvu u Bariču",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/svet/drustvo/310643/sveta-gora-izdvojila-30000-evra-za-pomoc-stanovnistvu-u-baricu/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/sveta-gora-donirala-30-000-evra-za-ugrozeno-stanovnistvo-barica/",
+"date": "2026-12-30",
+"headline": "Sveta Gora donirala 30.000 evra za ugroženo stanovništvo Bariča",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/sveta-gora-donirala-30-000-evra-za-ugrozeno-stanovnistvo-barica/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1461721/svetogorski-manastiri-donirali-30.000-evra-pomoci-za-baric",
+"date": "2026-12-30",
+"headline": "Srna | СВЕТОГОРСКИ МАНАСТИРИ ДОНИРАЛИ 30.000 ЕВРА ПОМОЋИ ЗА БАРИЧ",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1461721/svetogorski-manastiri-donirali-30.000-evra-pomoci-za-baric",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 30000.0,
+"RSD": 3523743.0,
+"USD": 31886.999218150493
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"mozzart-fondacija-teleton": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:41:18.452Z",
+"channel": null,
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-29",
+"descEn": "Mozzart Fondacija gave to the RTS Teleton for Barič on 29 December as its largest donor; amount not reported.",
+"descSr": "Mozzart Fondacija je doniraoa RTS Teletonu za Barič 29. decembra kao najveći donator; iznos nije objavljen.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Mozzart Fondacija",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": "Other",
+"donorSr": "Mozzart Fondacija",
+"donorType": "Corporate Foundation",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "mozzart-fondacija-teleton",
+"inKind": "",
+"insideAggregate": "KDB-0546",
+"instance": "Event - concert / production",
+"isFamily": false,
+"no": "KDB-0547",
+"partOf": "rts-teleton-baric-29-dec",
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Government of Serbia dedicated Barič account (Treasury), via the RTS Teleton",
+"sr": "Namenski račun Vlade Srbije za Barič (Uprava za trezor), preko RTS Teletona"
+},
+"recipientType": "Local / National Government",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6118535/teleton-za-baric-veliko-interesovanje.html",
+"date": "2026-12-30",
+"headline": "Велико срце за Барич: Хиљаде грађана позивима и СМС порукама  подржале хуманитарну акцију РТС-а",
+"outlet": "rts.rs",
+"url": "https://www.rts.rs/vesti/drustvo/6118535/teleton-za-baric-veliko-interesovanje.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/rts-hiljade-gradjana-pozivima-i-sms-porukama-podrzale-humanitarnu-akciju-teleton-za-baric/",
+"date": "2026-12-30",
+"headline": "RTS: Hiljade građana pozivima i SMS porukama podržale humanitarnu akciju \"Teleton za Barič\"",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/rts-hiljade-gradjana-pozivima-i-sms-porukama-podrzale-humanitarnu-akciju-teleton-za-baric/",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
 "valueEstimated": false,
 "verification": "Media Reported"
 },
@@ -24378,6 +25174,71 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"nikona-invest-teleton": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:41:26.670Z",
+"channel": null,
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-29",
+"descEn": "Nikona Invest gave to the RTS Teleton for Barič on 29 December; amount not reported.",
+"descSr": "Nikona Invest je donirao RTS Teletonu za Barič 29. decembra; iznos nije objavljen.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Nikona Invest",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": "Unknown",
+"donorSr": "Nikona Invest",
+"donorType": "Corporate",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "nikona-invest-teleton",
+"inKind": "",
+"insideAggregate": "KDB-0546",
+"instance": "Event - concert / production",
+"isFamily": false,
+"no": "KDB-0549",
+"partOf": "rts-teleton-baric-29-dec",
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Government of Serbia dedicated Barič account (Treasury), via the RTS Teleton",
+"sr": "Namenski račun Vlade Srbije za Barič (Uprava za trezor), preko RTS Teletona"
+},
+"recipientType": "Local / National Government",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6118535/teleton-za-baric-veliko-interesovanje.html",
+"date": "2026-12-30",
+"headline": "Велико срце за Барич: Хиљаде грађана позивима и СМС порукама  подржале хуманитарну акцију РТС-а",
+"outlet": "rts.rs",
+"url": "https://www.rts.rs/vesti/drustvo/6118535/teleton-za-baric-veliko-interesovanje.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/rts-hiljade-gradjana-pozivima-i-sms-porukama-podrzale-humanitarnu-akciju-teleton-za-baric/",
+"date": "2026-12-30",
+"headline": "RTS: Hiljade građana pozivima i SMS porukama podržale humanitarnu akciju \"Teleton za Barič\"",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/rts-hiljade-gradjana-pozivima-i-sms-porukama-podrzale-humanitarnu-akciju-teleton-za-baric/",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "niksic-100k-eur": {
 "aggregate": false,
 "amount": 100000,
@@ -25030,6 +25891,62 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"nova-varos-kliza-za-baric": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:41:41.066Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-31",
+"descEn": "Nova Varoš cancelled its New Year celebration and opened an ice rink on 31 December; all ticket and skate-rental revenue goes to help Barič residents.",
+"descSr": "Nova Varoš je otkazala doček i 31. decembra otvorila klizalište; sav prihod od ulaznica i iznajmljivanja klizaljki ide za pomoć meštanima Bariča.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Skaters at the 'Nova Varoš kliza za Barič' ice rink (Municipality of Nova Varoš and Tourist Organisation Zlatar)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Posetioci klizališta „Nova Varoš kliza za Barič“ (opština Nova Varoš i Turistička organizacija Zlatar)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "nova-varos-kliza-za-baric",
+"inKind": "",
+"instance": "Event - sports event",
+"isFamily": false,
+"no": "KDB-0558",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4461236-nova-varos-otkazala-docek-ali-otvara-klizaliste-sav-prihod-ide-za-pomoc-baricu",
+"date": "2026-12-31",
+"headline": "Nova Varoš otkazala doček, ali otvara klizalište: Sav prihod ide za pomoć Bariču",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4461236-nova-varos-otkazala-docek-ali-otvara-klizaliste-sav-prihod-ide-za-pomoc-baricu",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "novak-djokovic-foundation-inkind": {
 "aggregate": false,
 "amount": null,
@@ -25504,6 +26421,30 @@
 "outlet": "rtv.rs",
 "url": "https://www.rtv.rs/sr_ci/vojvodina/novi-sad/vojvodjanski-gradovi-otkazuju-doceke-nove-godine-i-novac-preusmeravaju-za-pomoc-baricu_1768355.html",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/815961/sredstva-namenjena-za-praznicne-manifestacije-gradovi-preusmerili-za-pomoc-baricu",
+"date": "2026-12-31",
+"headline": "Средства намењена за празничне манифестације градови преусмерили за помоћ Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/815961/sredstva-namenjena-za-praznicne-manifestacije-gradovi-preusmerili-za-pomoc-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/311060/sredstva-namenjena-za-praznicne-manifestacije-mnoga-mesta-preusmerila-za-pomoc-baricu/vest",
+"date": "2026-12-31",
+"headline": "Sredstva namenjena za praznične manifestacije mnoga mesta preusmerila za pomoć Bariču",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/srbija/drustvo/311060/sredstva-namenjena-za-praznicne-manifestacije-mnoga-mesta-preusmerila-za-pomoc-baricu/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4461506-soliodarnost-na-delu-sredstva-namenjena-za-praznicne-manifestacije-mnoga-mesta-preusmerila-za-pomoc-baricu",
+"date": "2026-12-31",
+"headline": "Soliodarnost na delu: Sredstva namenjena za praznične manifestacije mnoga mesta preusmerila za pomoć Bariču",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4461506-soliodarnost-na-delu-sredstva-namenjena-za-praznicne-manifestacije-mnoga-mesta-preusmerila-za-pomoc-baricu",
+"withheld": false
 }
 ],
 "stage": "Immediate",
@@ -25574,6 +26515,78 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"novi-sad-girl-toy-sale-100k-rsd": {
+"aggregate": false,
+"amount": 100000,
+"approvedAt": "2027-01-01T00:39:24.827Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 849.0477929002624,
+"RSD": 100000.0,
+"USD": 909.1603358801945
+},
+"currency": "RSD",
+"date": "2026-12-26",
+"descEn": "A young girl from Novi Sad raised more than 100,000 dinars in one day by selling her old toys for the children of Barič.",
+"descSr": "Devojčica iz Novog Sada prikupila je za jedan dan više od 100.000 dinara prodajom svojih starih igračaka za decu Bariča.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "A girl from Novi Sad and buyers at her toy-sale stall",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Devojčica iz Novog Sada i kupci na njenom štandu sa igračkama",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "novi-sad-girl-toy-sale-100k-rsd",
+"inKind": "",
+"instance": "Event - exhibition / fair",
+"isFamily": false,
+"no": "KDB-0533",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Children of Barič",
+"sr": "Deca Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/vojvodina/novi-sad/kako-je-mala-mila-iz-novog-sada-od-svojih-starih-igracaka-prikupila-100.000-dinara-za-decu-barica_1769705.html",
+"date": "2026-12-26",
+"headline": "Како је мала Мила из Новог Сада од својих старих играчака прикупила 100.000 динара за децу Барича",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/vojvodina/novi-sad/kako-je-mala-mila-iz-novog-sada-od-svojih-starih-igracaka-prikupila-100.000-dinara-za-decu-barica_1769705.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/vesti/drustvo/devojcica-mila-iz-novog-sada-prodajom-igracaka-prikupila-novac-za-decu-barica/w7sk8xw",
+"date": "2026-12-28",
+"headline": "Devojčica Mila iz Novog Sada prodajom igračaka prikupila novac za decu Bariča",
+"outlet": "blic.rs",
+"url": "https://www.blic.rs/vesti/drustvo/devojcica-mila-iz-novog-sada-prodajom-igracaka-prikupila-novac-za-decu-barica/w7sk8xw",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 849.0477929002624,
+"RSD": 100000.0,
+"USD": 909.1603358801945
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "novi-sad-kosta-trifkovic-iv7-80642-rsd": {
 "aggregate": false,
 "amount": 80642,
@@ -25639,6 +26652,62 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"novi-sad-novo-naselje-winter-festival-sweets": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:41:56.061Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-28",
+"descEn": "Under the slogan 'From small hands with love for Barič', the Novo Naselje winter festival in Novi Sad on 28-29 December collects sweets and New Year cards from local children for children in Barič.",
+"descSr": "Pod sloganom „Od malih ruku s ljubavlju za Barič“ Zimski festival na Novom Naselju u Novom Sadu 28. i 29. decembra prikuplja slatkiše i novogodišnje čestitke dece za decu u Bariču.",
+"donationCount": null,
+"donationType": "In Kind - Goods or Materials",
+"donor": "Children and families at the Winter Festival of New Energies, Novo Naselje, Novi Sad (Klub manekena Novog Sada, MZ Gavrilo Princip)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Deca i porodice na Zimskom festivalu novih energija na Novom Naselju, Novi Sad (Klub manekena Novog Sada, MZ Gavrilo Princip)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "novi-sad-novo-naselje-winter-festival-sweets",
+"inKind": "Sweets, New Year cards and messages of support",
+"instance": "Event - other",
+"isFamily": false,
+"no": "KDB-0537",
+"partOf": null,
+"purpose": "Food / Drink",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Children of Barič",
+"sr": "Deca Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/novi-sad/zimski-festival-novih-energija-na-novom-naselju-ove-godine-pod-humanitarnim-sloganom-od-malih-ruku-s-ljubavlju-za-baric-2026-12-27",
+"date": "2026-12-27",
+"headline": "Зимски фестивал нових енергија на Новом Насељу: Ове године под хуманитарним слоганом „Од малих руку с љубављу за Барич\"",
+"outlet": "dnevnik.rs",
+"url": "https://www.dnevnik.rs/novi-sad/zimski-festival-novih-energija-na-novom-naselju-ove-godine-pod-humanitarnim-sloganom-od-malih-ruku-s-ljubavlju-za-baric-2026-12-27",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Supplies / Consumables",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "novi-sad-planetarium-evening": {
 "aggregate": false,
 "amount": null,
@@ -25684,6 +26753,118 @@
 "headline": "Хуманитарни планетаријум у Новом Саду - вечерас предавања и дружење за помоћ мештанима Барича",
 "outlet": "rtv.rs",
 "url": "https://www.rtv.rs/sr_ci/magazin/nauka-i-tehnologija/humanitarni-planetarijum-u-novom-sadu-veceras-predavanja-i-druzenje-za-pomoc-mestanima-barica_1768210.html",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"novi-sad-umetnost-za-baric-art-sale": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:42:03.671Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-26",
+"descEn": "The charity exhibition 'Umetnost za Barič' at Distrikt in Novi Sad on 26 December sells drawings and photographs from 2,000 dinars; all proceeds go to people in Barič.",
+"descSr": "Humanitarna izložba „Umetnost za Barič“ u Distriktu u Novom Sadu 26. decembra prodaje crteže i fotografije od 2.000 dinara; sav prihod ide ljudima u Bariču.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Buyers at the 'Umetnost za Barič' charity art sale (Distrikt, Novi Sad)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Kupci na humanitarnoj izložbi „Umetnost za Barič“ (Distrikt, Novi Sad)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "novi-sad-umetnost-za-baric-art-sale",
+"inKind": "",
+"instance": "Event - exhibition / fair",
+"isFamily": false,
+"no": "KDB-0526",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/novi-sad/humanitarna-izlozba-umetnost-za-baric-prodajom-crteza-fotografija-prikupljaju-sredstva-za-pomoc-ugrozenima-2026-12-26",
+"date": "2026-12-26",
+"headline": "Хуманитарна изложба \"Уметност за Барич\" у Дистрикту: Продајом цртежа и фотографија прикупљају се средства за помоћ угроженима",
+"outlet": "dnevnik.rs",
+"url": "https://www.dnevnik.rs/novi-sad/humanitarna-izlozba-umetnost-za-baric-prodajom-crteza-fotografija-prikupljaju-sredstva-za-pomoc-ugrozenima-2026-12-26",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"novi-sad-veverica-kindergarten": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:42:13.524Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-26",
+"descEn": "A collection at the 'Veverica' kindergarten in Novi Sad raised 300,000 dinars, split between packages for children in hospital and children of Barič.",
+"descSr": "Akcija u vrtiću „Veverica“ u Novom Sadu prikupila je 300.000 dinara, podeljenih između paketića za decu u bolnici i dece Bariča.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Children and parents of the 'Veverica' kindergarten, Novi Sad",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Deca i roditelji vrtića „Veverica“, Novi Sad",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "novi-sad-veverica-kindergarten",
+"inKind": "",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0534",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Children of Barič",
+"sr": "Deca Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/vojvodina/novi-sad/kako-je-mala-mila-iz-novog-sada-od-svojih-starih-igracaka-prikupila-100.000-dinara-za-decu-barica_1769705.html",
+"date": "2026-12-26",
+"headline": "Како је мала Мила из Новог Сада од својих старих играчака прикупила 100.000 динара за децу Барича",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/vojvodina/novi-sad/kako-je-mala-mila-iz-novog-sada-od-svojih-starih-igracaka-prikupila-100.000-dinara-za-decu-barica_1769705.html",
 "withheld": false
 }
 ],
@@ -25876,6 +27057,62 @@
 "RSD": 153117.51,
 "USD": 1388.139788094912
 },
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"ok-vojvodina-signed-jerseys-auction": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:42:28.864Z",
+"channel": "Online",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-30",
+"descEn": "Volleyball club Vojvodina is auctioning jerseys signed by Luka Maćešić and Milan Katić; the winning bids are to be paid to the Red Cross or Srbi za Srbe for Barič residents.",
+"descSr": "OK Vojvodina licitira dresove sa potpisima Luke Maćešića i Milana Katića; pobedničke ponude uplaćuju se Crvenom krstu ili Srbi za Srbe za meštane Bariča.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "OK Vojvodina (volleyball club), players Luka Maćešić and Milan Katić, and auction bidders",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "OK Vojvodina (odbojkaški klub), igrači Luka Maćešić i Milan Katić, i učesnici aukcije",
+"donorType": "Mixed",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "ok-vojvodina-signed-jerseys-auction",
+"inKind": "",
+"instance": "Event - auction",
+"isFamily": false,
+"no": "KDB-0561",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://zurnal.politika.rs/scc/clanak/273204/odbojka/super-liga/katic-i-macesic-za-pomoc-baricu",
+"date": "2026-12-30",
+"headline": "Катић и Маћешић за помоћ Баричу",
+"outlet": "zurnal.politika.rs",
+"url": "https://zurnal.politika.rs/scc/clanak/273204/odbojka/super-liga/katic-i-macesic-za-pomoc-baricu",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
 "valueEstimated": false,
 "verification": "Media Reported"
 },
@@ -27301,6 +28538,118 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"prnjavor-city-celebrations-redirected": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:42:31.631Z",
+"channel": null,
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-30",
+"descEn": "The City of Prnjavor cancelled its planned New Year celebrations and will send the money to Barič residents.",
+"descSr": "Grad Prnjavor otkazao je planirane novogodišnje proslave i novac usmerava za pomoć meštanima Bariča.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "City of Prnjavor (Republika Srpska, Bosnia and Herzegovina)",
+"donorCount": null,
+"donorCountry": "Bosnia and Herzegovina",
+"donorIndustry": null,
+"donorSr": "Grad Prnjavor (Republika Srpska, BiH)",
+"donorType": "Government - foreign, regional or municipal",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "prnjavor-city-celebrations-redirected",
+"inKind": "",
+"instance": "Direct donation",
+"isFamily": false,
+"no": "KDB-0556",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Government assistance",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/lat/novosti/drustvo/prnjavor-otkazao-planirane-proslave-novac-usmjerava-za-pomoc-baricu/669175",
+"date": "2026-12-30",
+"headline": "Prnjavor otkazao planirane proslave, novac usmjerava za pomoć Bariču",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/lat/novosti/drustvo/prnjavor-otkazao-planirane-proslave-novac-usmjerava-za-pomoc-baricu/669175",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"prnjavor-councillors-allowance": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:42:34.247Z",
+"channel": null,
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-30",
+"descEn": "Prnjavor city councillors will give part of their December allowance for Barič residents.",
+"descSr": "Odbornici u Prnjavoru daće deo decembarske naknade za meštane Bariča.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "City councillors of Prnjavor (part of their December allowance)",
+"donorCount": null,
+"donorCountry": "Bosnia and Herzegovina",
+"donorIndustry": null,
+"donorSr": "Odbornici Skupštine grada Prnjavor (deo decembarske naknade)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "prnjavor-councillors-allowance",
+"inKind": "",
+"instance": "Direct donation",
+"isFamily": false,
+"no": "KDB-0557",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/lat/novosti/drustvo/prnjavor-otkazao-planirane-proslave-novac-usmjerava-za-pomoc-baricu/669175",
+"date": "2026-12-30",
+"headline": "Prnjavor otkazao planirane proslave, novac usmjerava za pomoć Bariču",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/lat/novosti/drustvo/prnjavor-otkazao-planirane-proslave-novac-usmjerava-za-pomoc-baricu/669175",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "prokuplje-city-1m-rsd": {
 "aggregate": false,
 "amount": 1000000,
@@ -27801,6 +29150,70 @@
 "EUR": 2547.824794581626,
 "RSD": 300000.0,
 "USD": 2746.8100379426023
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"rade-koncar-school-1-15m-rsd": {
+"aggregate": false,
+"amount": 1150000,
+"approvedAt": "2027-01-01T00:36:44.693Z",
+"channel": "Mixed",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 9787.900452796786,
+"RSD": 1150000.0,
+"USD": 10443.693507564412
+},
+"currency": "RSD",
+"date": "2026-12-29",
+"descEn": "Students, parents and staff of the 'Rade Končar' electrotechnical school collected 1.15 million dinars so far for children affected in Barič; goods were taken to the Hangar collection point.",
+"descSr": "Učenici, roditelji i zaposleni Elektrotehničke škole „Rade Končar“ prikupili su do sada 1,15 miliona dinara za decu pogođenu nesrećom u Bariču; stvari su odnete u Hangar.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Students, parents and staff of the 'Rade Končar' electrotechnical school, Belgrade (drive led by the student parliament)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Učenici, roditelji i zaposleni Elektrotehničke škole „Rade Končar“, Beograd (akcija učeničkog parlamenta)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "rade-koncar-school-1-15m-rsd",
+"inKind": "",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0542",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Children affected in Barič",
+"sr": "Deca pogođena nesrećom u Bariču"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-29/n1-info/solidarnost-na-delu-ucenici-roditelji-i-zaposleni-skole-rade-koncar-prikupili-vise-od-milion-dinara-za-decu-iz-barica/42804248",
+"date": "2026-12-29",
+"headline": "Solidarnost na delu: Učenici, roditelji i zaposleni škole „Rade Končar\" prikupili više od milion dinara za decu iz Bariča",
+"outlet": "naslovi.net (N1)",
+"url": "https://naslovi.net/2026-12-29/n1-info/solidarnost-na-delu-ucenici-roditelji-i-zaposleni-skole-rade-koncar-prikupili-vise-od-milion-dinara-za-decu-iz-barica/42804248",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 9787.900452796786,
+"RSD": 1150000.0,
+"USD": 10443.693507564412
 },
 "valueEstimated": false,
 "verification": "Media Reported"
@@ -29078,6 +30491,62 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"rotary-2240-adra-znesnaze21": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:42:55.374Z",
+"channel": "Online",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-27",
+"descEn": "Czech and Slovak Rotary clubs (District 2240) opened an appeal on the Znesnáze21 platform; the platform will transfer the proceeds directly to ADRA Srbija for home repairs, shelter, food, medical and hygiene supplies and cash aid in Barič.",
+"descSr": "Rotari klubovi Češke i Slovačke (distrikt 2240) otvorili su apel na platformi Znesnáze21; platforma će prihod direktno prebaciti ADRA Srbija za popravke kuća, smeštaj, hranu, medicinska i higijenska sredstva i novčanu pomoć u Bariču.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Donors to the appeal of Rotary District 2240 (Czech and Slovak Rotary clubs) on the Znesnáze21 platform",
+"donorCount": null,
+"donorCountry": "Czech Republic",
+"donorIndustry": null,
+"donorSr": "Darodavci apela Rotari distrikta 2240 (rotari klubovi Češke i Slovačke) na platformi Znesnáze21",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "rotary-2240-adra-znesnaze21",
+"inKind": "",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0532",
+"partOf": null,
+"purpose": "Mixed",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "ADRA Srbija",
+"sr": "ADRA Srbija"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/srbija/4458890-rotari-u-ceskoj-i-slovackoj-udruzuju-snage-s-adra-srbija-prikupljaju-pomoc-za-zrtve-eksplozija-u-baricu",
+"date": "2026-12-27",
+"headline": "Rotari u Češkoj i Slovačkoj udružuju snage s ADRA Srbija: Prikupljaju pomoć za žrtve eksplozija u Bariču",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/srbija/4458890-rotari-u-ceskoj-i-slovackoj-udruzuju-snage-s-adra-srbija-prikupljaju-pomoc-za-zrtve-eksplozija-u-baricu",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "rs-chamber-of-commerce-appeal-250k-bam": {
 "aggregate": true,
 "amount": 250000,
@@ -29149,6 +30618,153 @@
 },
 "valueEstimated": false,
 "verification": "Media Reported"
+},
+"rts-teleton-baric-29-dec": {
+"aggregate": false,
+"amount": 10300000,
+"approvedAt": "2027-01-01T00:35:04.660Z",
+"channel": "Mixed",
+"components": [
+"KDB-0547",
+"KDB-0548",
+"KDB-0549"
+],
+"confidence": "Medium",
+"counted": {
+"EUR": 87665.54318591904,
+"RSD": 10300000.0,
+"USD": 93539.16793731604
+},
+"currency": "RSD",
+"date": "2026-12-29",
+"descEn": "RTS's 11th Teleton, a live fundraising show with more than 100 public figures on 29 December, collects donations through a humanitarian phone line into the Treasury account for Barič.",
+"descSr": "Jedanaesti RTS Teleton, humanitarni program uživo sa više od 100 poznatih ličnosti 29. decembra, prikuplja priloge preko humanitarnog broja na namenski račun Uprave za trezor za Barič.",
+"donationCount": 53000,
+"donationType": "Cash",
+"donor": "Callers and donors of the RTS Teleton for Barič (RTS 1, 29 December)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Pozivaoci i darodavci RTS Teletona za Barič (RTS 1, 29. decembar)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "rts-teleton-baric-29-dec",
+"inKind": "",
+"instance": "Event - concert / production",
+"isFamily": false,
+"no": "KDB-0546",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Government of Serbia dedicated Barič account (Treasury)",
+"sr": "Namenski račun Vlade Srbije za pomoć građanima Bariča"
+},
+"recipientType": "Local / National Government",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/jetset/vesti-jetset/4460162-vise-od-100-poznatih-licnosti-udruzuje-snage-zbog-barica-veceras-veliki-humanitarni-program-na-rts-u",
+"date": "2026-12-29",
+"headline": "Više od 100 poznatih ličnosti udružuje snage zbog Bariča: Večeras veliki humanitarni program na RTS-u",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/jetset/vesti-jetset/4460162-vise-od-100-poznatih-licnosti-udruzuje-snage-zbog-barica-veceras-veliki-humanitarni-program-na-rts-u",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/sudbine/vise-od-100-poznatih-licnosti-veceras-uzivo-na-rts-za-pomoc-baricu/e4d51rc",
+"date": "2026-12-29",
+"headline": "Više od 100 poznatih ličnosti večeras uživo na Rts za pomoć Bariču",
+"outlet": "blic.rs",
+"url": "https://www.blic.rs/sudbine/vise-od-100-poznatih-licnosti-veceras-uzivo-na-rts-za-pomoc-baricu/e4d51rc",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/jetset/vesti-jetset/4460485-poceo-teleton-na-rts-vise-od-100-poznatih-prikuplja-pomoc-za-baric-glumci-i-estrada-se-udruzili",
+"date": "2026-12-29",
+"headline": "Počeo Teleton na RTS: Više od 100 poznatih prikuplja pomoć za Barič",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/jetset/vesti-jetset/4460485-poceo-teleton-na-rts-vise-od-100-poznatih-prikuplja-pomoc-za-baric-glumci-i-estrada-se-udruzili",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.alo.rs/vip/estrada/17117788/presedan-na-rts-u-vise-od-100-poznatih-prikuplja-pomoc-za-baric.html",
+"date": "2026-12-29",
+"headline": "Presedan na RTS-u: Više od 100 poznatih prikuplja pomoć za Barič",
+"outlet": "alo.rs",
+"url": "https://www.alo.rs/vip/estrada/17117788/presedan-na-rts-u-vise-od-100-poznatih-prikuplja-pomoc-za-baric.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/magazin/film-i-tv/6117696/teleton-za-baric.html",
+"date": "2026-12-29",
+"headline": "Почео хуманитарни „Телетон за Барич\" – позив који помаже",
+"outlet": "rts.rs",
+"url": "https://www.rts.rs/magazin/film-i-tv/6117696/teleton-za-baric.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/tema/2634115",
+"date": "2026-12-30",
+"headline": "\"Prošetajte do Bariča, ima pravih muškaraca\": Memedović tokom humanitarne akcije poslao poruku devojkama koje traže ljubav - Povezane vesti",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/tema/2634115",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6118535/teleton-za-baric-veliko-interesovanje.html",
+"date": "2026-12-30",
+"headline": "Велико срце за Барич: Хиљаде грађана позивима и СМС порукама  подржале хуманитарну акцију РТС-а",
+"outlet": "rts.rs",
+"url": "https://www.rts.rs/vesti/drustvo/6118535/teleton-za-baric-veliko-interesovanje.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-30/rts/veliko-srce-za-baric-hiljade-gradjana-pozivima-i-sms-porukama-podrzale-humanitarnu-akciju-rts-a/42810200",
+"date": "2026-12-30",
+"headline": "Veliko srce za Barič: Hiljade građana pozivima i SMS porukama podržale humanitarnu akciju RTS-a",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-30/rts/veliko-srce-za-baric-hiljade-gradjana-pozivima-i-sms-porukama-podrzale-humanitarnu-akciju-rts-a/42810200",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-30/kurir/veliko-srce-za-baric-hiljade-gradjana-pozivima-i-sms-om-podrzale-humanitarnu-akciju-rts-a/42811138",
+"date": "2026-12-30",
+"headline": "Veliko srce za Barič: Hiljade građana pozivima i SMS-om podržale humanitarnu akciju RTS-a",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-30/kurir/veliko-srce-za-baric-hiljade-gradjana-pozivima-i-sms-om-podrzale-humanitarnu-akciju-rts-a/42811138",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/rts-hiljade-gradjana-pozivima-i-sms-porukama-podrzale-humanitarnu-akciju-teleton-za-baric/",
+"date": "2026-12-30",
+"headline": "RTS: Hiljade građana pozivima i SMS porukama podržale humanitarnu akciju \"Teleton za Barič\"",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/rts-hiljade-gradjana-pozivima-i-sms-porukama-podrzale-humanitarnu-akciju-teleton-za-baric/",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [
+{
+"asOf": "2026-12-30",
+"basis": "RTS 30 Dec: more than 38,000 SMS",
+"count": 38000,
+"kind": "SMS donations"
+}
+],
+"use": "Humanitarian Support",
+"valuation": "Minimum from RTS counts (30 Dec): 38,000 SMS x 200 RSD = 7.6M RSD plus 15,000 paid calls x 180 RSD (one minute each, the minimum) = 2.7M RSD. Bank transfers and company gifts (Mozzart Fondacija, Voda Voda, Nikona Invest) not included.",
+"value": {
+"EUR": 87665.54318591904,
+"RSD": 10300000.0,
+"USD": 93539.16793731604
+},
+"valueEstimated": true,
+"verification": "Estimated Values"
 },
 "rudnik-uglja-pljevlja-eur": {
 "aggregate": false,
@@ -32345,6 +33961,70 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"sombor-somaraton-training-130550-rsd": {
+"aggregate": false,
+"amount": 130550,
+"approvedAt": "2027-01-01T00:43:24.432Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 1108.4318936312925,
+"RSD": 130550.0,
+"USD": 1186.9088184915938
+},
+"currency": "RSD",
+"date": "2026-12-26",
+"descEn": "A charity training by the Somaraton athletics club in Sombor raised 130,550 dinars from runners and non-runners, to be paid into the Red Cross of Serbia account for Barič.",
+"descSr": "Humanitarni trening atletskog kluba Somaraton u Somboru prikupio je 130.550 dinara od trkača i onih koji ne trče, za uplatu na namenski račun Crvenog krsta Srbije za Barič.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Participants and supporters of the Somaraton athletics club charity training, Sombor",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Učesnici i podržavaoci humanitarnog treninga atletskog kluba Somaraton, Sombor",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "sombor-somaraton-training-130550-rsd",
+"inKind": "",
+"instance": "Event - sports event",
+"isFamily": false,
+"no": "KDB-0535",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Red Cross of Serbia – Barič account",
+"sr": "Crveni krst Srbije – račun za Barič"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/vojvodina/backa/akciju-somborskih-atleticara-za-pomoc-baricu-podrzali-i-oni-koji-ne-trce_1769708.html",
+"date": "2026-12-26",
+"headline": "Акцију сомборских атлетичара за помоћ Баричу подржали и они који не трче",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/vojvodina/backa/akciju-somborskih-atleticara-za-pomoc-baricu-podrzali-i-oni-koji-ne-trce_1769708.html",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 1108.4318936312925,
+"RSD": 130550.0,
+"USD": 1186.9088184915938
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "sos-childrens-villages-houses": {
 "aggregate": false,
 "amount": null,
@@ -32432,16 +34112,30 @@
 },
 "spc-baric-appeal-donors": {
 "aggregate": true,
-"amount": null,
-"approvedAt": "2026-12-18T23:28:33.077Z",
+"amount": 1000000,
+"approvedAt": "2027-01-01T00:32:51.122Z",
 "channel": "Mixed",
-"components": [],
+"components": [
+"KDB-0021",
+"KDB-0310",
+"KDB-0522",
+"KDB-0523",
+"KDB-0524",
+"KDB-0525",
+"KDB-0538",
+"KDB-0544",
+"KDB-0560"
+],
 "confidence": "Medium",
-"counted": null,
-"currency": null,
-"date": "2026-12-12",
-"descEn": "The Archbishopric of Belgrade-Karlovci opened an account and SMS line for Barič; collections were taken in churches on Sunday 13 December, including parishes in Republika Srpska and the Eparchy of Raška-Prizren, which forwards its collection to the same account.",
-"descSr": "Arhiepiskopija beogradsko-karlovačka otvorila je račun i SMS liniju za Barič; prilozi su prikupljani u crkvama u nedelju 13. decembra, uključujući parohije u Republici Srpskoj i Eparhiju raško-prizrensku, koja prikupljeno prosleđuje na isti račun.",
+"counted": {
+"EUR": 384709.32748576836,
+"RSD": 45238699.7282,
+"USD": 410820.0318832573
+},
+"currency": "EUR",
+"date": "2026-12-28",
+"descEn": "Patriarch Porfirije said on 28 December that the faithful had paid more than 1 million euros into the account of the Archbishopric of Belgrade-Karlovci charity (Versko dobrotvorno starateljstvo) for Barič families, to be distributed in the coming days. On 26 December the eparchies' breakdown was 54.7 million dinars and 134,500 euros.",
+"descSr": "Patrijarh Porfirije saopštio je 28. decembra da su vernici uplatili više od milion evra na račun Verskog dobrotvornog starateljstva Arhiepiskopije beogradsko-karlovačke za porodice iz Bariča, koji će biti raspodeljeni narednih dana. Eparhije su 26. decembra prijavile 54,7 miliona dinara i 134.500 evra.",
 "donationCount": null,
 "donationType": "Cash",
 "donor": "Donors to the Serbian Orthodox Church appeal \"Pomoć za Barič\" (account, SMS line and church collections)",
@@ -32459,7 +34153,7 @@
 "no": "KDB-0216",
 "partOf": null,
 "purpose": "Unrestricted",
-"rate": null,
+"rate": 117.6486,
 "rateApprox": false,
 "recipient": {
 "en": "Archbishopric of Belgrade-Karlovci (Versko-dobrotvorno starateljstvo)",
@@ -32532,13 +34226,1312 @@
 "outlet": "RTS",
 "url": "https://www.rts.rs/vesti/drustvo/6110236/pomoc-za-baric--sos-decja-sela-ustupaju-pet-kuca-porodicama-pogodjenim-tragedijom.html",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"date": "2026-12-26",
+"headline": "U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"date": "2026-12-26",
+"headline": "SPC: U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič: Podela pomoći počinje sledeće nedelje",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"date": "2026-12-26",
+"headline": "SPC skuplja pomoć za Barič - Informer.rs",
+"outlet": "informer.rs",
+"url": "https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/309587/spc-uz-blagoslov-patrijarha-porfirija-prikupila-novcanu-pomoc-za-postradale-u-baricu/vest",
+"date": "2026-12-26",
+"headline": "SPC, uz blagoslov patrijarha Porfirija, prikupila novčanu pomoć za postradale u Bariču",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/srbija/drustvo/309587/spc-uz-blagoslov-patrijarha-porfirija-prikupila-novcanu-pomoc-za-postradale-u-baricu/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Епархије СПЦ прикупиле десетине милиона динара и више од 130.000 евра за пострадале у Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"date": "2026-12-26",
+"headline": "SPC, uz blagoslov patrijarha Porfirija,prikupila novčanu pomoć za postradale u Bariču",
+"outlet": "novosti.rs",
+"url": "https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Srna | ЕПАРХИЈЕ ДО САДА ПРИКУПИЛЕ ОКО 600.000 ЕВРА ЗА СТРАДАЛЕ У БАРИЧУ",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/baric-obnova-kuca-se-nastavlja-kompanije-doniraju-1-5-miliona-evra-menja-se-rezim-saobracaja_1769574.html",
+"date": "2026-12-26",
+"headline": "Барич: Обнова кућа се наставља, компаније донирају 1,5 милиона евра, мења се режим саобраћаја",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/baric-obnova-kuca-se-nastavlja-kompanije-doniraju-1-5-miliona-evra-menja-se-rezim-saobracaja_1769574.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"date": "2026-12-26",
+"headline": "Српска православна црква прикупила новчану помоћ за пострадале у Баричу - ЈМУ Радио-телевизија Војводине",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/newsmax-balkans/u-beogradskim-hramovima-prikupljeno-vise-od-25-miliona-dinara-pomoci-za-ugrozene-u-baricu/42792604",
+"date": "2026-12-26",
+"headline": "U beogradskim hramovima prikupljeno više od 25 miliona dinara pomoći za ugrožene u Bariču",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/newsmax-balkans/u-beogradskim-hramovima-prikupljeno-vise-od-25-miliona-dinara-pomoci-za-ugrozene-u-baricu/42792604",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara pomoći za stanovnike postradale u katastrofi u Bariču",
+"outlet": "glas-javnosti.rs",
+"url": "https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"date": "2026-12-26",
+"headline": "СПЦ прикупила више од милион КМ за помоћ пострадалима у Баричу",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/snm/spc-prikuplja-novcanu-pomoc-za-postradale-u-baricu/42792295",
+"date": "2026-12-26",
+"headline": "SPC prikuplja novčanu pomoć za postradale u Bariču",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/snm/spc-prikuplja-novcanu-pomoc-za-postradale-u-baricu/42792295",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara za ugrožene porodice iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič",
+"outlet": "kurir.rs",
+"url": "https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/vesti-online/srbija-i-dijaspora-uz-stanovnike-barica-spc-prikupila-oko-600-000-evra-pomoci/42793990",
+"date": "2026-12-26",
+"headline": "Srbija i dijaspora uz stanovnike Bariča: SPC prikupila oko 600.000 evra pomoći",
+"outlet": "naslovi.net (Vesti online)",
+"url": "https://naslovi.net/2026-12-26/vesti-online/srbija-i-dijaspora-uz-stanovnike-barica-spc-prikupila-oko-600-000-evra-pomoci/42793990",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/n1-info/vernici-prilozima-preko-spc-prikupili-vise-od-milion-evra-za-porodice-iz-barica/42801628",
+"date": "2026-12-28",
+"headline": "Vernici prilozima preko SPC prikupili više od milion evra za porodice iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-28/n1-info/vernici-prilozima-preko-spc-prikupili-vise-od-milion-evra-za-porodice-iz-barica/42801628",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/mondo/vise-od-milion-evra-prikupljeno-za-porodice-iz-barica-spc-najavila-raspodelu-pomoci/42801676",
+"date": "2026-12-28",
+"headline": "Više od milion evra prikupljeno za porodice iz Bariča: SPC najavila raspodelu pomoći",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-28/mondo/vise-od-milion-evra-prikupljeno-za-porodice-iz-barica-spc-najavila-raspodelu-pomoci/42801676",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1461204/vise-od-milion-evra-pomoci-porodicama-iz-barica",
+"date": "2026-12-28",
+"headline": "Srna | ВИШЕ ОД МИЛИОН ЕВРА ПОМОЋИ ПОРОДИЦАМА ИЗ БАРИЧА",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1461204/vise-od-milion-evra-pomoci-porodicama-iz-barica",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.nin.rs/drustvo/vesti/133490/pomoc-porodicama-u-baricu-od-spc",
+"date": "2026-12-28",
+"headline": "Pomoć porodicama u Bariču od SPC",
+"outlet": "nin.rs",
+"url": "https://www.nin.rs/drustvo/vesti/133490/pomoc-porodicama-u-baricu-od-spc",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/sr/clanak/815265/srpska-pravoslavna-crkva-prikupila-vise-od-milion-evra-za-porodice-iz-barica",
+"date": "2026-12-28",
+"headline": "Srpska pravoslavna crkva prikupila više od milion evra za porodice iz Bariča",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/sr/clanak/815265/srpska-pravoslavna-crkva-prikupila-vise-od-milion-evra-za-porodice-iz-barica",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/rtv/srpska-pravoslavna-crkva-prikupljeno-milion-evra-za-baric/42801617",
+"date": "2026-12-28",
+"headline": "Srpska pravoslavna crkva: Prikupljeno milion evra za Barič",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-28/rtv/srpska-pravoslavna-crkva-prikupljeno-milion-evra-za-baric/42801617",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://spc.rs/eparhija-valjevska-prikupila-10-800-900-za-postradale-u-baricu/",
+"date": "2026-12-28",
+"headline": "Епархија ваљевска прикупила 10.800.900 за пострадале у Баричу",
+"outlet": "spc.rs",
+"url": "https://spc.rs/eparhija-valjevska-prikupila-10-800-900-za-postradale-u-baricu/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/beta/spc-za-baric-prikupljeno-vise-od-milion-evra-pomoci/42801717",
+"date": "2026-12-28",
+"headline": "SPC: Za Barič prikupljeno više od milion evra pomoći",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-28/beta/spc-za-baric-prikupljeno-vise-od-milion-evra-pomoci/42801717",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/lat/novosti/srbija/spc-prikupila-vise-od-milion-evra-pomoci-za-porodice-iz-barica/668862",
+"date": "2026-12-28",
+"headline": "SPC prikupila više od milion evra pomoći za porodice iz Bariča",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/lat/novosti/srbija/spc-prikupila-vise-od-milion-evra-pomoci-za-porodice-iz-barica/668862",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/nin/milion-evra-od-spc-pomoc-porodicama-u-baricu/42801682",
+"date": "2026-12-28",
+"headline": "Milion evra od SPC: Pomoć porodicama u Bariču",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-28/nin/milion-evra-od-spc-pomoc-porodicama-u-baricu/42801682",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/nova/spc-prikupljeno-vise-od-milion-evra-za-baric-bice-raspodeljeno-porodicama-u-narednim-danima/42801605",
+"date": "2026-12-28",
+"headline": "SPC: Prikupljeno više od milion evra za Barič, biće raspodeljeno porodicama u narednim danima",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-28/nova/spc-prikupljeno-vise-od-milion-evra-za-baric-bice-raspodeljeno-porodicama-u-narednim-danima/42801605",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/newsmax-balkans/spc-uplaceno-vise-od-milion-evra-pomoci-porodicama-u-baricu/42801743",
+"date": "2026-12-28",
+"headline": "SPC: Uplaćeno više od milion evra pomoći porodicama u Bariču",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-28/newsmax-balkans/spc-uplaceno-vise-od-milion-evra-pomoci-porodicama-u-baricu/42801743",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtrs.tv/vijesti/vijest.php?id=672929",
+"date": "2026-12-28",
+"headline": "Црква ће подијелити милион евра породицама из Барича",
+"outlet": "rtrs.tv",
+"url": "https://www.rtrs.tv/vijesti/vijest.php?id=672929",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/snm/vise-od-milion-evra-prikupljeno-preko-spc-za-pomoc-porodicama-u-baricu/42802605",
+"date": "2026-12-28",
+"headline": "Više od milion evra prikupljeno preko SPC za pomoć porodicama u Bariču",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-28/snm/vise-od-milion-evra-prikupljeno-preko-spc-za-pomoc-porodicama-u-baricu/42802605",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/srbija/spc-prikupila-vise-od-milion-evra-pomoci-za-porodice-iz-barica/668862",
+"date": "2026-12-28",
+"headline": "СПЦ прикупила више од милион евра помоћи за породице из Барича",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/cir/novosti/srbija/spc-prikupila-vise-od-milion-evra-pomoci-za-porodice-iz-barica/668862",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261228/eparhija-rasko-prizrenska-prikupila-vise-od-20-miliona-dinara-za-postradale-u-baricu-1207310476.html",
+"date": "2026-12-28",
+"headline": "Епархија рашко-призренска прикупила више од 20 милиона динара за пострадале у Баричу",
+"outlet": "sputnikportal.rs",
+"url": "https://sputnikportal.rs/20261228/eparhija-rasko-prizrenska-prikupila-vise-od-20-miliona-dinara-za-postradale-u-baricu-1207310476.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/blic/spc-za-porodice-u-baricu-prikupila-milion-evra/42802753",
+"date": "2026-12-28",
+"headline": "SPC za porodice u Bariču prikupila milion evra",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-28/blic/spc-za-porodice-u-baricu-prikupila-milion-evra/42802753",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://spc.rs/eparhija-rasko-prizrenska-prikupila-20-835-60800-dinara-za-postradale-u-baricu/",
+"date": "2026-12-28",
+"headline": "Епархија рашко-призренска прикупила 20.835.608,00 динара за пострадале у Баричу",
+"outlet": "spc.rs",
+"url": "https://spc.rs/eparhija-rasko-prizrenska-prikupila-20-835-60800-dinara-za-postradale-u-baricu/",
+"withheld": false
 }
 ],
 "stage": "Immediate",
 "units": [],
 "use": "Humanitarian Support",
 "valuation": null,
-"value": null,
+"value": {
+"EUR": 1000000.0,
+"RSD": 117648600.0,
+"USD": 1068300.2972025909
+},
+"valueEstimated": false,
+"verification": "Source Verified"
+},
+"spc-eparchy-austria-277088-eur": {
+"aggregate": false,
+"amount": 277088,
+"approvedAt": "2027-01-01T00:33:42.377Z",
+"channel": "Mixed",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 277088.0,
+"RSD": 32546230.0128,
+"USD": 294516.82797862944
+},
+"currency": "EUR",
+"date": "2026-12-30",
+"descEn": "The Eparchy of Austria of the Serbian Orthodox Church collected 277,088 euros from its faithful, parishes and church communities for the victims of the Barič explosion (RTRS, 30 December).",
+"descSr": "Eparhija austrijska SPC prikupila je od vernika, parohija i crkvenih opština 277.088 evra za postradale u Bariču (RTRS, 30. decembar).",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Faithful, parishes and church communities of the Eparchy of Austria (Serbian Orthodox Church)",
+"donorCount": null,
+"donorCountry": "Austria",
+"donorIndustry": null,
+"donorSr": "Vernici, parohije i crkvene opštine Eparhije austrijske (SPC)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "spc-eparchy-austria-277088-eur",
+"inKind": "",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0559",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 117.4581,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtrs.tv/vijesti/vijest.php?id=673211",
+"date": "2026-12-30",
+"headline": "Епархија аустријска прикупила 277.088 евра за пострадале у Баричу",
+"outlet": "rtrs.tv",
+"url": "https://www.rtrs.tv/vijesti/vijest.php?id=673211",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 277088.0,
+"RSD": 32546230.0128,
+"USD": 294516.82797862944
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"spc-eparchy-krusevac-6m-rsd": {
+"aggregate": false,
+"amount": 6000000,
+"approvedAt": "2027-01-01T00:35:28.234Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 50942.86757401574,
+"RSD": 6000000.0,
+"USD": 54549.620152811665
+},
+"currency": "RSD",
+"date": "2026-12-26",
+"descEn": "Believers of the Eparchy of Kruševac gave 6 million dinars for Barič, with the blessing of Bishop David (SPC statement, 26 December).",
+"descSr": "Vernici Eparhije kruševačke dali su 6 miliona dinara za Barič, uz blagoslov episkopa Davida (saopštenje SPC, 26. decembar).",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Believers of the Eparchy of Kruševac (Serbian Orthodox Church)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Vernici Eparhije kruševačke (SPC)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "spc-eparchy-krusevac-6m-rsd",
+"inKind": "",
+"insideAggregate": "KDB-0216",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0522",
+"partOf": "spc-baric-appeal-donors",
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Serbian Orthodox Church aid for Barič (Archbishopric of Belgrade-Karlovci charity account)",
+"sr": "Pomoć SPC za Barič (račun dobrotvorne ustanove Arhiepiskopije beogradsko-karlovačke)"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"date": "2026-12-26",
+"headline": "U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"date": "2026-12-26",
+"headline": "SPC: U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič: Podela pomoći počinje sledeće nedelje",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"date": "2026-12-26",
+"headline": "SPC skuplja pomoć za Barič - Informer.rs",
+"outlet": "informer.rs",
+"url": "https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Епархије СПЦ прикупиле десетине милиона динара и више од 130.000 евра за пострадале у Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"date": "2026-12-26",
+"headline": "SPC, uz blagoslov patrijarha Porfirija,prikupila novčanu pomoć za postradale u Bariču",
+"outlet": "novosti.rs",
+"url": "https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Srna | ЕПАРХИЈЕ ДО САДА ПРИКУПИЛЕ ОКО 600.000 ЕВРА ЗА СТРАДАЛЕ У БАРИЧУ",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"date": "2026-12-26",
+"headline": "Српска православна црква прикупила новчану помоћ за пострадале у Баричу - ЈМУ Радио-телевизија Војводине",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara pomoći za stanovnike postradale u katastrofi u Bariču",
+"outlet": "glas-javnosti.rs",
+"url": "https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"date": "2026-12-26",
+"headline": "СПЦ прикупила више од милион КМ за помоћ пострадалима у Баричу",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara za ugrožene porodice iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič",
+"outlet": "kurir.rs",
+"url": "https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/vesti-online/srbija-i-dijaspora-uz-stanovnike-barica-spc-prikupila-oko-600-000-evra-pomoci/42793990",
+"date": "2026-12-26",
+"headline": "Srbija i dijaspora uz stanovnike Bariča: SPC prikupila oko 600.000 evra pomoći",
+"outlet": "naslovi.net (Vesti online)",
+"url": "https://naslovi.net/2026-12-26/vesti-online/srbija-i-dijaspora-uz-stanovnike-barica-spc-prikupila-oko-600-000-evra-pomoci/42793990",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 50942.86757401574,
+"RSD": 6000000.0,
+"USD": 54549.620152811665
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"spc-eparchy-raska-prizren-20-8m-rsd": {
+"aggregate": false,
+"amount": 20835608,
+"approvedAt": "2027-01-01T00:33:54.361Z",
+"channel": "Mixed",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 177100.3479854414,
+"RSD": 20835608.0,
+"USD": 189196.35438752928
+},
+"currency": "RSD",
+"date": "2026-12-28",
+"descEn": "The Eparchy of Raška-Prizren collected 20,835,608 dinars in its parishes and monasteries for Barič victims; the money goes through the Patriarchate in Belgrade (SPC information service, 28 December).",
+"descSr": "Eparhija raško-prizrenska prikupila je 20.835.608 dinara u parohijama i manastirima za postradale u Bariču; novac ide preko Patrijaršije u Beogradu (Informativna služba SPC, 28. decembar).",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Parishes, monasteries, clergy and faithful of the Eparchy of Raška-Prizren (Serbian Orthodox Church)",
+"donorCount": null,
+"donorCountry": "Kosovo",
+"donorIndustry": null,
+"donorSr": "Parohije, manastiri, sveštenstvo i vernici Eparhije raško-prizrenske (SPC)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "spc-eparchy-raska-prizren-20-8m-rsd",
+"inKind": "",
+"insideAggregate": "KDB-0216",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0544",
+"partOf": "spc-baric-appeal-donors",
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Serbian Orthodox Church aid for Barič (through the Patriarchate)",
+"sr": "Pomoć SPC za Barič (preko Patrijaršije)"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://sputnikportal.rs/20261228/eparhija-rasko-prizrenska-prikupila-vise-od-20-miliona-dinara-za-postradale-u-baricu-1207310476.html",
+"date": "2026-12-28",
+"headline": "Епархија рашко-призренска прикупила више од 20 милиона динара за пострадале у Баричу",
+"outlet": "sputnikportal.rs",
+"url": "https://sputnikportal.rs/20261228/eparhija-rasko-prizrenska-prikupila-vise-od-20-miliona-dinara-za-postradale-u-baricu-1207310476.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://spc.rs/eparhija-rasko-prizrenska-prikupila-20-835-60800-dinara-za-postradale-u-baricu/",
+"date": "2026-12-28",
+"headline": "Епархија рашко-призренска прикупила 20.835.608,00 динара за пострадале у Баричу",
+"outlet": "spc.rs",
+"url": "https://spc.rs/eparhija-rasko-prizrenska-prikupila-20-835-60800-dinara-za-postradale-u-baricu/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/vesti/politika/1685222/eparhija-rasko-prizrenska-baric-prikupljeno-vise-20-miliona-dinara",
+"date": "2026-12-29",
+"headline": "EPARHIJA RAŠKO-PRIZRENSKA: Za Barič prikupljeno više od 20 miliona dinara",
+"outlet": "novosti.rs",
+"url": "https://www.novosti.rs/vesti/politika/1685222/eparhija-rasko-prizrenska-baric-prikupljeno-vise-20-miliona-dinara",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 177100.3479854414,
+"RSD": 20835608.0,
+"USD": 189196.35438752928
+},
+"valueEstimated": false,
+"verification": "Source Verified"
+},
+"spc-eparchy-sabac-charity-own-1m-rsd": {
+"aggregate": false,
+"amount": 1000000,
+"approvedAt": "2027-01-01T00:38:08.583Z",
+"channel": null,
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 8490.477929002624,
+"RSD": 1000000.0,
+"USD": 9091.603358801944
+},
+"currency": "RSD",
+"date": "2026-12-26",
+"descEn": "The Šabac eparchy's charity will add 1 million dinars from its own regular funds to the 5.2 million collected from believers for Barič.",
+"descSr": "Dobrotvorna ustanova Eparhije šabačke dodaće milion dinara iz redovnih sredstava na 5,2 miliona prikupljenih od vernika za Barič.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Charity of the Eparchy of Šabac 'Sveti Filaret Milostivi' (own funds)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Dobrotvorna ustanova Eparhije šabačke „Sveti Filaret Milostivi“ (sopstvena sredstva)",
+"donorType": "Religious Entity",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "spc-eparchy-sabac-charity-own-1m-rsd",
+"inKind": "",
+"insideAggregate": "KDB-0216",
+"instance": "Direct donation",
+"isFamily": false,
+"no": "KDB-0525",
+"partOf": "spc-baric-appeal-donors",
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"date": "2026-12-26",
+"headline": "U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"date": "2026-12-26",
+"headline": "SPC: U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič: Podela pomoći počinje sledeće nedelje",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"date": "2026-12-26",
+"headline": "SPC skuplja pomoć za Barič - Informer.rs",
+"outlet": "informer.rs",
+"url": "https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Епархије СПЦ прикупиле десетине милиона динара и више од 130.000 евра за пострадале у Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"date": "2026-12-26",
+"headline": "SPC, uz blagoslov patrijarha Porfirija,prikupila novčanu pomoć za postradale u Bariču",
+"outlet": "novosti.rs",
+"url": "https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Srna | ЕПАРХИЈЕ ДО САДА ПРИКУПИЛЕ ОКО 600.000 ЕВРА ЗА СТРАДАЛЕ У БАРИЧУ",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"date": "2026-12-26",
+"headline": "Српска православна црква прикупила новчану помоћ за пострадале у Баричу - ЈМУ Радио-телевизија Војводине",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara pomoći za stanovnike postradale u katastrofi u Bariču",
+"outlet": "glas-javnosti.rs",
+"url": "https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"date": "2026-12-26",
+"headline": "СПЦ прикупила више од милион КМ за помоћ пострадалима у Баричу",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara za ugrožene porodice iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič",
+"outlet": "kurir.rs",
+"url": "https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/vesti-online/srbija-i-dijaspora-uz-stanovnike-barica-spc-prikupila-oko-600-000-evra-pomoci/42793990",
+"date": "2026-12-26",
+"headline": "Srbija i dijaspora uz stanovnike Bariča: SPC prikupila oko 600.000 evra pomoći",
+"outlet": "naslovi.net (Vesti online)",
+"url": "https://naslovi.net/2026-12-26/vesti-online/srbija-i-dijaspora-uz-stanovnike-barica-spc-prikupila-oko-600-000-evra-pomoci/42793990",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 8490.477929002624,
+"RSD": 1000000.0,
+"USD": 9091.603358801944
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"spc-eparchy-sabac-donors-5-2m-rsd": {
+"aggregate": false,
+"amount": 5235209,
+"approvedAt": "2027-01-01T00:36:35.762Z",
+"channel": "Mixed",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 44449.4264682159,
+"RSD": 5235209.0,
+"USD": 47596.44372843017
+},
+"currency": "RSD",
+"date": "2026-12-26",
+"descEn": "From 13 to 20 December believers gave the Šabac eparchy's charity 5,235,209 dinars for Barič: 771,219 by bank transfer and 4,463,990 in church boxes (SPC statement, 26 December).",
+"descSr": "Od 13. do 20. decembra vernici su dobrotvornoj ustanovi Eparhije šabačke dali 5.235.209 dinara za Barič: 771.219 uplatama i 4.463.990 u kutijama u hramovima (saopštenje SPC, 26. decembar).",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Donors to the Eparchy of Šabac charity 'Sveti Filaret Milostivi' (transfers and church boxes)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Darodavci dobrotvorne ustanove Eparhije šabačke „Sveti Filaret Milostivi“ (uplate i kutije u hramovima)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "spc-eparchy-sabac-donors-5-2m-rsd",
+"inKind": "",
+"insideAggregate": "KDB-0216",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0524",
+"partOf": "spc-baric-appeal-donors",
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Charity of the Eparchy of Šabac 'Sveti Filaret Milostivi'",
+"sr": "Dobrotvorna ustanova Eparhije šabačke „Sveti Filaret Milostivi“"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"date": "2026-12-26",
+"headline": "U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"date": "2026-12-26",
+"headline": "SPC: U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič: Podela pomoći počinje sledeće nedelje",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"date": "2026-12-26",
+"headline": "SPC skuplja pomoć za Barič - Informer.rs",
+"outlet": "informer.rs",
+"url": "https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Епархије СПЦ прикупиле десетине милиона динара и више од 130.000 евра за пострадале у Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"date": "2026-12-26",
+"headline": "SPC, uz blagoslov patrijarha Porfirija,prikupila novčanu pomoć za postradale u Bariču",
+"outlet": "novosti.rs",
+"url": "https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Srna | ЕПАРХИЈЕ ДО САДА ПРИКУПИЛЕ ОКО 600.000 ЕВРА ЗА СТРАДАЛЕ У БАРИЧУ",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"date": "2026-12-26",
+"headline": "Српска православна црква прикупила новчану помоћ за пострадале у Баричу - ЈМУ Радио-телевизија Војводине",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara pomoći za stanovnike postradale u katastrofi u Bariču",
+"outlet": "glas-javnosti.rs",
+"url": "https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"date": "2026-12-26",
+"headline": "СПЦ прикупила више од милион КМ за помоћ пострадалима у Баричу",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara za ugrožene porodice iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič",
+"outlet": "kurir.rs",
+"url": "https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/vesti-online/srbija-i-dijaspora-uz-stanovnike-barica-spc-prikupila-oko-600-000-evra-pomoci/42793990",
+"date": "2026-12-26",
+"headline": "Srbija i dijaspora uz stanovnike Bariča: SPC prikupila oko 600.000 evra pomoći",
+"outlet": "naslovi.net (Vesti online)",
+"url": "https://naslovi.net/2026-12-26/vesti-online/srbija-i-dijaspora-uz-stanovnike-barica-spc-prikupila-oko-600-000-evra-pomoci/42793990",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 44449.4264682159,
+"RSD": 5235209.0,
+"USD": 47596.44372843017
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"spc-eparchy-switzerland-133425-chf": {
+"aggregate": false,
+"amount": 133424.88,
+"approvedAt": "2027-01-01T00:33:02.468Z",
+"channel": "Bank account",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 144743.80031517622,
+"RSD": 17001331.7718,
+"USD": 153848.1815827385
+},
+"currency": "CHF",
+"date": "2026-12-30",
+"descEn": "The Eparchy of Switzerland transferred 133,424.88 Swiss francs, collected from its parishes and faithful, to the church charity Čovekoljublje for people affected in Barič; donation agreement signed 30 December (spc.rs).",
+"descSr": "Eparhija švajcarska uplatila je 133.424,88 švajcarskih franaka, prikupljenih od parohija i vernika, dobrotvornom fondu Čovekoljublje za pomoć nastradalima u Bariču; ugovor o donaciji potpisan 30. decembra (spc.rs).",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Eparchy of Switzerland (Serbian Orthodox Church), with clergy, parish councils and faithful of its parishes",
+"donorCount": null,
+"donorCountry": "Switzerland",
+"donorIndustry": null,
+"donorSr": "Eparhija švajcarska (SPC), sa sveštenstvom, crkvenim odborima i vernicima parohija",
+"donorType": "Religious Entity",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "spc-eparchy-switzerland-133425-chf",
+"inKind": "",
+"insideAggregate": "KDB-0216",
+"instance": "Direct donation",
+"isFamily": false,
+"no": "KDB-0560",
+"partOf": "spc-baric-appeal-donors",
+"purpose": "Unrestricted",
+"rate": 127.4225,
+"rateApprox": false,
+"recipient": {
+"en": "Čovekoljublje (charity of the Serbian Orthodox Church), project 'Pomoć nastradalima u Bariču'",
+"sr": "Čovekoljublje (dobrotvorni fond SPC), projekat „Pomoć nastradalima u Bariču“"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://spc.rs/eparhija-svajcarska-donirala-133-42488-franaka-za-postradale-u-baricu/",
+"date": "2026-12-31",
+"headline": "Епархија швајцарска донирала 133.424,88 франака за пострадале у Баричу",
+"outlet": "spc.rs",
+"url": "https://spc.rs/eparhija-svajcarska-donirala-133-42488-franaka-za-postradale-u-baricu/",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 144743.80031517622,
+"RSD": 17001331.7718,
+"USD": 153848.1815827385
+},
+"valueEstimated": false,
+"verification": "Source Verified"
+},
+"spc-eparchy-valjevo-10-8m-rsd": {
+"aggregate": false,
+"amount": 10800900,
+"approvedAt": "2027-01-01T00:33:21.115Z",
+"channel": "Mixed",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 91806.44733553991,
+"RSD": 10800900.0,
+"USD": 98076.85497367127
+},
+"currency": "RSD",
+"date": "2026-12-28",
+"descEn": "The Eparchy of Valjevo collected 10,800,900 dinars for Barič from believers, clergy and its own funds, and transferred it to the Archbishopric of Belgrade-Karlovci charity account (SPC information service, 28 December).",
+"descSr": "Eparhija valjevska prikupila je 10.800.900 dinara za Barič od vernika, sveštenstva i sopstvenih sredstava i prebacila ih na račun Verskog dobrotvornog starateljstva Arhiepiskopije beogradsko-karlovačke (Informativna služba SPC, 28. decembar).",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Believers and clergy of the Eparchy of Valjevo (Serbian Orthodox Church), with the eparchy's own funds",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Vernici i sveštenstvo Eparhije valjevske (SPC), uz sopstvena sredstva eparhije",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "spc-eparchy-valjevo-10-8m-rsd",
+"inKind": "",
+"insideAggregate": "KDB-0216",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0538",
+"partOf": "spc-baric-appeal-donors",
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Serbian Orthodox Church aid for Barič (Archbishopric of Belgrade-Karlovci charity account)",
+"sr": "Pomoć SPC za Barič (račun Verskog dobrotvornog starateljstva Arhiepiskopije beogradsko-karlovačke)"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://spc.rs/eparhija-valjevska-prikupila-10-800-900-za-postradale-u-baricu/",
+"date": "2026-12-28",
+"headline": "Епархија ваљевска прикупила 10.800.900 за пострадале у Баричу",
+"outlet": "spc.rs",
+"url": "https://spc.rs/eparhija-valjevska-prikupila-10-800-900-za-postradale-u-baricu/",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 91806.44733553991,
+"RSD": 10800900.0,
+"USD": 98076.85497367127
+},
+"valueEstimated": false,
+"verification": "Source Verified"
+},
+"spc-eparchy-zahumlje-herzegovina-130481-bam": {
+"aggregate": false,
+"amount": 130481,
+"approvedAt": "2027-01-01T00:36:25.871Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 66713.82446276501,
+"RSD": 7857487.5314,
+"USD": 71437.16003222064
+},
+"currency": "BAM",
+"date": "2026-12-26",
+"descEn": "The faithful of the Eparchy of Zahumlje-Herzegovina and the Littoral gave 130,481 KM in monasteries and parish churches for Barič families; the whole amount will be paid into the Archbishopric of Belgrade-Karlovci charity account.",
+"descSr": "Verni narod Eparhije zahumsko-hercegovačke i primorske dao je 130.481 KM u manastirima i parohijskim hramovima za porodice iz Bariča; ceo iznos biće uplaćen na račun Verskog dobrotvornog starateljstva Arhiepiskopije beogradsko-karlovačke.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Faithful of the Eparchy of Zahumlje-Herzegovina and the Littoral (Serbian Orthodox Church), collection in monasteries and parish churches",
+"donorCount": null,
+"donorCountry": "Bosnia and Herzegovina",
+"donorIndustry": null,
+"donorSr": "Verni narod Eparhije zahumsko-hercegovačke i primorske (SPC), prilozi u manastirima i parohijskim hramovima",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "spc-eparchy-zahumlje-herzegovina-130481-bam",
+"inKind": "",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0536",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 60.2194,
+"rateApprox": false,
+"recipient": {
+"en": "Serbian Orthodox Church aid for Barič (Archbishopric of Belgrade-Karlovci charity account)",
+"sr": "Pomoć SPC za Barič (račun Verskog dobrotvornog starateljstva Arhiepiskopije beogradsko-karlovačke)"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/lat/novosti/drustvo/bratska-ljubav-na-djelu-vjerni-narod-hercegovine-prikupio-vise-od-130000-km-za-baric/668618",
+"date": "2026-12-26",
+"headline": "Bratska ljubav na djelu: Vjerni narod Hercegovine prikupio više od 130.000 KM za Barič",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/lat/novosti/drustvo/bratska-ljubav-na-djelu-vjerni-narod-hercegovine-prikupio-vise-od-130000-km-za-baric/668618",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1684564/eparhija-zahumsko-hercegovacka-primorska-prikupila-130-481-pomoci-baric",
+"date": "2026-12-26",
+"headline": "Eparhija zahumsko-hercegovačka i primorska prikupila 130.481 KM pomoći za Barič",
+"outlet": "novosti.rs",
+"url": "https://www.novosti.rs/drustvo/vesti/1684564/eparhija-zahumsko-hercegovacka-primorska-prikupila-130-481-pomoci-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814814/eparhija-zahumsko-hercegovacka-prikupila-130-481-marku-pomoci-za-baric",
+"date": "2026-12-26",
+"headline": "Епархија захумско-херцеговачка прикупила 130.481 марку помоћи за Барич",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814814/eparhija-zahumsko-hercegovacka-prikupila-130-481-marku-pomoci-za-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtrs.tv/vijesti/vijest.php?id=672703",
+"date": "2026-12-26",
+"headline": "За помоћ народу Барича прикупљено више од 130.000 КМ",
+"outlet": "rtrs.tv",
+"url": "https://www.rtrs.tv/vijesti/vijest.php?id=672703",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/region/drustvo/309717/eparhija-zahumsko-hercegovacka-i-primorska-prikupila-130481-konvertibilnih-maraka-pomoci-za-baric/vest",
+"date": "2026-12-26",
+"headline": "Eparhija zahumsko-hercegovačka i primorska prikupila 130.481 konvertibilnih maraka pomoći za Barič",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/region/drustvo/309717/eparhija-zahumsko-hercegovacka-i-primorska-prikupila-130481-konvertibilnih-maraka-pomoci-za-baric/vest",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 66713.82446276501,
+"RSD": 7857487.5314,
+"USD": 71437.16003222064
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"spc-eparchy-zica-17-5m-rsd": {
+"aggregate": false,
+"amount": 17531184,
+"approvedAt": "2027-01-01T00:34:16.253Z",
+"channel": "Mixed",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 148848.13082128394,
+"RSD": 17531184.0,
+"USD": 159386.5713381749
+},
+"currency": "RSD",
+"date": "2026-12-26",
+"descEn": "The Eparchy of Žiča collected 17,531,184 dinars for Barič, all paid into the account of the Archbishopric of Belgrade-Karlovci (SPC statement, 26 December).",
+"descSr": "Eparhija žička prikupila je 17.531.184 dinara za Barič; sav novac uplaćen je na račun Arhiepiskopije beogradsko-karlovačke (saopštenje SPC, 26. decembar).",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Donors to the Eparchy of Žiča collection (Serbian Orthodox Church)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Darodavci akcije Eparhije žičke (SPC)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "spc-eparchy-zica-17-5m-rsd",
+"inKind": "",
+"insideAggregate": "KDB-0216",
+"instance": "Call for donations / fundraising campaign",
+"isFamily": false,
+"no": "KDB-0523",
+"partOf": "spc-baric-appeal-donors",
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Serbian Orthodox Church aid for Barič (Archbishopric of Belgrade-Karlovci charity account)",
+"sr": "Pomoć SPC za Barič (račun dobrotvorne ustanove Arhiepiskopije beogradsko-karlovačke)"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"date": "2026-12-26",
+"headline": "U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"date": "2026-12-26",
+"headline": "SPC: U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič: Podela pomoći počinje sledeće nedelje",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"date": "2026-12-26",
+"headline": "SPC skuplja pomoć za Barič - Informer.rs",
+"outlet": "informer.rs",
+"url": "https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Епархије СПЦ прикупиле десетине милиона динара и више од 130.000 евра за пострадале у Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"date": "2026-12-26",
+"headline": "SPC, uz blagoslov patrijarha Porfirija,prikupila novčanu pomoć za postradale u Bariču",
+"outlet": "novosti.rs",
+"url": "https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Srna | ЕПАРХИЈЕ ДО САДА ПРИКУПИЛЕ ОКО 600.000 ЕВРА ЗА СТРАДАЛЕ У БАРИЧУ",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"date": "2026-12-26",
+"headline": "Српска православна црква прикупила новчану помоћ за пострадале у Баричу - ЈМУ Радио-телевизија Војводине",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara pomoći za stanovnike postradale u katastrofi u Bariču",
+"outlet": "glas-javnosti.rs",
+"url": "https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"date": "2026-12-26",
+"headline": "СПЦ прикупила више од милион КМ за помоћ пострадалима у Баричу",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara za ugrožene porodice iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič",
+"outlet": "kurir.rs",
+"url": "https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/vesti-online/srbija-i-dijaspora-uz-stanovnike-barica-spc-prikupila-oko-600-000-evra-pomoci/42793990",
+"date": "2026-12-26",
+"headline": "Srbija i dijaspora uz stanovnike Bariča: SPC prikupila oko 600.000 evra pomoći",
+"outlet": "naslovi.net (Vesti online)",
+"url": "https://naslovi.net/2026-12-26/vesti-online/srbija-i-dijaspora-uz-stanovnike-barica-spc-prikupila-oko-600-000-evra-pomoci/42793990",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 148848.13082128394,
+"RSD": 17531184.0,
+"USD": 159386.5713381749
+},
 "valueEstimated": false,
 "verification": "Media Reported"
 },
@@ -33000,6 +35993,70 @@
 "EUR": 20449.11012344421,
 "RSD": 2408618.885,
 "USD": 21956.21630614124
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"srbi-za-srbe-istocno-sarajevo-70k-bam": {
+"aggregate": false,
+"amount": 70000,
+"approvedAt": "2027-01-01T00:35:48.765Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 35790.447145142396,
+"RSD": 4210696.0,
+"USD": 38234.94532216924
+},
+"currency": "BAM",
+"date": "2026-12-28",
+"descEn": "Srbi za Srbe raised 70,000 KM for Barič at events in Istočno Sarajevo, including spiritual evenings (Glas Srpske, 28 December).",
+"descSr": "Srbi za Srbe prikupili su 70.000 KM za Barič na događajima u Istočnom Sarajevu, uključujući duhovne večeri (Glas Srpske, 28. decembar).",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Donors at Srbi za Srbe fundraising events in Istočno Sarajevo",
+"donorCount": null,
+"donorCountry": "Bosnia and Herzegovina",
+"donorIndustry": null,
+"donorSr": "Darodavci na humanitarnim događajima Srbi za Srbe u Istočnom Sarajevu",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "srbi-za-srbe-istocno-sarajevo-70k-bam",
+"inKind": "",
+"instance": "Event - other",
+"isFamily": false,
+"no": "KDB-0543",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 60.1528,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents (via Srbi za Srbe)",
+"sr": "Meštani Bariča (preko Srbi za Srbe)"
+},
+"recipientType": "Foreign Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/lat/novosti/drustvo/srbi-za-srbe-u-istocnom-sarajevu-prikupili-70000-km-za-pomoc-baricu/668892",
+"date": "2026-12-28",
+"headline": "„Srbi za Srbe\" u Istočnom Sarajevu prikupili 70.000 KM za pomoć Bariču",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/lat/novosti/drustvo/srbi-za-srbe-u-istocnom-sarajevu-prikupili-70000-km-za-pomoc-baricu/668892",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 35790.447145142396,
+"RSD": 4210696.0,
+"USD": 38234.94532216924
 },
 "valueEstimated": false,
 "verification": "Media Reported"
@@ -37226,6 +40283,70 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"ulica-otvorenog-srca-stari-grad-1-jan": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:43:54.161Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2027-01-01",
+"descEn": "At the 'Ulica otvorenog srca' street fair in Stari grad on 1 January, more than 14 exhibitors pay donations for Barič instead of fees.",
+"descSr": "Na sajmu „Ulica otvorenog srca“ u Starom gradu 1. januara više od 14 izlagača umesto kotizacije uplaćuje donacije za Barič.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Exhibitors at the 'Ulica otvorenog srca' New Year street fair (Stari grad, Belgrade)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Izlagači na novogodišnjem sajmu „Ulica otvorenog srca“ (Stari grad, Beograd)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "ulica-otvorenog-srca-stari-grad-1-jan",
+"inKind": "",
+"instance": "Event - exhibition / fair",
+"isFamily": false,
+"no": "KDB-0554",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/beograd/vesti/310639/ulica-otvorenog-srca-1-januara-u-starom-gradu-umesto-kotizacija-donacije-za-baric/vest",
+"date": "2026-12-30",
+"headline": "Ulica otvorenog srca 1. januara u Starom gradu - umesto kotizacija donacije za Barič",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/beograd/vesti/310639/ulica-otvorenog-srca-1-januara-u-starom-gradu-umesto-kotizacija-donacije-za-baric/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-30/n1-info/ulica-otvorenog-srca-u-duhu-solidarnosti-sa-pogodjenima-tragedijom-u-baricu/42808823",
+"date": "2026-12-30",
+"headline": "\"Ulica otvorenog srca\" u duhu solidarnosti sa pogođenima tragedijom u Bariču",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-30/n1-info/ulica-otvorenog-srca-u-duhu-solidarnosti-sa-pogodjenima-tragedijom-u-baricu/42808823",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "unicef-textbooks-606-pupils": {
 "aggregate": false,
 "amount": null,
@@ -37452,6 +40573,14 @@
 "headline": "Junited grupa donirala 500.000 evra Crvenom krstu za pomoć porodicama pogođenim eksplozijama u Bariču",
 "outlet": "naslovi.net",
 "url": "https://naslovi.net/2026-12-24/nova-ekonomija/junited-grupa-donirala-500-000-evra-crvenom-krstu-za-pomoc-porodicama-pogodjenim-eksplozijama-u-baricu/42784503",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.b92.net/svi-komentari/298101",
+"date": "2026-12-31",
+"headline": "Svi komentari -  United Grupa donira 500.000 evra Crvenom krstu Srbije za pomoć porodicama pogođenim eksplozijama u Bariču",
+"outlet": "b92.net",
+"url": "https://www.b92.net/svi-komentari/298101",
 "withheld": false
 }
 ],
@@ -38070,6 +41199,70 @@
 "stage": "Immediate",
 "units": [],
 "use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"vece-sa-matijom-church-restoration": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:44:03.757Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-29",
+"descEn": "Ticket and donation proceeds of poet Matija Bećković's 30th humanitarian evening at Zvezdara teatar go to restoring the damaged church in Barič.",
+"descSr": "Prihod od ulaznica i donacija 30. humanitarne večeri pesnika Matije Bećkovića u Zvezdara teatru ide za obnovu oštećene crkve u Bariču.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Audience of the 30th humanitarian evening 'Veče sa Matijom' (Matija Bećković, Zvezdara teatar)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Publika 30. humanitarne večeri „Veče sa Matijom“ (Matija Bećković, Zvezdara teatar)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "vece-sa-matijom-church-restoration",
+"inKind": "",
+"instance": "Event - concert / production",
+"isFamily": false,
+"no": "KDB-0555",
+"partOf": null,
+"purpose": "Culture / Heritage",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Church of the Protection of the Mother of God, Barič (restoration)",
+"sr": "Crkva Pokrova Presvete Bogorodice u Bariču (obnova)"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/kultura/pozoriste/310536/odrzano-30-humanitarno-vece-s-matijom-beckovicem-prihod-za-obnovu-crkve-u-baricu/vest",
+"date": "2026-12-29",
+"headline": "Održano 30. humanitarno veče s Matijom Bećkovićem, prihod za obnovu crkve u Bariču",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/kultura/pozoriste/310536/odrzano-30-humanitarno-vece-s-matijom-beckovicem-prihod-za-obnovu-crkve-u-baricu/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/pop-i-kultura/aktuelno-kultura/4460556-odrzano-30-humanitarno-vece-s-matijom-beckovicemprihod-za-obnovu-crkve-u-baricu",
+"date": "2026-12-30",
+"headline": "Održano 30. humanitarno veče s Matijom Bećkovićem, prihod za obnovu crkve u Bariču",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/pop-i-kultura/aktuelno-kultura/4460556-odrzano-30-humanitarno-vece-s-matijom-beckovicemprihod-za-obnovu-crkve-u-baricu",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Capital Investments",
 "valuation": null,
 "value": null,
 "valueEstimated": false,
@@ -38789,6 +41982,71 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"voda-voda-teleton": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:44:32.748Z",
+"channel": null,
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-29",
+"descEn": "Voda Voda gave to the RTS Teleton for Barič on 29 December; amount not reported.",
+"descSr": "Voda Voda je donirao RTS Teletonu za Barič 29. decembra; iznos nije objavljen.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Voda Voda",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": "Manufacturing",
+"donorSr": "Voda Voda",
+"donorType": "Corporate",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "voda-voda-teleton",
+"inKind": "",
+"insideAggregate": "KDB-0546",
+"instance": "Event - concert / production",
+"isFamily": false,
+"no": "KDB-0548",
+"partOf": "rts-teleton-baric-29-dec",
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Government of Serbia dedicated Barič account (Treasury), via the RTS Teleton",
+"sr": "Namenski račun Vlade Srbije za Barič (Uprava za trezor), preko RTS Teletona"
+},
+"recipientType": "Local / National Government",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rts.rs/vesti/drustvo/6118535/teleton-za-baric-veliko-interesovanje.html",
+"date": "2026-12-30",
+"headline": "Велико срце за Барич: Хиљаде грађана позивима и СМС порукама  подржале хуманитарну акцију РТС-а",
+"outlet": "rts.rs",
+"url": "https://www.rts.rs/vesti/drustvo/6118535/teleton-za-baric-veliko-interesovanje.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/rts-hiljade-gradjana-pozivima-i-sms-porukama-podrzale-humanitarnu-akciju-teleton-za-baric/",
+"date": "2026-12-30",
+"headline": "RTS: Hiljade građana pozivima i SMS porukama podržale humanitarnu akciju \"Teleton za Barič\"",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/rts-hiljade-gradjana-pozivima-i-sms-porukama-podrzale-humanitarnu-akciju-teleton-za-baric/",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "vojaz-housing-and-aid": {
 "aggregate": false,
 "amount": null,
@@ -38834,6 +42092,70 @@
 "headline": "Познати и фондације удружили снаге за помоћ породицама из Барича које су остале без домова",
 "outlet": "RTS",
 "url": "https://www.rts.rs/vesti/drustvo/6106685/poznati-i-fondacije-udruzili-snage-za-pomoc-porodicama-iz-barica-koje-su-ostale-bez-domova.html",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"vojska-srbije-home-repairs": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:44:40.570Z",
+"channel": null,
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-29",
+"descEn": "Since the first days after the explosion the Serbian Armed Forces have used several units and machinery to clear and repair damaged homes in Barič (Ministry of Defence, 29 December).",
+"descSr": "Od prvih dana posle eksplozije Vojska Srbije angažuje više jedinica i mehanizaciju na raščišćavanju i sanaciji oštećenih kuća u Bariču (Ministarstvo odbrane, 29. decembar).",
+"donationCount": null,
+"donationType": "In Kind - Professional Services",
+"donor": "Serbian Armed Forces (Vojska Srbije)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Vojska Srbije",
+"donorType": "Government - Serbia, national",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "vojska-srbije-home-repairs",
+"inKind": "Units and engineering machinery clearing and repairing damaged roofs, joinery, glass and furniture",
+"instance": "Direct donation",
+"isFamily": false,
+"no": "KDB-0553",
+"partOf": null,
+"purpose": "Construction",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Government assistance",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.blic.rs/vesti/drustvo/vojska-srbije-danima-pomaze-mestanima-barica-nakon-eksplozije-saniraju-ostecene/hqq8ewv",
+"date": "2026-12-30",
+"headline": "Vojska Srbije danima pomaže meštanima Bariča nakon eksplozije",
+"outlet": "blic.rs",
+"url": "https://www.blic.rs/vesti/drustvo/vojska-srbije-danima-pomaze-mestanima-barica-nakon-eksplozije-saniraju-ostecene/hqq8ewv",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-30/vesti-online/pomoc-baricu-ne-prestaje-vojska-srbije-na-terenu-osteceni-domovi-se-saniraju/42807780",
+"date": "2026-12-30",
+"headline": "Pomoć Bariču ne prestaje: Vojska Srbije na terenu, oštećeni domovi se saniraju",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-30/vesti-online/pomoc-baricu-ne-prestaje-vojska-srbije-na-terenu-osteceni-domovi-se-saniraju/42807780",
 "withheld": false
 }
 ],
@@ -38968,6 +42290,62 @@
 "kind": "roof tiles laid"
 }
 ],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"vranje-bikers-car-exhibition": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:44:49.920Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-27",
+"descEn": "Bikers and car fans in Vranje showed about 100 vehicles in the city centre on 27 December and collected money for Barič, to be paid into a dedicated account.",
+"descSr": "Bajkeri i ljubitelji automobila u Vranju izložili su oko 100 vozila u centru grada 27. decembra i prikupljali novac za Barič, za uplatu na namenski račun.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Visitors of the bikers' and car exhibition in Vranje (Udruženje bajkera Vranje and Auto klub Sindikat Vranje)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Posetioci izložbe motocikala i automobila u Vranju (Udruženje bajkera Vranje i Auto klub Sindikat Vranje)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "vranje-bikers-car-exhibition",
+"inKind": "",
+"instance": "Event - exhibition / fair",
+"isFamily": false,
+"no": "KDB-0539",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents",
+"sr": "Meštani Bariča"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-28/kurir/humanitarna-akcija-u-vranju-bajkeri-i-ljubitelji-automobila-izlozili-vozila-i-prikupljali-pomoc-za-baric/42798286",
+"date": "2026-12-28",
+"headline": "Humanitarna akcija u Vranju: Bajkeri i ljubitelji automobila izložili vozila i prikupljali pomoć za Barič",
+"outlet": "kurir.rs (via naslovi.net)",
+"url": "https://naslovi.net/2026-12-28/kurir/humanitarna-akcija-u-vranju-bajkeri-i-ljubitelji-automobila-izlozili-vozila-i-prikupljali-pomoc-za-baric/42798286",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
 "use": "Humanitarian Support",
 "valuation": null,
 "value": null,
@@ -39920,16 +43298,20 @@
 },
 "western-european-eparchy-spc": {
 "aggregate": false,
-"amount": null,
-"approvedAt": "2026-12-18T23:33:39.092Z",
+"amount": 84500,
+"approvedAt": "2027-01-01T00:35:20.861Z",
 "channel": null,
 "components": [],
 "confidence": "Medium",
-"counted": null,
+"counted": {
+"EUR": 84500.0,
+"RSD": 9952325.5,
+"USD": 90482.59594369023
+},
 "currency": "EUR",
-"date": "2026-12-17",
-"descEn": "Western European Eparchy of the Serbian Orthodox Church pledged support for Barič victims.",
-"descSr": "Eparhija zapadnoevropska Srpske pravoslavne crkve: najavljeno – pomoć. Primalac: Stradali u Bariču.",
+"date": "2026-12-26",
+"descEn": "Bishop Justin of Paris and Western Europe, the clergy, faithful and several associations of the Western European Eparchy collected 84,500 euros for Barič (SPC statement, 26 December).",
+"descSr": "Episkop pariski i zapadnoevropski Justin, sveštenstvo, vernici i više udruženja Eparhije zapadnoevropske prikupili su 84.500 evra za Barič (saopštenje SPC, 26. decembar).",
 "donationCount": null,
 "donationType": "Cash",
 "donor": "Western European Eparchy of the Serbian Orthodox Church",
@@ -39939,15 +43321,16 @@
 "donorSr": "Eparhija zapadnoevropska Srpske pravoslavne crkve",
 "donorType": "Religious Entity",
 "finalBeneficiaries": "People - From Specific Geography",
-"giftStage": "Pledged",
+"giftStage": "Given",
 "id": "western-european-eparchy-spc",
 "inKind": "",
+"insideAggregate": "KDB-0216",
 "instance": "Call for donations / fundraising campaign",
 "isFamily": false,
 "no": "KDB-0310",
-"partOf": null,
+"partOf": "spc-baric-appeal-donors",
 "purpose": "Unrestricted",
-"rate": null,
+"rate": 117.779,
 "rateApprox": false,
 "recipient": {
 "en": "Barič victims",
@@ -39964,13 +43347,113 @@
 "outlet": "RTS",
 "url": "https://www.rts.rs/vesti/drustvo/6107750/baric-tragedija-pomoc-dijaspora.html",
 "withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"date": "2026-12-26",
+"headline": "U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/beta/u-beogradskim-hramovima-prikupljeno-25-miliona-dinara-za-ugrozene-iz-barica/42792333",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"date": "2026-12-26",
+"headline": "SPC: U beogradskim hramovima prikupljeno 25 miliona dinara za ugrožene iz Bariča",
+"outlet": "danas.rs",
+"url": "https://www.danas.rs/vesti/drustvo/spc-25-miliona-dinara-za-baric/",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič: Podela pomoći počinje sledeće nedelje",
+"outlet": "telegraf.rs",
+"url": "https://www.telegraf.rs/vesti/beograd/4458584-spc-prikupila-vise-od-547-miliona-dinara-i-134500-evra-za-baric-podela-pomoci-pocinje-sledece-nedelje",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"date": "2026-12-26",
+"headline": "SPC skuplja pomoć za Barič - Informer.rs",
+"outlet": "informer.rs",
+"url": "https://informer.rs/drustvo/vesti/1181852/spc-pomoc-baric",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Епархије СПЦ прикупиле десетине милиона динара и више од 130.000 евра за пострадале у Баричу",
+"outlet": "politika.rs",
+"url": "https://www.politika.rs/scc/clanak/814677/eparhije-spc-prikupile-desetine-miliona-dinara-i-vise-od-130-000-evra-za-postradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"date": "2026-12-26",
+"headline": "SPC, uz blagoslov patrijarha Porfirija,prikupila novčanu pomoć za postradale u Bariču",
+"outlet": "novosti.rs",
+"url": "https://www.novosti.rs/drustvo/vesti/1684376/vise-54-miliona-dinara-134-500-evra-baric-snazna-akcija-spc-podela-pomoci-pocinje-naredne-sedmice",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"date": "2026-12-26",
+"headline": "Srna | ЕПАРХИЈЕ ДО САДА ПРИКУПИЛЕ ОКО 600.000 ЕВРА ЗА СТРАДАЛЕ У БАРИЧУ",
+"outlet": "srna.rs",
+"url": "https://www.srna.rs/novost/1460505/eparhije-do-sada-prikupile-oko-600.000-evra-za-stradale-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"date": "2026-12-26",
+"headline": "Српска православна црква прикупила новчану помоћ за пострадале у Баричу - ЈМУ Радио-телевизија Војводине",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/srpska-pravoslavna-crkva-prikupila-novcanu-pomoc-za-postradale-u-baricu_1769572.html",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara pomoći za stanovnike postradale u katastrofi u Bariču",
+"outlet": "glas-javnosti.rs",
+"url": "https://www.glas-javnosti.rs/vesti/drustvo/spc-prikupila-25-miliona-dinara-pomoci-za-stanovnike-postradale-u-katastrofi-u-baricu",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"date": "2026-12-26",
+"headline": "СПЦ прикупила више од милион КМ за помоћ пострадалима у Баричу",
+"outlet": "glassrpske.com",
+"url": "https://www.glassrpske.com/cir/novosti/drustvo/spc-prikupila-vise-od-milion-km-za-pomoc-postradalima-u-baricu/668583",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"date": "2026-12-26",
+"headline": "SPC prikupila 25 miliona dinara za ugrožene porodice iz Bariča",
+"outlet": "naslovi.net",
+"url": "https://naslovi.net/2026-12-26/radio-021/spc-prikupila-25-miliona-dinara-za-ugrozene-porodice-iz-barica/42792238",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"date": "2026-12-26",
+"headline": "SPC prikupila više od 54,7 miliona dinara i 134.500 evra za Barič",
+"outlet": "kurir.rs",
+"url": "https://www.kurir.rs/vesti/drustvo/10203099/spc-prikupila-vise-od-54-7-miliona-dinara-i-134-500-evra-za-baric",
+"withheld": false
 }
 ],
 "stage": "Immediate",
 "units": [],
 "use": "Humanitarian Support",
 "valuation": null,
-"value": null,
+"value": {
+"EUR": 84500.0,
+"RSD": 9952325.5,
+"USD": 90482.59594369023
+},
 "valueEstimated": false,
 "verification": "Media Reported"
 },
@@ -40486,6 +43969,110 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"zabela-inmates-134692-rsd": {
+"aggregate": false,
+"amount": 134692,
+"approvedAt": "2027-01-01T00:39:15.581Z",
+"channel": "Bank account",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 1146.7238104481512,
+"RSD": 134692.0,
+"USD": 1218.8527082398252
+},
+"currency": "RSD",
+"date": "2026-12-30",
+"descEn": "65 inmates of the Zabela prison give 134,692 dinars from their deposit accounts for Barič, paid on 30 December into the Red Cross and Treasury accounts.",
+"descSr": "65 osuđenika KPZ Zabela daju 134.692 dinara sa depozitnih računa za Barič, uplata 30. decembra na račune Crvenog krsta i Uprave za trezor.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Inmates of the Požarevac–Zabela prison (65 inmates, from their deposit accounts)",
+"donorCount": 65,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Osuđenici KPZ Požarevac–Zabela (65 osuđenika, sa depozitnih računa)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "zabela-inmates-134692-rsd",
+"inKind": "",
+"instance": "Direct donation",
+"isFamily": false,
+"no": "KDB-0541",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Red Cross of Serbia and Government Barič accounts",
+"sr": "Računi Crvenog krsta Srbije i Vlade za Barič"
+},
+"recipientType": "Domestic Association / CSO",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/vesti/drustvo/humanost-iza-zatvorskih-zidina-zabela-za-baric-donirala-skoro-800-000-dinara-2026-12-29",
+"date": "2026-12-29",
+"headline": "ХУМАНОСТ ИЗА ЗАТВОРСКИХ ЗИДИНА Забела за Барич донирала скоро 800.000 динара",
+"outlet": "dnevnik.rs",
+"url": "https://www.dnevnik.rs/vesti/drustvo/humanost-iza-zatvorskih-zidina-zabela-za-baric-donirala-skoro-800-000-dinara-2026-12-29",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-29/pravo-u-centar/zaposleni-i-osudjenici-iz-zabele-doniraju-gotovo-795-000-dinara-za-pomoc-baricu/42805055",
+"date": "2026-12-29",
+"headline": "Zaposleni i osuđenici iz Zabele doniraju gotovo 795.000 dinara za pomoć Bariču",
+"outlet": "naslovi.net (Pravo u centar)",
+"url": "https://naslovi.net/2026-12-29/pravo-u-centar/zaposleni-i-osudjenici-iz-zabele-doniraju-gotovo-795-000-dinara-za-pomoc-baricu/42805055",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/310418/zaposleni-i-osudenici-u-kpz-zabela-doniraju-sredstva-za-pomoc-ziteljima-barica/vest",
+"date": "2026-12-29",
+"headline": "Zaposleni i osuđenici u KPZ Zabela doniraju sredstva za pomoć žiteljima Bariča",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/srbija/drustvo/310418/zaposleni-i-osudenici-u-kpz-zabela-doniraju-sredstva-za-pomoc-ziteljima-barica/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-29/rina/veliko-srce-iza-zatvorskih-zidina-osudjenici-i-zaposleni-u-zabeli-doniraju-skoro-800-000-dinara-za-ugrozene-gradjane-barica/42805052",
+"date": "2026-12-29",
+"headline": "Veliko srce iza zatvorskih zidina: Osuđenici i zaposleni u Zabeli doniraju skoro 800.000 dinara za ugrožene građane Bariča",
+"outlet": "naslovi.net (RINA)",
+"url": "https://naslovi.net/2026-12-29/rina/veliko-srce-iza-zatvorskih-zidina-osudjenici-i-zaposleni-u-zabeli-doniraju-skoro-800-000-dinara-za-ugrozene-gradjane-barica/42805052",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srbija.gov.rs/vest/1015761/zaposleni-u-kpz-zabela-i-osudjenici-u-humanitarnoj-akciji-za-baric.php",
+"date": "2026-12-29",
+"headline": "Запослени у КПЗ Забела и осуђеници у хуманитарној акцији за Барич",
+"outlet": "srbija.gov.rs",
+"url": "https://www.srbija.gov.rs/vest/1015761/zaposleni-u-kpz-zabela-i-osudjenici-u-humanitarnoj-akciji-za-baric.php",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-29/beta/osudjenici-iz-zabele-i-zaposleni-salju-pomoc-stanovnicima-barica/42805196",
+"date": "2026-12-29",
+"headline": "Osuđenici iz Zabele i zaposleni šalju pomoć stanovnicima Bariča",
+"outlet": "naslovi.net (Beta)",
+"url": "https://naslovi.net/2026-12-29/beta/osudjenici-iz-zabele-i-zaposleni-salju-pomoc-stanovnicima-barica/42805196",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 1146.7238104481512,
+"RSD": 134692.0,
+"USD": 1218.8527082398252
+},
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "zabela-prisoners-meals": {
 "aggregate": false,
 "amount": null,
@@ -40603,6 +44190,110 @@
 "use": "Humanitarian Support",
 "valuation": null,
 "value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"zabela-staff-660k-rsd": {
+"aggregate": false,
+"amount": 660000,
+"approvedAt": "2027-01-01T00:38:52.361Z",
+"channel": "Bank account",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 5617.403738126851,
+"RSD": 660000.0,
+"USD": 5993.771926080445
+},
+"currency": "RSD",
+"date": "2026-12-29",
+"descEn": "303 employees of the Zabela prison in Požarevac are giving 660,000 dinars from their December salaries for Barič, to be paid into the Treasury account in January.",
+"descSr": "303 zaposlena u KPZ Zabela u Požarevcu daju 660.000 dinara iz decembarskih plata za Barič, uplata na račun Uprave za trezor u januaru.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Employees of the Požarevac–Zabela prison (303 staff, part of their December salaries)",
+"donorCount": 303,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Zaposleni u KPZ Požarevac–Zabela (303 zaposlena, deo decembarske plate)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Pledged",
+"id": "zabela-staff-660k-rsd",
+"inKind": "",
+"instance": "Direct donation",
+"isFamily": false,
+"no": "KDB-0540",
+"partOf": null,
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Government of Serbia dedicated Barič account (Treasury)",
+"sr": "Namenski račun Vlade Srbije za pomoć građanima Bariča"
+},
+"recipientType": "Local / National Government",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.dnevnik.rs/vesti/drustvo/humanost-iza-zatvorskih-zidina-zabela-za-baric-donirala-skoro-800-000-dinara-2026-12-29",
+"date": "2026-12-29",
+"headline": "ХУМАНОСТ ИЗА ЗАТВОРСКИХ ЗИДИНА Забела за Барич донирала скоро 800.000 динара",
+"outlet": "dnevnik.rs",
+"url": "https://www.dnevnik.rs/vesti/drustvo/humanost-iza-zatvorskih-zidina-zabela-za-baric-donirala-skoro-800-000-dinara-2026-12-29",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-29/pravo-u-centar/zaposleni-i-osudjenici-iz-zabele-doniraju-gotovo-795-000-dinara-za-pomoc-baricu/42805055",
+"date": "2026-12-29",
+"headline": "Zaposleni i osuđenici iz Zabele doniraju gotovo 795.000 dinara za pomoć Bariču",
+"outlet": "naslovi.net (Pravo u centar)",
+"url": "https://naslovi.net/2026-12-29/pravo-u-centar/zaposleni-i-osudjenici-iz-zabele-doniraju-gotovo-795-000-dinara-za-pomoc-baricu/42805055",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.tanjug.rs/srbija/drustvo/310418/zaposleni-i-osudenici-u-kpz-zabela-doniraju-sredstva-za-pomoc-ziteljima-barica/vest",
+"date": "2026-12-29",
+"headline": "Zaposleni i osuđenici u KPZ Zabela doniraju sredstva za pomoć žiteljima Bariča",
+"outlet": "tanjug.rs",
+"url": "https://www.tanjug.rs/srbija/drustvo/310418/zaposleni-i-osudenici-u-kpz-zabela-doniraju-sredstva-za-pomoc-ziteljima-barica/vest",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-29/rina/veliko-srce-iza-zatvorskih-zidina-osudjenici-i-zaposleni-u-zabeli-doniraju-skoro-800-000-dinara-za-ugrozene-gradjane-barica/42805052",
+"date": "2026-12-29",
+"headline": "Veliko srce iza zatvorskih zidina: Osuđenici i zaposleni u Zabeli doniraju skoro 800.000 dinara za ugrožene građane Bariča",
+"outlet": "naslovi.net (RINA)",
+"url": "https://naslovi.net/2026-12-29/rina/veliko-srce-iza-zatvorskih-zidina-osudjenici-i-zaposleni-u-zabeli-doniraju-skoro-800-000-dinara-za-ugrozene-gradjane-barica/42805052",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.srbija.gov.rs/vest/1015761/zaposleni-u-kpz-zabela-i-osudjenici-u-humanitarnoj-akciji-za-baric.php",
+"date": "2026-12-29",
+"headline": "Запослени у КПЗ Забела и осуђеници у хуманитарној акцији за Барич",
+"outlet": "srbija.gov.rs",
+"url": "https://www.srbija.gov.rs/vest/1015761/zaposleni-u-kpz-zabela-i-osudjenici-u-humanitarnoj-akciji-za-baric.php",
+"withheld": false
+},
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://naslovi.net/2026-12-29/beta/osudjenici-iz-zabele-i-zaposleni-salju-pomoc-stanovnicima-barica/42805196",
+"date": "2026-12-29",
+"headline": "Osuđenici iz Zabele i zaposleni šalju pomoć stanovnicima Bariča",
+"outlet": "naslovi.net (Beta)",
+"url": "https://naslovi.net/2026-12-29/beta/osudjenici-iz-zabele-i-zaposleni-salju-pomoc-stanovnicima-barica/42805196",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 5617.403738126851,
+"RSD": 660000.0,
+"USD": 5993.771926080445
+},
 "valueEstimated": false,
 "verification": "Media Reported"
 },
@@ -40787,6 +44478,62 @@
 "valueEstimated": false,
 "verification": "Media Reported"
 },
+"zajedno-za-baric-volunteer-kitchen": {
+"aggregate": false,
+"amount": null,
+"approvedAt": "2027-01-01T00:45:12.763Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": null,
+"currency": null,
+"date": "2026-12-26",
+"descEn": "About 25 volunteers of 'Zajedno za Barič' cook and hand out meals every day to residents, volunteers, police and utility workers, with food and equipment donated from Serbia and the region (RTV, 26 December).",
+"descSr": "Oko 25 volontera „Zajedno za Barič“ svakodnevno priprema i deli obroke meštanima, volonterima, policiji i komunalnim radnicima, uz hranu i opremu doniranu iz Srbije i regiona (RTV, 26. decembar).",
+"donationCount": null,
+"donationType": "Mixed - Cash and In Kind",
+"donor": "Donors and volunteers of 'Zajedno za Barič' (daily cooked meals)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Darodavci i volonteri „Zajedno za Barič“ (svakodnevni topli obroci)",
+"donorType": "Mass Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "zajedno-za-baric-volunteer-kitchen",
+"inKind": "Daily cooked meals by about 25 volunteers; donated food, fridges, generators and cooking equipment from Serbia and the region",
+"instance": "Direct donation",
+"isFamily": false,
+"no": "KDB-0527",
+"partOf": null,
+"purpose": "Food / Drink",
+"rate": null,
+"rateApprox": false,
+"recipient": {
+"en": "Barič residents, volunteers, police and utility workers",
+"sr": "Meštani Bariča, volonteri, policija i komunalni radnici"
+},
+"recipientType": "Unknown",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "https://web.archive.org/web/2026/https://www.rtv.rs/sr_ci/drustvo/baric-obnova-kuca-se-nastavlja-kompanije-doniraju-1-5-miliona-evra-menja-se-rezim-saobracaja_1769574.html",
+"date": "2026-12-26",
+"headline": "Барич: Обнова кућа се наставља, компаније донирају 1,5 милиона евра, мења се режим саобраћаја",
+"outlet": "rtv.rs",
+"url": "https://www.rtv.rs/sr_ci/drustvo/baric-obnova-kuca-se-nastavlja-kompanije-doniraju-1-5-miliona-evra-menja-se-rezim-saobracaja_1769574.html",
+"withheld": false
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Supplies / Consumables",
+"valuation": null,
+"value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
 "zeljko-joksimovic-donation": {
 "aggregate": false,
 "amount": null,
@@ -40856,6 +44603,70 @@
 "use": "Humanitarian Support",
 "valuation": null,
 "value": null,
+"valueEstimated": false,
+"verification": "Media Reported"
+},
+"zeljko-mitrovic-firefighter-family-5m-rsd": {
+"aggregate": false,
+"amount": 5000000,
+"approvedAt": "2027-01-01T00:36:00.428Z",
+"channel": "In person",
+"components": [],
+"confidence": "Medium",
+"counted": {
+"EUR": 42556.08892520342,
+"RSD": 5000000.0,
+"USD": 45407.36307636701
+},
+"currency": "RSD",
+"date": "2026-12-29",
+"descEn": "Željko Mitrović handed 5 million dinars to the family of the firefighter who died in Barič, half of the 10 million he had announced.",
+"descSr": "Željko Mitrović predao je 5 miliona dinara porodici vatrogasca stradalog u Bariču, polovinu od 10 miliona koje je najavio.",
+"donationCount": null,
+"donationType": "Cash",
+"donor": "Željko Mitrović (owner of TV Pink)",
+"donorCount": null,
+"donorCountry": "Serbia",
+"donorIndustry": null,
+"donorSr": "Željko Mitrović (vlasnik TV Pink)",
+"donorType": "Individual",
+"finalBeneficiaries": "People - From Specific Geography",
+"giftStage": "Given",
+"id": "zeljko-mitrovic-firefighter-family-5m-rsd",
+"inKind": "",
+"instance": "Direct donation",
+"isFamily": true,
+"no": "KDB-0545",
+"partOf": "zeljko-mitrovic-pledge",
+"purpose": "Unrestricted",
+"rate": 1.0,
+"rateApprox": false,
+"recipient": {
+"en": "Family 16",
+"sr": "Porodica 16"
+},
+"recipientType": "Individual or Family",
+"related": [],
+"sector": "Private philanthropy",
+"sources": [
+{
+"archiveUrl": "",
+"date": "2026-12-29",
+"headline": "",
+"outlet": "telegraf.rs",
+"url": "",
+"withheld": true
+}
+],
+"stage": "Immediate",
+"units": [],
+"use": "Humanitarian Support",
+"valuation": null,
+"value": {
+"EUR": 42556.08892520342,
+"RSD": 5000000.0,
+"USD": 45407.36307636701
+},
 "valueEstimated": false,
 "verification": "Media Reported"
 },
